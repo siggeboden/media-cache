@@ -27,14 +27,15 @@ out=base*(1-m)+zb*m
 def sc(ch,s):
     c=Image.fromarray(ch.astype(np.uint8)); w2,h2=int(W*s),int(H*s); c=c.resize((w2,h2),Image.BILINEAR)
     l=int(cx*s-cx);u=int(cy*s-cy); return np.asarray(c.crop((l,u,l+W,u+H))).astype(np.float32)
-r=sc(out[...,0],1.008); b=sc(out[...,2],0.992)
+r=sc(out[...,0],1.008); b=sc(out[...,2],1.003)  # both >=1: never sample outside the frame (that caused a gold edge)
 mm=np.clip(d/0.4,0,1)
 out[...,0]=out[...,0]*(1-mm)+r*mm; out[...,2]=out[...,2]*(1-mm)+b*mm
 # vignette + darken top for name legibility
 v=1-0.45*np.clip((d-0.3)/0.5,0,1)
 top=1-0.35*np.clip((520-yy)/520,0,1)
 bot=1-0.35*np.clip((yy-1100)/250,0,1)
-out*=(v*top*bot)[...,None]
+lift=1+0.14*np.clip(1-d/0.38,0,1)  # lighten the centre so the subject stands out
+out*=(v*top*bot*lift)[...,None]
 # grain
 rng=np.random.default_rng(7); g=rng.normal(0,9,(H,W,1))
 out=np.clip(out+g,0,255)
