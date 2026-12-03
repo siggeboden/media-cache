@@ -4,7 +4,7 @@ Auth: NO token in code. The cloud environment's Network secret adds
 "Authorization: Bearer <system-user token>" to every request to graph.facebook.com.
 """
 import sys,time,json,urllib.request,urllib.parse
-V='v26.0'; IG='17841457871896044'; G=f'https://graph.facebook.com/{V}'
+V='v26.0'; IG='17841457871898044'; G=f'https://graph.facebook.com/{V}'
 def call(method,path,params=None):
     data=urllib.parse.urlencode(params or {}).encode() if method=='POST' else None
     url=G+path+('' if method=='POST' or not params else '?'+urllib.parse.urlencode(params))
