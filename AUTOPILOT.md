@@ -3,6 +3,10 @@
 Goal: keep the Instagram account up to date on Hammarby (Bajen) transfer news, fully automatically.
 No human approval. Be EARLY on rumours: post a credible rumour rather than miss it.
 
+## 0. Queue first
+If posts/ holds a <slug>.jpg + <slug>.txt pair whose slug is not in state/posted.json, publish those first
+(oldest slug first, step 5) before looking for news. They count toward the 3-post limit.
+
 ## 1. Find news (last 48 h)
 Sources reachable from the cloud: bollsvenskan.se, fotbolltransfers.com, www.fotbollskanalen.se,
 www.hammarbyfotboll.se (official: "Klart"), plus web search (Aftonbladet, Expressen, FotbollDirekt).
