@@ -12,7 +12,16 @@ R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 s=json.load(open(sys.argv[1]))
 slug=s['slug']; work=os.path.join(R,'build',slug); os.makedirs(work,exist_ok=True)
 bg=os.path.join(work,'bg.jpg')
-subprocess.run(['python3',os.path.join(R,'tools/fx.py'),s['photo'],bg],check=True)
+if s.get('photo'):
+    subprocess.run(['python3',os.path.join(R,'tools/fx.py'),s['photo'],bg],check=True)
+else:
+    # No photo available: plain bottle-green card with grain and a soft vignette (text-only Rykte/Klart).
+    import numpy as np
+    H,W=1350,1080; yy,xx=np.mgrid[0:H,0:W]
+    d=np.sqrt(((xx-W/2)/W)**2+((yy-H*0.4)/H)**2)
+    base=np.array([31,58,44],np.float32)*(1.08-0.35*np.clip(d-0.2,0,1))[...,None]
+    g=np.random.default_rng(7).normal(0,7,(H,W,1))
+    Image.fromarray(np.clip(base+g,0,255).astype('uint8')).save(bg,quality=94)
 third=''
 if s.get('third'):
     third=f"<small>{html.escape(s.get('third_label',''))}</small>{html.escape(s['third'])}"

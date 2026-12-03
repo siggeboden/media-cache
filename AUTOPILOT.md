@@ -18,6 +18,8 @@ At most 3 posts per run, Klart first.
 ## 2. Photo
 Player photo from hammarbyfotboll.se / cdn.sanity.io (squad page or news article), or Wikimedia Commons.
 Prefer an action shot with the face in the upper half. No photo credit anywhere (owner holds the rights).
+If no usable photo can be fetched (other clubs' players often aren't reachable), DO NOT skip the news:
+leave "photo" out of the spec and make_post.py renders a text-only card on bottle green. Being early beats having a photo.
 
 ## 3. Image
 Write a spec and run `python3 tools/make_post.py spec.json` -> posts/<slug>.jpg (1080x1350 JPEG).
