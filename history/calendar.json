@@ -116,10 +116,11 @@
   "md": "12-24",
   "year": 1929,
   "title": "Glad Nacka",
-  "text": "Lennart \"Nacka\" Skoglund föds på julafton. Varje 24 december samlas hundratals vid statyn på Katarina Bangata (Nackas Hörna) för att fira honom.",
+  "text": "Del 3 av 3 i Trippel-Nacka. Lennart \"Nacka\" Skoglund föds på julafton. Varje 24 december samlas hundratals vid statyn på Katarina Bangata (Nackas Hörna) för att fira honom.",
   "source": "https://en.wikipedia.org/wiki/Lennart_Skoglund",
   "sure": true,
-  "always": true
+  "always": true,
+  "series": "trippel-nacka"
  },
  {
   "md": "07-08",
@@ -179,5 +180,25 @@
   "source": "https://fotbollsthlm.se/hammarby/upplast-dokument-nackas-minne-skandalturneringen-som-forsvann/",
   "sure": true,
   "photo_hint": "Alexander Östlund i Hammarbytröja 2003-2004, eller Globen"
+ },
+ {
+  "md": "12-22",
+  "year": null,
+  "title": "Dan före dan före Nacka",
+  "text": "Del 1 av 3 i Trippel-Nacka. Teaser: om två dagar fyller Söders största fotbollshjärta år. Fråga följarna om deras bästa Nacka-minne eller -historia. Ingen årtalsgissning, inga påhitt.",
+  "source": "https://en.wikipedia.org/wiki/Lennart_Skoglund",
+  "sure": true,
+  "always": true,
+  "series": "trippel-nacka"
+ },
+ {
+  "md": "12-23",
+  "year": 1984,
+  "title": "Dan före dan: Vi ses vid målet",
+  "text": "Del 2 av 3 i Trippel-Nacka. Statyn \"Vi ses vid målet\" av Olle Aldrin restes 1984 utanför Nackas barndomshem på Katarina Bangata, och sedan 2000 heter platsen Nackas Hörna. Påminn om samlingen vid statyn imorgon.",
+  "source": "https://en.wikipedia.org/wiki/Lennart_Skoglund",
+  "sure": true,
+  "always": true,
+  "series": "trippel-nacka"
  }
 ]
