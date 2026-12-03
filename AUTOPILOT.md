@@ -27,7 +27,9 @@ Write a spec and run `python3 tools/make_post.py spec.json` -> posts/<slug>.jpg 
 Look at the JPEG before publishing; if the name covers the face, choose another photo.
 
 ## 4. Caption (Swedish, posts/<slug>.txt)
-Cheeky Söder voice, self-irony after losing the 2026 title on the last day (never the old "IK Rasbiologi" joke).
+Kaxig, confident Söder voice: cocky, proud, a bit provocative toward rivals (AIK, Djurgården, Göteborg clubs).
+Do NOT keep mentioning the lost 2026 title / guldstrid: at most once in a while, never as the default punchline.
+Never the old "IK Rasbiologi" joke.
 Open with the news in one line ("X till Y? Ryktas!" / "X är klar för Y!"), 2-4 sentences with facts and source
 ("Enligt Aftonbladet ..."), end with a question to the fans. No emojis.
 2-5 hashtags, always starting `#hammarby #bajen`, e.g. `#sillyseason #allsvenskan`.
