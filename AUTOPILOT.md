@@ -54,13 +54,15 @@ Reply to each worthwhile one with `python3 tools/ig_comments.py reply <comment_i
 - Friendly banter is fine; be generous and kind, never mock or pile on; never insult a person, never anything about looks, ethnicity, religion, sexuality, health or violence.
 - Skip trolls, spam, bots, hate, and anything sensitive (injuries, deaths, legal matters): don't reply, just leave them (they get re-listed; that's fine).
 - Max 15 replies per run.
+- After each reply, log it in the approval page's database (ArtifactData set, url https://claude.ai/artifact/CVWD7c9f5WGzNcUDL2G1Ws,
+  collection `replies`, doc_id = comment id, data {at: ISO time, post: permalink, from_user, their_text, our_reply}).
 If the call fails with a permission error, note it in the summary and continue with the rest.
 
-## 7. Kommentarsförslag (in the final summary, once a day: the 08:41 run only)
-Never comment on other accounts yourself. Propose instead; the owner approves each one, and only an approved comment
-is posted later (manually or by a session with access to his browser), with exactly the approved text.
-Find 2-3 fresh (last 24 h) Hammarby posts from big accounts (@sportbladet/@aftonbladet, @expressensport,
-@fotbollskanalen, @hammarbyfotboll, @allsvenskan). For each, list: number, link to the post, what it is about (one line),
-and ONE suggested comment: substantive and relevant to the post (an opinion, a fact, a sharp take), proud but humble Söder voice with self-irony, never snarky or mocking,
-max 2 sentences, no links, no hashtags, no "follow us", never rude to individuals.
-End with: "Svara t.ex. 'Godkänn 1 och 3' så postar jag exakt de kommentarerna."
+## 7. Post approved comments on other accounts (every run)
+Suggestions are made by a separate 08:25 run (see COMMENTS.md) and shown on https://claude.ai/artifact/CVWD7c9f5WGzNcUDL2G1Ws.
+The owner ticks Go and presses Kör!, which sets status `queued`. In every run:
+1. ArtifactData query, collection `suggestions`, where status == queued.
+2. If Claude in Chrome tools (mcp__claude-in-chrome__*) are available: open post_url in a NEW tab, post EXACTLY the `comment`
+   text (no edits) as @sillybajen, then update the doc: status `posted`, posted_at. On failure: status `failed`, note = short reason.
+3. If Chrome is not available, leave them `queued` (a later run or the owner's thread posts them) and say so in the summary.
+Never post anything that is not `queued` on that page, and never change the approved text.

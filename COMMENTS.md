@@ -1,0 +1,15 @@
+# Daily comment suggestions (08:25 run)
+
+Goal: grow @sillybajen by leaving good comments on big accounts' Hammarby posts. We NEVER post here; we only suggest.
+Page: https://claude.ai/artifact/CVWD7c9f5WGzNcUDL2G1Ws (collections: `suggestions`, `replies`).
+
+1. Find 2-3 fresh (last 24 h) Hammarby posts from big accounts (@sportbladet/@aftonbladet, @expressensport,
+   @fotbollskanalen, @hammarbyfotboll, @allsvenskan; Instagram posts, or the matching news article if IG cannot be read).
+   Skip posts already in `suggestions` (same post_url).
+2. For each, ONE suggested comment in Swedish: substantive and relevant (an opinion, a fact, a warm take), proud but
+   humble Söder voice with self-irony and compassion, never snarky, mocking or trolling, max 2 sentences, no links,
+   no hashtags, no "follow us", never rude to anyone. Rarely mention the lost 2026 title.
+3. Write each with ArtifactData set: collection `suggestions`, doc_id `<YYYY-MM-DD>-<n>`, data
+   {date, created_at: ISO time, account: "@name", post_url (https), post_text: the caption or a 1-3 sentence summary,
+   image: an https image URL of the post if you have one (optional), comment, status: "pending"}.
+4. Final summary: one line, e.g. "3 förslag klara på sidan".
