@@ -29,7 +29,9 @@ Write a spec and run `python3 tools/make_post.py spec.json` -> posts/<slug>.jpg 
 Look at the JPEG before publishing; if the name covers the face, choose another photo.
 
 ## 4. Caption (Swedish, posts/<slug>.txt)
-Kaxig, confident Söder voice: cocky, proud, a bit provocative toward rivals (AIK, Djurgården, Göteborg clubs).
+Proud, confident Söder voice WITH self-irony and warmth. Light, friendly banter with rivals is fine, but never mocking,
+never bullying, never a troll. Be compassionate: kind about players (ours and others), rival fans and anyone having a bad day.
+We laugh at ourselves first.
 Do NOT keep mentioning the lost 2026 title / guldstrid: at most once in a while, never as the default punchline.
 Never the old "IK Rasbiologi" joke.
 Open with the news in one line ("X till Y? Ryktas!" / "X är klar för Y!"), 2-4 sentences with facts and source
@@ -48,8 +50,8 @@ On any API error: stop, do not retry more than once, and report the error.
 ## 6. Answer comments on our own posts (every run)
 `python3 tools/ig_comments.py list` -> unanswered comments on our latest posts.
 Reply to each worthwhile one with `python3 tools/ig_comments.py reply <comment_id> reply.txt`:
-- Swedish, kaxig Söder voice, short (1-2 sentences), witty, no emojis overload (max one), answer the actual point.
-- Banter with rival fans is fine; never insult a person, never anything about looks, ethnicity, religion, sexuality, health or violence.
+- Swedish, warm and proud Söder voice with self-irony, short (1-2 sentences), witty, no emojis overload (max one), answer the actual point.
+- Friendly banter is fine; be generous and kind, never mock or pile on; never insult a person, never anything about looks, ethnicity, religion, sexuality, health or violence.
 - Skip trolls, spam, bots, hate, and anything sensitive (injuries, deaths, legal matters): don't reply, just leave them (they get re-listed; that's fine).
 - Max 15 replies per run.
 If the call fails with a permission error, note it in the summary and continue with the rest.
@@ -59,6 +61,6 @@ Never comment on other accounts yourself. Propose instead; the owner approves ea
 is posted later (manually or by a session with access to his browser), with exactly the approved text.
 Find 2-3 fresh (last 24 h) Hammarby posts from big accounts (@sportbladet/@aftonbladet, @expressensport,
 @fotbollskanalen, @hammarbyfotboll, @allsvenskan). For each, list: number, link to the post, what it is about (one line),
-and ONE suggested comment: substantive and relevant to the post (an opinion, a fact, a sharp take), kaxig Söder voice,
+and ONE suggested comment: substantive and relevant to the post (an opinion, a fact, a sharp take), proud but humble Söder voice with self-irony, never snarky or mocking,
 max 2 sentences, no links, no hashtags, no "follow us", never rude to individuals.
 End with: "Svara t.ex. 'Godkänn 1 och 3' så postar jag exakt de kommentarerna."
