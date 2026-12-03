@@ -66,9 +66,11 @@ Correct spellings matter (check the club site).
 2. Wait until `https://raw.githubusercontent.com/<owner>/<repo>/<branch>/posts/<slug>.jpg` returns 200.
 3. `python3 tools/ig_publish.py <that url> posts/<slug>.txt` (auth comes from the environment's Network secret;
    `python3 tools/ig_publish.py --check` tests it).
-4. Story: `python3 tools/make_story.py posts/<slug>.jpg` makes posts/<slug>-story.jpg (1080x1920, "NYTT INLÄGG").
-   Push it, wait for the raw URL, then `python3 tools/ig_publish.py --story <raw url of -story.jpg>`.
-   For the Sunday carousel use the cover slide with label "VECKANS RYKTEN". A failed story never blocks the feed post; note it.
+4. Story teaser (after every feed post): `python3 tools/make_story.py <TYPE> posts/<slug>-story.mp4` where TYPE is
+   the post's tag (RYKTE, KLART, DEN HÄR DAGEN, VECKANS RYKTEN...). It is a 6 s 9:16 video with the animated
+   "EXTRA, EXTRA!" megaphone and ONLY the type: never name, photo, club or any hint of who/what (owner's rule).
+   Push it, wait for the raw URL, then `python3 tools/ig_publish.py --story <raw url of the .mp4>`.
+   A failed story never blocks the feed post; note it in the summary.
 5. Append {slug, player, type, date, permalink, story: true/false} to state/posted.json, commit, push.
 On any API error: stop, do not retry more than once, and report the error.
 

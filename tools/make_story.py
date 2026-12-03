@@ -1,30 +1,37 @@
-"""Make a 1080x1920 Story version of a feed post image.
-usage: python3 tools/make_story.py posts/<slug>.jpg [label]   -> posts/<slug>-story.jpg
-label defaults to "NYTT INLÄGG". Chalk on bottle green, soft gradient, grain.
+"""Make a 9:16 teaser Story VIDEO for a new feed post. It reveals only the post type, never who/what.
+usage: python3 tools/make_story.py <TYPE> <out.mp4>
+TYPE e.g. RYKTE, KLART, "DEN HÄR DAGEN", "VECKANS RYKTEN".
+Output: 1080x1920 H.264 MP4, 6 s, with the animated "EXTRA, EXTRA!" megaphone (assets/extra-vit.gif).
 """
-import sys,os
+import sys,os,subprocess,tempfile
 import numpy as np
-from PIL import Image,ImageDraw,ImageFont,ImageFilter
+from PIL import Image,ImageDraw,ImageFont
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-src=sys.argv[1]; label=sys.argv[2] if len(sys.argv)>2 else 'NYTT INLÄGG'
-out=src[:-4]+'-story.jpg'
+typ=sys.argv[1].upper(); out=sys.argv[2]
 W,H=1080,1920; CH=(243,241,235)
 yy,xx=np.mgrid[0:H,0:W]
-d=np.sqrt(((xx-W/2)/W)**2+((yy-H*0.45)/H)**2)
-base=np.array([31,58,44],np.float32)*(1.1-0.4*np.clip(d-0.15,0,1))[...,None]
+d=np.sqrt(((xx-W/2)/W)**2+((yy-H*0.42)/H)**2)
+base=np.array([31,58,44],np.float32)*(1.12-0.45*np.clip(d-0.12,0,1))[...,None]
 base+=np.random.default_rng(3).normal(0,6,(H,W,1))
 im=Image.fromarray(np.clip(base,0,255).astype('uint8'))
-post=Image.open(src).convert('RGB').resize((880,1100),Image.LANCZOS)
-sh=Image.new('L',(W,H),0); ImageDraw.Draw(sh).rectangle([100,330,980,1430],fill=150)
-sh=sh.filter(ImageFilter.GaussianBlur(28))
-im=Image.composite(Image.new('RGB',(W,H),(8,18,12)),im,sh)
-im.paste(post,(100,310))
 dr=ImageDraw.Draw(im)
-f=ImageFont.truetype(os.path.join(R,'assets/ArchivoExpanded-ExtraBold.ttf'),40)
-tw=dr.textlength(label,font=f); x=100
-dr.rectangle([x,170,x+tw+48,240],fill=CH); dr.text((x+24,182),label,font=f,fill=(31,58,44))
-g=ImageFont.truetype(os.path.join(R,'assets/YoungSerif-Regular.ttf'),64)
-dr.text((100,1500),'Läs mer i flödet',font=g,fill=CH)
-s=ImageFont.truetype(os.path.join(R,'assets/Archivo-Medium.ttf'),34)
-dr.text((100,1595),'Tryck på profilen och kolla senaste inlägget.',font=s,fill=(200,206,200))
-im.save(out,quality=92,subsampling=0); print(out)
+size=200 if len(typ)<=6 else 150 if len(typ)<=9 else 116
+f=ImageFont.truetype(os.path.join(R,'assets/YoungSerif-Regular.ttf'),size)
+words=typ.split(' ') if len(typ)>9 else [typ]
+y=1180
+for w in words:
+    tw=dr.textlength(w,font=f); dr.text(((W-tw)/2,y),w,font=f,fill=CH); y+=int(size*1.1)
+s=ImageFont.truetype(os.path.join(R,'assets/ArchivoExpanded-ExtraBold.ttf'),40)
+t='NYTT I FLÖDET'; tw=dr.textlength(t,font=s)
+y+=40; dr.line([(W/2-200,y),(W/2+200,y)],fill=CH,width=3)
+dr.text(((W-tw)/2,y+40),t,font=s,fill=CH)
+fl=Image.open(os.path.join(R,'assets/flag.png')).convert('RGBA'); fl.thumbnail((120,150))
+im.paste(fl,(W-100-fl.width,H-300-fl.height),fl)
+tmp=tempfile.mkdtemp(); bg=os.path.join(tmp,'bg.png'); im.save(bg)
+subprocess.run(['ffmpeg','-v','error','-y','-loop','1','-t','6','-i',bg,
+ '-ignore_loop','0','-i',os.path.join(R,'assets/extra-vit.gif'),
+ '-f','lavfi','-t','6','-i','anullsrc=r=44100:cl=stereo',
+ '-filter_complex','[1:v]scale=960:-1,format=rgba[ov];[0:v][ov]overlay=60:300:shortest=1,fps=30,format=yuv420p[v]',
+ '-map','[v]','-map','2:a','-t','6','-c:v','libx264','-profile:v','high','-crf','20','-movflags','+faststart',
+ '-c:a','aac','-b:a','128k',out],check=True)
+print(out)

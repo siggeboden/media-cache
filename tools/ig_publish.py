@@ -1,7 +1,7 @@
 """Publish one image to @sillybajen via the Instagram Graph API (Facebook Login flavour).
 usage: python3 tools/ig_publish.py <public_jpeg_url> <caption_file>
        python3 tools/ig_publish.py --carousel <caption_file> <url1> <url2> ... (2-10 images)
-       python3 tools/ig_publish.py --story <public_jpeg_url>   (1080x1920 image story, no caption)
+       python3 tools/ig_publish.py --story <public_url>   (1080x1920 story: .mp4 video or .jpg image, no caption)
 Auth: NO token in code. The cloud environment's Network secret adds
 "Authorization: Bearer <system-user token>" to every request to graph.facebook.com.
 """
@@ -18,13 +18,14 @@ def call(method,path,params=None):
 if sys.argv[1]=='--check':
     print(call('GET',f'/{IG}',{'fields':'username,media_count'})); sys.exit()
 def wait(c):
-    for _ in range(30):
+    for _ in range(60):
         st=call('GET',f'/{c}',{'fields':'status_code'}).get('status_code')
         if st=='FINISHED': return
         if st in('ERROR','EXPIRED'): sys.exit(f'container {c} status {st}')
         time.sleep(5)
 if sys.argv[1]=='--story':
-    c=call('POST',f'/{IG}/media',{'image_url':sys.argv[2],'media_type':'STORIES'})['id']
+    u=sys.argv[2]; k='video_url' if u.lower().endswith(('.mp4','.mov')) else 'image_url'
+    c=call('POST',f'/{IG}/media',{k:u,'media_type':'STORIES'})['id']
 elif sys.argv[1]=='--carousel':
     caption=open(sys.argv[2],encoding='utf-8').read().strip(); urls=sys.argv[3:]
     if not 2<=len(urls)<=10: sys.exit('carousel needs 2-10 images')
