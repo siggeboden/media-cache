@@ -44,3 +44,17 @@ Correct spellings matter (check the club site).
    `python3 tools/ig_publish.py --check` tests it).
 4. Append {slug, player, type, date, permalink} to state/posted.json, commit, push.
 On any API error: stop, do not retry more than once, and report the error.
+
+## 6. Answer comments on our own posts (every run)
+`python3 tools/ig_comments.py list` -> unanswered comments on our latest posts.
+Reply to each worthwhile one with `python3 tools/ig_comments.py reply <comment_id> reply.txt`:
+- Swedish, kaxig Söder voice, short (1-2 sentences), witty, no emojis overload (max one), answer the actual point.
+- Banter with rival fans is fine; never insult a person, never anything about looks, ethnicity, religion, sexuality, health or violence.
+- Skip trolls, spam, bots, hate, and anything sensitive (injuries, deaths, legal matters): don't reply, just leave them (they get re-listed; that's fine).
+- Max 15 replies per run.
+If the call fails with a permission error, note it in the summary and continue with the rest.
+
+## 7. Kommentarstips (in the final summary, once a day: the 08:41 run only)
+We do NOT comment on other accounts automatically (not allowed by Instagram). Instead, find 2-3 fresh (last 24 h)
+Hammarby posts/articles from big accounts (Aftonbladet/Sportbladet, Expressen, Fotbollskanalen, @hammarbyfotboll, @allsvenskan)
+and give for each: the link + one suggested witty comment in our voice that the owner can paste manually.
