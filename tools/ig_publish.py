@@ -1,6 +1,7 @@
 """Publish one image to @sillybajen via the Instagram Graph API (Facebook Login flavour).
 usage: python3 tools/ig_publish.py <public_jpeg_url> <caption_file>
        python3 tools/ig_publish.py --carousel <caption_file> <url1> <url2> ... (2-10 images)
+       python3 tools/ig_publish.py --story <public_jpeg_url>   (1080x1920 image story, no caption)
 Auth: NO token in code. The cloud environment's Network secret adds
 "Authorization: Bearer <system-user token>" to every request to graph.facebook.com.
 """
@@ -22,7 +23,9 @@ def wait(c):
         if st=='FINISHED': return
         if st in('ERROR','EXPIRED'): sys.exit(f'container {c} status {st}')
         time.sleep(5)
-if sys.argv[1]=='--carousel':
+if sys.argv[1]=='--story':
+    c=call('POST',f'/{IG}/media',{'image_url':sys.argv[2],'media_type':'STORIES'})['id']
+elif sys.argv[1]=='--carousel':
     caption=open(sys.argv[2],encoding='utf-8').read().strip(); urls=sys.argv[3:]
     if not 2<=len(urls)<=10: sys.exit('carousel needs 2-10 images')
     kids=[]
