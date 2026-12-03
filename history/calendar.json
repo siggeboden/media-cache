@@ -1,16 +1,173 @@
 [
- {"md":"01-27","year":2013,"title":"Nahir Besara kommer till Hammarby","text":"Nahir Besara skriver på för Hammarby från Assyriska, ett treårskontrakt. Början på en kärlekshistoria.","source":"https://en.wikipedia.org/wiki/Nahir_Besara","sure":true},
- {"md":"02-03","year":2022,"title":"Nahir kommer hem igen","text":"Efter sju år borta skriver Nahir Besara på för Hammarby igen.","source":"https://en.wikipedia.org/wiki/Nahir_Besara","sure":true},
- {"md":"04-10","year":1889,"title":"Hammarby Roddförening bildas","text":"Föreningen grundas som roddklubb, därav roddflaggan.","source":"https://en.wikipedia.org/wiki/Hammarby_Fotboll","sure":true},
- {"md":"04-13","year":2015,"title":"Nahirs klackmål mot Djurgården","text":"Nahir Besara avgör derbyt med en klack, 2–1 till Bajen.","source":"https://en.wikipedia.org/wiki/Nahir_Besara","sure":true},
- {"md":"05-30","year":2021,"title":"Cupmästare för första gången","text":"0–0 mot Häcken och 5–4 på straffar på Tele2 Arena. Herrarnas första cuptitel, inför tomma läktare.","source":"https://en.wikipedia.org/wiki/2021_Svenska_Cupen_final","sure":true},
- {"md":"05-16","year":2026,"title":"Damerna cupmästare igen","text":"1–0 mot Häcken efter förlängning, mål av Mari Nyhagen. Andra raka cuptiteln.","source":"https://www.tv4.se/artikel/tt-260516-svcup1-c8609d0a/hammarby-cupmastare-efter-rysare-sjukaste","sure":true},
- {"md":"06-04","year":2017,"title":"Romulo gör det igen","text":"Derbydödaren Rômulo slår till med två mål när Bajen vinner hemma mot Djurgården.","source":"https://en.wikipedia.org/wiki/R%C3%B4mulo_(footballer,_born_1991)","sure":false,"note":"score 3–1 per Wikipedia wording, verify before posting"},
- {"md":"07-20","year":2013,"title":"Första matchen på nya arenan","text":"Bajen inviger Tele2 Arena mot Örgryte, 0–0 inför 29 175. Dagen före Djurgården.","source":"https://en.wikipedia.org/wiki/3Arena_(Stockholm)","sure":true},
- {"md":"08-13","year":1915,"title":"Fotbollssektionen föds","text":"Hammarby IF startar en fotbollssektion. Två dagar senare: 5–0 mot Västerås SK i första tävlingsmatchen.","source":"https://en.wikipedia.org/wiki/Hammarby_Fotboll","sure":true},
- {"md":"09-29","year":2003,"title":"7–0 mot Enköping","text":"Klubbens största allsvenska seger, delad med 7–0 mot Halmstad 1972.","source":"https://en.wikipedia.org/wiki/Hammarby_Fotboll","sure":true},
- {"md":"10-01","year":1972,"title":"7–0 mot Halmstad","text":"Rekordsegern i allsvenskan.","source":"https://en.wikipedia.org/wiki/Hammarby_Fotboll","sure":true},
- {"md":"10-17","year":2016,"title":"Romulos hattrick i derbyt","text":"Rômulo gör tre mål när Bajen slår Djurgården 4–2. Derbydödaren är född.","source":"https://en.wikipedia.org/wiki/R%C3%B4mulo_(footballer,_born_1991)","sure":true},
- {"md":"10-21","year":2001,"title":"Guldet säkras","text":"3–2 mot Örgryte i näst sista omgången och Hammarby är svenska mästare 2001.","source":"https://en.wikipedia.org/wiki/Hammarby_Fotboll","sure":true},
- {"md":"11-04","year":2018,"title":"Publikrekordet","text":"31 810 på plats mot Häcken, arenans rekord.","source":"https://en.wikipedia.org/wiki/3Arena_(Stockholm)","sure":true}
+ {
+  "md": "01-27",
+  "year": 2013,
+  "title": "Nahir Besara kommer till Hammarby",
+  "text": "Nahir Besara skriver på för Hammarby från Assyriska, ett treårskontrakt. Början på en kärlekshistoria.",
+  "source": "https://en.wikipedia.org/wiki/Nahir_Besara",
+  "sure": true
+ },
+ {
+  "md": "02-03",
+  "year": 2022,
+  "title": "Nahir kommer hem igen",
+  "text": "Efter sju år borta skriver Nahir Besara på för Hammarby igen.",
+  "source": "https://en.wikipedia.org/wiki/Nahir_Besara",
+  "sure": true
+ },
+ {
+  "md": "04-10",
+  "year": 1889,
+  "title": "Hammarby Roddförening bildas",
+  "text": "Föreningen grundas som roddklubb, därav roddflaggan.",
+  "source": "https://en.wikipedia.org/wiki/Hammarby_Fotboll",
+  "sure": true
+ },
+ {
+  "md": "04-13",
+  "year": 2015,
+  "title": "Nahirs klackmål mot Djurgården",
+  "text": "Nahir Besara avgör derbyt med en klack, 2–1 till Bajen.",
+  "source": "https://en.wikipedia.org/wiki/Nahir_Besara",
+  "sure": true
+ },
+ {
+  "md": "05-30",
+  "year": 2021,
+  "title": "Cupmästare för första gången",
+  "text": "0–0 mot Häcken och 5–4 på straffar på Tele2 Arena. Herrarnas första cuptitel, inför tomma läktare.",
+  "source": "https://en.wikipedia.org/wiki/2021_Svenska_Cupen_final",
+  "sure": true
+ },
+ {
+  "md": "05-16",
+  "year": 2026,
+  "title": "Damerna cupmästare igen",
+  "text": "1–0 mot Häcken efter förlängning, mål av Mari Nyhagen. Andra raka cuptiteln.",
+  "source": "https://www.tv4.se/artikel/tt-260516-svcup1-c8609d0a/hammarby-cupmastare-efter-rysare-sjukaste",
+  "sure": true
+ },
+ {
+  "md": "06-04",
+  "year": 2017,
+  "title": "Romulo gör det igen",
+  "text": "Derbydödaren Rômulo slår till med två mål när Bajen vinner hemma mot Djurgården.",
+  "source": "https://en.wikipedia.org/wiki/R%C3%B4mulo_(footballer,_born_1991)",
+  "sure": false,
+  "note": "score 3–1 per Wikipedia wording, verify before posting"
+ },
+ {
+  "md": "07-20",
+  "year": 2013,
+  "title": "Första matchen på nya arenan",
+  "text": "Bajen inviger Tele2 Arena mot Örgryte, 0–0 inför 29 175. Dagen före Djurgården.",
+  "source": "https://en.wikipedia.org/wiki/3Arena_(Stockholm)",
+  "sure": true
+ },
+ {
+  "md": "08-13",
+  "year": 1915,
+  "title": "Fotbollssektionen föds",
+  "text": "Hammarby IF startar en fotbollssektion. Två dagar senare: 5–0 mot Västerås SK i första tävlingsmatchen.",
+  "source": "https://en.wikipedia.org/wiki/Hammarby_Fotboll",
+  "sure": true
+ },
+ {
+  "md": "09-29",
+  "year": 2003,
+  "title": "7–0 mot Enköping",
+  "text": "Klubbens största allsvenska seger, delad med 7–0 mot Halmstad 1972.",
+  "source": "https://en.wikipedia.org/wiki/Hammarby_Fotboll",
+  "sure": true
+ },
+ {
+  "md": "10-01",
+  "year": 1972,
+  "title": "7–0 mot Halmstad",
+  "text": "Rekordsegern i allsvenskan.",
+  "source": "https://en.wikipedia.org/wiki/Hammarby_Fotboll",
+  "sure": true
+ },
+ {
+  "md": "10-17",
+  "year": 2016,
+  "title": "Romulos hattrick i derbyt",
+  "text": "Rômulo gör tre mål när Bajen slår Djurgården 4–2. Derbydödaren är född.",
+  "source": "https://en.wikipedia.org/wiki/R%C3%B4mulo_(footballer,_born_1991)",
+  "sure": true
+ },
+ {
+  "md": "10-21",
+  "year": 2001,
+  "title": "Guldet säkras",
+  "text": "3–2 mot Örgryte i näst sista omgången och Hammarby är svenska mästare 2001.",
+  "source": "https://en.wikipedia.org/wiki/Hammarby_Fotboll",
+  "sure": true
+ },
+ {
+  "md": "11-04",
+  "year": 2018,
+  "title": "Publikrekordet",
+  "text": "31 810 på plats mot Häcken, arenans rekord.",
+  "source": "https://en.wikipedia.org/wiki/3Arena_(Stockholm)",
+  "sure": true
+ },
+ {
+  "md": "12-24",
+  "year": 1929,
+  "title": "Glad Nacka",
+  "text": "Lennart \"Nacka\" Skoglund föds på julafton. Varje 24 december samlas hundratals vid statyn på Katarina Bangata (Nackas Hörna) för att fira honom.",
+  "source": "https://en.wikipedia.org/wiki/Lennart_Skoglund",
+  "sure": true
+ },
+ {
+  "md": "07-08",
+  "year": 1975,
+  "title": "Nacka lämnar oss",
+  "text": "Lennart \"Nacka\" Skoglund dör, 45 år gammal. Söders största fotbollshjärta. Varsam ton, inga skämt.",
+  "source": "https://en.wikipedia.org/wiki/Lennart_Skoglund",
+  "sure": true
+ },
+ {
+  "md": "03-25",
+  "year": 1968,
+  "title": "Dom kallar oss mods",
+  "text": "Filmen om Kenta och Stoffe har premiär. Kenta och Stoffe grips på premiären för bråk.",
+  "source": "https://en.wikipedia.org/wiki/Dom_kallar_oss_mods",
+  "sure": true
+ },
+ {
+  "md": "08-11",
+  "year": 1948,
+  "title": "Kenta fyller år",
+  "text": "Kenta Gustafsson föds i Nacka. Mannen bakom \"Just idag är jag stark\", Bajens hymn.",
+  "source": "https://en.wikipedia.org/wiki/Kenta_(musician)",
+  "sure": true
+ },
+ {
+  "md": "10-16",
+  "year": 1914,
+  "title": "Stickan, mannen som gav oss Bajen",
+  "text": "Stig \"Stickan\" Andersson föds. Han sägs ha myntat smeknamnet \"Bajen\" under en Englandsturné 1946.",
+  "source": "https://en.wikipedia.org/wiki/Stig_Emanuel_Andersson",
+  "sure": true
+ },
+ {
+  "md": "",
+  "year": 1980,
+  "title": "Kenta i Melodifestivalen",
+  "text": "Kenta sjunger \"Utan att fråga\" och slutar sexa i finalen.",
+  "source": "https://mellopedia.svt.se/index.php/Kenta_Gustafsson",
+  "sure": false,
+  "note": "no exact date found; find the 1980 final date before use"
+ },
+ {
+  "md": "",
+  "year": 1999,
+  "title": "Sören Cratz tar över Bajen",
+  "text": "Cratz blir tränare 1999 och leder Hammarby till SM-guld 2001.",
+  "source": "https://en.wikipedia.org/wiki/S%C3%B6ren_Cratz",
+  "sure": false,
+  "note": "no exact start date found"
+ }
 ]
