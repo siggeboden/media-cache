@@ -118,7 +118,8 @@
   "title": "Glad Nacka",
   "text": "Lennart \"Nacka\" Skoglund föds på julafton. Varje 24 december samlas hundratals vid statyn på Katarina Bangata (Nackas Hörna) för att fira honom.",
   "source": "https://en.wikipedia.org/wiki/Lennart_Skoglund",
-  "sure": true
+  "sure": true,
+  "always": true
  },
  {
   "md": "07-08",

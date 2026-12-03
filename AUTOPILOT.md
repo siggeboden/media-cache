@@ -18,7 +18,8 @@ At most 3 posts per run, Klart first.
 ## 1b. Quiet day: "Den här dagen" (max one per day)
 If a run finds NO new Klart/Rykte to post, and no "Den här dagen" post has been made today (check state/posted.json,
 type "historia"), look in history/calendar.json for an entry whose md equals today's MM-DD (Stockholm). Only use
-entries with "sure": true (verify a "sure": false one with a second source first, or skip it). If none matches today,
+entries with "sure": true (verify a "sure": false one with a second source first, or skip it). Entries with "always": true (e.g. Glad Nacka 24/12) are posted in the first run of that day even if there is news.
+If none matches today,
 do nothing (never invent dates). Post it with the Historia template: tag "DEN HÄR DAGEN", the year big, the title,
 and a short warm caption (pride + self-irony). Record it in state/posted.json with type "historia".
 New verified dates may be appended to history/calendar.json (include source URL).
