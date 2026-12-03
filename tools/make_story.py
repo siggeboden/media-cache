@@ -1,5 +1,6 @@
 """Make a 9:16 teaser Story VIDEO for a new feed post. It reveals only the post type, never who/what.
-usage: python3 tools/make_story.py <TYPE> <out.mp4>
+usage: python3 tools/make_story.py <TYPE> <out.mp4> [post_image.jpg]
+With a post image: it becomes a heavily blurred, green-toned background (mood only, nobody recognisable).
 TYPE e.g. RYKTE, KLART, "DEN HÄR DAGEN", "VECKANS RYKTEN".
 Output: 1080x1920 H.264 MP4, 6 s, with the animated "EXTRA, EXTRA!" megaphone (assets/extra-vit.gif).
 """
@@ -7,13 +8,21 @@ import sys,os,subprocess,tempfile
 import numpy as np
 from PIL import Image,ImageDraw,ImageFont
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-typ=sys.argv[1].upper(); out=sys.argv[2]
+typ=sys.argv[1].upper(); out=sys.argv[2]; photo=sys.argv[3] if len(sys.argv)>3 else None
 W,H=1080,1920; CH=(243,241,235)
 yy,xx=np.mgrid[0:H,0:W]
 d=np.sqrt(((xx-W/2)/W)**2+((yy-H*0.42)/H)**2)
 base=np.array([31,58,44],np.float32)*(1.12-0.45*np.clip(d-0.12,0,1))[...,None]
 base+=np.random.default_rng(3).normal(0,6,(H,W,1))
 im=Image.fromarray(np.clip(base,0,255).astype('uint8'))
+if photo:
+    from PIL import ImageFilter
+    ph=Image.open(photo).convert('L'); ph=ph.crop((0,int(ph.height*0.11),ph.width,int(ph.height*0.58)))  # skip tag and name text
+    r=max(W/ph.width,H/ph.height)
+    ph=ph.resize((int(ph.width*r)+1,int(ph.height*r)+1)); x=(ph.width-W)//2; ph=ph.crop((x,0,x+W,H)).filter(ImageFilter.GaussianBlur(18))
+    l=np.asarray(ph).astype(np.float32)[...,None]/255
+    tint=np.clip(np.array([31,58,44],np.float32)*0.6+l*np.array([150,170,155],np.float32),0,255)
+    im=Image.fromarray(np.clip(np.asarray(im).astype(np.float32)*0.25+tint*0.75,0,255).astype('uint8'))
 dr=ImageDraw.Draw(im)
 size=200 if len(typ)<=6 else 150 if len(typ)<=9 else 116
 f=ImageFont.truetype(os.path.join(R,'assets/YoungSerif-Regular.ttf'),size)
