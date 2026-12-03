@@ -200,5 +200,32 @@
   "sure": true,
   "always": true,
   "series": "trippel-nacka"
+ },
+ {
+  "md": "11-06",
+  "year": 1985,
+  "title": "Avancemang i Paisley",
+  "text": "UEFA-cupen, andra omgången: Hammarby vinner 2–1 borta mot St Mirren efter 3–3 hemma, 5–4 totalt och vidare till åttondelsfinal.",
+  "source": "https://en.wikipedia.org/wiki/1985%E2%80%9386_UEFA_Cup",
+  "sure": false,
+  "note": "round-level date from the 1985-86 UEFA Cup schedule; confirm the exact match day with a second source before posting"
+ },
+ {
+  "md": "11-27",
+  "year": 1985,
+  "title": "Bajen slår Köln",
+  "text": "UEFA-cupen, tredje omgången: Hammarby slår västtyska 1. FC Köln med 2–1 på hemmaplan.",
+  "source": "https://en.wikipedia.org/wiki/1985%E2%80%9386_UEFA_Cup",
+  "sure": false,
+  "note": "round-level date; confirm exact day first"
+ },
+ {
+  "md": "12-11",
+  "year": 1985,
+  "title": "Europasagan tar slut i Köln",
+  "text": "Returen i Köln: 1–3, och Hammarby är ute med 3–4 totalt efter en europahöst att minnas. Ton: stolt och med självdistans.",
+  "source": "https://en.wikipedia.org/wiki/1985%E2%80%9386_UEFA_Cup",
+  "sure": false,
+  "note": "round-level date; confirm exact day first"
  }
 ]
