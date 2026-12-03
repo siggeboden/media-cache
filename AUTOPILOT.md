@@ -6,6 +6,9 @@ No human approval. Be EARLY on rumours: post a credible rumour rather than miss 
 ## 0. Queue first
 If posts/ holds a <slug>.jpg + <slug>.txt pair whose slug is not in state/posted.json, publish those first
 (oldest slug first, step 5) before looking for news. They count toward the 3-post limit.
+Carousels: a posts/<slug>.carousel.json ({"slides":[paths...], "story":"TYPE"}) + posts/<slug>.txt is a queued carousel:
+push, wait until every slide's raw URL returns 200, then `python3 tools/ig_publish.py --carousel posts/<slug>.txt <urls...>`,
+then the story teaser with its "story" TYPE (step 5.4), and record <slug> in state/posted.json.
 
 ## 1. Find news (last 48 h)
 Sources reachable from the cloud: bollsvenskan.se, fotbolltransfers.com, www.fotbollskanalen.se,
