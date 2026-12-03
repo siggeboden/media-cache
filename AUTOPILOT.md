@@ -54,7 +54,11 @@ Reply to each worthwhile one with `python3 tools/ig_comments.py reply <comment_i
 - Max 15 replies per run.
 If the call fails with a permission error, note it in the summary and continue with the rest.
 
-## 7. Kommentarstips (in the final summary, once a day: the 08:41 run only)
-We do NOT comment on other accounts automatically (not allowed by Instagram). Instead, find 2-3 fresh (last 24 h)
-Hammarby posts/articles from big accounts (Aftonbladet/Sportbladet, Expressen, Fotbollskanalen, @hammarbyfotboll, @allsvenskan)
-and give for each: the link + one suggested witty comment in our voice that the owner can paste manually.
+## 7. Kommentarsförslag (in the final summary, once a day: the 08:41 run only)
+Never comment on other accounts yourself. Propose instead; the owner approves each one, and only an approved comment
+is posted later (manually or by a session with access to his browser), with exactly the approved text.
+Find 2-3 fresh (last 24 h) Hammarby posts from big accounts (@sportbladet/@aftonbladet, @expressensport,
+@fotbollskanalen, @hammarbyfotboll, @allsvenskan). For each, list: number, link to the post, what it is about (one line),
+and ONE suggested comment: substantive and relevant to the post (an opinion, a fact, a sharp take), kaxig Söder voice,
+max 2 sentences, no links, no hashtags, no "follow us", never rude to individuals.
+End with: "Svara t.ex. 'Godkänn 1 och 3' så postar jag exakt de kommentarerna."
