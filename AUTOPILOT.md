@@ -53,6 +53,12 @@ Every Sunday the 16:41 run posts a carousel summing up the week's rumours (Mon-S
 Older notes call this carousel "Hört på Söder"; the name is now "Viskningar från Söder".
 
 ## 2. Photo
+PHOTO FIRST (owner's rule): Google/search the player and use a real photo, preferably in Hammarby kit and in action.
+Good sources: the player's page on hammarbyfotboll.se (images on cdn.sanity.io / media.hammarbyfotboll.se), club news
+articles, news sites (og:image), Bing/Google image results. Verify it is the right player. Crop to 4:5 with the face in
+the upper part (never under text). Text-only green cards are a LAST resort, only when no photo of the player exists at all.
+For carousels, every player slide gets a photo.
+
 Player photo from hammarbyfotboll.se / cdn.sanity.io (squad page or news article), or Wikimedia Commons.
 Prefer an action shot with the face in the upper half. No photo credit anywhere (owner holds the rights).
 If no usable photo can be fetched (other clubs' players often aren't reachable), DO NOT skip the news:

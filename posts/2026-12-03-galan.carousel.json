@@ -1,0 +1,11 @@
+{
+ "type": "carousel",
+ "story": "BAJENGALAN",
+ "slides": [
+  "posts/2026-12-03-galan-1.jpg",
+  "posts/2026-12-03-galan-2.jpg",
+  "posts/2026-12-03-galan-3.jpg",
+  "posts/2026-12-03-galan-4.jpg",
+  "posts/2026-12-03-galan-5.jpg"
+ ]
+}
