@@ -1,0 +1,38 @@
+# Autopilot runbook (read by the scheduled cloud run)
+
+Goal: keep the Instagram account up to date on Hammarby (Bajen) transfer news, fully automatically.
+No human approval. Be EARLY on rumours: post a credible rumour rather than miss it.
+
+## 1. Find news (last 48 h)
+Sources reachable from the cloud: bollsvenskan.se, fotbolltransfers.com, www.fotbollskanalen.se,
+www.hammarbyfotboll.se (official: "Klart"), plus web search (Aftonbladet, Expressen, FotbollDirekt).
+Svenska Fans blocks cloud IPs; skip it.
+Classify each item: **Klart** (club or player confirmed) or **Rykte** (named media report).
+Skip anything already in state/posted.json (match on player + type). A Rykte that later becomes Klart gets a new Klart post.
+At most 3 posts per run, Klart first.
+
+## 2. Photo
+Player photo from hammarbyfotboll.se / cdn.sanity.io (squad page or news article), or Wikimedia Commons.
+Prefer an action shot with the face in the upper half. No photo credit anywhere (owner holds the rights).
+
+## 3. Image
+Write a spec and run `python3 tools/make_post.py spec.json` -> posts/<slug>.jpg (1080x1350 JPEG).
+- Rykte: tag "Rykte", name, position, age. Nothing else.
+- Klart: tag "Klart", name, position, age, third_label "TILL"/"FRÅN" + club, or third "Fri transfer".
+- Name at the bottom over the soft green gradient. Never text over a face. Never "Silly Bajen" in the image.
+Look at the JPEG before publishing; if the name covers the face, choose another photo.
+
+## 4. Caption (Swedish, posts/<slug>.txt)
+Cheeky Söder voice, self-irony after losing the 2026 title on the last day (never the old "IK Rasbiologi" joke).
+Open with the news in one line ("X till Y? Ryktas!" / "X är klar för Y!"), 2-4 sentences with facts and source
+("Enligt Aftonbladet ..."), end with a question to the fans. No emojis.
+2-5 hashtags, always starting `#hammarby #bajen`, e.g. `#sillyseason #allsvenskan`.
+Correct spellings matter (check the club site).
+
+## 5. Publish
+1. `git add posts state && git commit && git push` (public repo, default branch).
+2. Wait until `https://raw.githubusercontent.com/<owner>/<repo>/<branch>/posts/<slug>.jpg` returns 200.
+3. `python3 tools/ig_publish.py <that url> posts/<slug>.txt` (auth comes from the environment's Network secret;
+   `python3 tools/ig_publish.py --check` tests it).
+4. Append {slug, player, type, date, permalink} to state/posted.json, commit, push.
+On any API error: stop, do not retry more than once, and report the error.
