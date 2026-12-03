@@ -18,6 +18,18 @@ Classify each item: **Klart** (club or player confirmed) or **Rykte** (named med
 Skip anything already in state/posted.json (match on player + type). A Rykte that later becomes Klart gets a new Klart post.
 At most 3 posts per run, Klart first.
 
+## 1a. Landslag (national and youth national teams) - ONLY current Hammarby players
+Squad filter: state/squad.json ({"updated": date, "players": [names]}). If it is missing or older than 7 days, rebuild it
+from the men's first-team squad on hammarbyfotboll.se (or Wikipedia "Hammarby Fotboll" current squad); remove sold players.
+Watch: svenskfotboll.se (A-landslaget, U21, U19, U17 call-ups and match reports), other countries' federations and news for
+foreign Bajen players, plus Fotbollskanalen/Aftonbladet/Expressen. Only post when a player in squad.json:
+- is called up (uttagen) to a national or youth national team: tag "UTTAGEN", name, label1 "LANDSLAG", position e.g. "Sverige U21",
+  label2 "SAMLING", age e.g. "Mars" (age_suffix "");
+- scores, assists, or is named player of the match in a national-team game: tag "LANDSLAGET", name, label1 "MATCH",
+  position e.g. "Sverige–Danmark 2–1", label2 "INSATS", age e.g. "Mål + assist".
+One post can bundle several Bajen players from the same squad announcement. Never post about non-Hammarby players.
+Caption: proud and warm. Record with type "landslag" in state/posted.json. Counts toward the 3-post limit.
+
 ## 1b. Quiet day: "Den här dagen" (max one per day)
 If a run finds NO new Klart/Rykte to post, and no "Den här dagen" post has been made today (check state/posted.json,
 type "historia"), look in history/calendar.json for an entry whose md equals today's MM-DD (Stockholm). Only use
