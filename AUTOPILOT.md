@@ -15,6 +15,27 @@ Classify each item: **Klart** (club or player confirmed) or **Rykte** (named med
 Skip anything already in state/posted.json (match on player + type). A Rykte that later becomes Klart gets a new Klart post.
 At most 3 posts per run, Klart first.
 
+## 1b. Quiet day: "Den här dagen" (max one per day)
+If a run finds NO new Klart/Rykte to post, and no "Den här dagen" post has been made today (check state/posted.json,
+type "historia"), look in history/calendar.json for an entry whose md equals today's MM-DD (Stockholm). Only use
+entries with "sure": true (verify a "sure": false one with a second source first, or skip it). If none matches today,
+do nothing (never invent dates). Post it with the Historia template: tag "DEN HÄR DAGEN", the year big, the title,
+and a short warm caption (pride + self-irony). Record it in state/posted.json with type "historia".
+New verified dates may be appended to history/calendar.json (include source URL).
+
+## 1c. Sunday: "Viskningar från Söder" (weekly carousel, the Sunday 16:41 run only)
+Every Sunday the 16:41 run posts a carousel summing up the week's rumours (Mon-Sun):
+- Slide 1: cover, tag "VECKANS RYKTEN", name "Viskningar<br>från Söder", label1 "VECKA", position = ISO week number,
+  label2 "RYKTEN", age = count, age_suffix "" (text-only card, or a crowd/arena photo with no faces under text).
+- Then one slide per rumour from this week's Rykte/Klart posts and other rumours seen in sources (max 9), each a
+  make_post.py card: tag = current status "LEVER" (still alive), "KLART" (confirmed) or "DÖTT" (dead/denied),
+  name, label1 "POSITION", label2 "ÅLDER" as usual. Re-check each rumour's status in the sources first.
+- Caption: short warm summary with self-irony, one line per rumour with its status, end with a question to the fans.
+- Publish: `python3 tools/ig_publish.py --carousel caption.txt <url1> <url2> ...` (all images pushed first).
+- Record in state/posted.json with type "viskningar" and the ISO week. Skip if fewer than 2 rumours that week
+  (then post nothing extra).
+Older notes call this carousel "Hört på Söder"; the name is now "Viskningar från Söder".
+
 ## 2. Photo
 Player photo from hammarbyfotboll.se / cdn.sanity.io (squad page or news article), or Wikimedia Commons.
 Prefer an action shot with the face in the upper half. No photo credit anywhere (owner holds the rights).

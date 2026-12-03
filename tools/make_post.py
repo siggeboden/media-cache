@@ -28,7 +28,7 @@ if s.get('third'):
 longest=max(len(x) for x in s['name'].split('<br>'))
 size=124 if longest<=12 else 112 if longest<=15 else 96
 t=open(os.path.join(R,'templates/post.html')).read()
-for k,v in {'BG':'bg.jpg','TAG':s['tag'],'NAME':s['name'],'NAME_SIZE':str(size),'POSITION':s['position'],'AGE':str(s['age']),'THIRD':third}.items():
+for k,v in {'BG':'bg.jpg','TAG':s['tag'],'NAME':s['name'],'NAME_SIZE':str(size),'POSITION':s['position'],'AGE':str(s['age']),'THIRD':third,'L1':html.escape(s.get('label1','POSITION')),'L2':html.escape(s.get('label2','ÅLDER')),'AGE_SUFFIX':s.get('age_suffix',' år')}.items():
     t=t.replace('{{'+k+'}}',v)
 t=t.replace('../assets/',os.path.join(R,'assets')+'/')
 h=os.path.join(work,'post.html'); open(h,'w').write(t)

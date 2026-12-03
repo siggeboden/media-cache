@@ -1,5 +1,6 @@
 """Publish one image to @sillybajen via the Instagram Graph API (Facebook Login flavour).
 usage: python3 tools/ig_publish.py <public_jpeg_url> <caption_file>
+       python3 tools/ig_publish.py --carousel <caption_file> <url1> <url2> ... (2-10 images)
 Auth: NO token in code. The cloud environment's Network secret adds
 "Authorization: Bearer <system-user token>" to every request to graph.facebook.com.
 """
@@ -15,13 +16,23 @@ def call(method,path,params=None):
         sys.exit(f'Graph API error {e.code}: {e.read().decode()[:800]}')
 if sys.argv[1]=='--check':
     print(call('GET',f'/{IG}',{'fields':'username,media_count'})); sys.exit()
-url=sys.argv[1]; caption=open(sys.argv[2],encoding='utf-8').read().strip()
-c=call('POST',f'/{IG}/media',{'image_url':url,'caption':caption})['id']
-for _ in range(30):
-    st=call('GET',f'/{c}',{'fields':'status_code'}).get('status_code')
-    if st=='FINISHED': break
-    if st in('ERROR','EXPIRED'): sys.exit(f'container {c} status {st}')
-    time.sleep(5)
+def wait(c):
+    for _ in range(30):
+        st=call('GET',f'/{c}',{'fields':'status_code'}).get('status_code')
+        if st=='FINISHED': return
+        if st in('ERROR','EXPIRED'): sys.exit(f'container {c} status {st}')
+        time.sleep(5)
+if sys.argv[1]=='--carousel':
+    caption=open(sys.argv[2],encoding='utf-8').read().strip(); urls=sys.argv[3:]
+    if not 2<=len(urls)<=10: sys.exit('carousel needs 2-10 images')
+    kids=[]
+    for u in urls:
+        k=call('POST',f'/{IG}/media',{'image_url':u,'is_carousel_item':'true'})['id']; wait(k); kids.append(k)
+    c=call('POST',f'/{IG}/media',{'media_type':'CAROUSEL','children':','.join(kids),'caption':caption})['id']
+else:
+    url=sys.argv[1]; caption=open(sys.argv[2],encoding='utf-8').read().strip()
+    c=call('POST',f'/{IG}/media',{'image_url':url,'caption':caption})['id']
+wait(c)
 m=call('POST',f'/{IG}/media_publish',{'creation_id':c})['id']
 p=call('GET',f'/{m}',{'fields':'permalink'})
 print(json.dumps({'media_id':m,'permalink':p.get('permalink')}))
