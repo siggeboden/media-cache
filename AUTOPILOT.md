@@ -58,6 +58,9 @@ Good sources: the player's page on hammarbyfotboll.se (images on cdn.sanity.io /
 articles, news sites (og:image), Bing/Google image results. Verify it is the right player. Crop to 4:5 with the face in
 the upper part (never under text). Text-only green cards are a LAST resort, only when no photo of the player exists at all.
 For carousels, every player slide gets a photo.
+FRAMING CHECK (owner's rule): the player must be clearly in frame. Pick the crop centre on the player's face/body (not the
+photo centre), render, then LOOK at the finished image (Read it) before publishing: whole head visible, face not cut by the
+edge, not hidden under text, the player is the obvious subject. If not, re-crop and check again.
 
 Player photo from hammarbyfotboll.se / cdn.sanity.io (squad page or news article), or Wikimedia Commons.
 Prefer an action shot with the face in the upper half. No photo credit anywhere (owner holds the rights).
