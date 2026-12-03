@@ -1,6 +1,48 @@
-{"posted":[
- {"slug": "2026-12-03-felix-jakobsson-klart", "player": "Felix Jakobsson", "type": "Klart", "date": "2026-12-03", "permalink": "https://www.instagram.com/p/DgffG0zDhEm/"},
- {"slug": "2026-12-03-ojs-rykte", "player": "Oscar Johansson Schellhas", "type": "Rykte", "date": "2026-12-03", "permalink": "https://www.instagram.com/p/DgffH7dFLwj/"},
- {"slug": "2026-12-03-godwin-rykte", "player": "Emmanuel Godwin", "type": "Rykte", "date": "2026-12-03", "permalink": "https://www.instagram.com/p/DgfgNitkZgX/"},
- {"slug": "2026-12-03-paulos-abraham-rykte", "player": "Paulos Abraham", "type": "Rykte", "date": "2026-12-03", "permalink": "https://www.instagram.com/p/DgfgdCXjbpN/"}
-]}
+{
+ "posted": [
+  {
+   "slug": "2026-12-03-felix-jakobsson-klart",
+   "player": "Felix Jakobsson",
+   "type": "Klart",
+   "date": "2026-12-03",
+   "permalink": "https://www.instagram.com/p/DgffG0zDhEm/"
+  },
+  {
+   "slug": "2026-12-03-ojs-rykte",
+   "player": "Oscar Johansson Schellhas",
+   "type": "Rykte",
+   "date": "2026-12-03",
+   "permalink": "https://www.instagram.com/p/DgffH7dFLwj/"
+  },
+  {
+   "slug": "2026-12-03-godwin-rykte",
+   "player": "Emmanuel Godwin",
+   "type": "Rykte",
+   "date": "2026-12-03",
+   "permalink": "https://www.instagram.com/p/DgfgNitkZgX/"
+  },
+  {
+   "slug": "2026-12-03-paulos-abraham-rykte",
+   "player": "Paulos Abraham",
+   "type": "Rykte",
+   "date": "2026-12-03",
+   "permalink": "https://www.instagram.com/p/DgfgdCXjbpN/"
+  },
+  {
+   "slug": "2026-12-03-bajengalan",
+   "player": "Tekie, OJS, Besara",
+   "type": "carousel",
+   "date": "2026-12-03",
+   "permalink": "https://www.instagram.com/p/DgfsKhwjQsF/",
+   "story": true
+  },
+  {
+   "slug": "2026-12-03-hjelmberg-citat",
+   "player": "Mikael Hjelmberg",
+   "type": "citat",
+   "date": "2026-12-03",
+   "permalink": "https://www.instagram.com/p/DgfsqZllsaw/",
+   "story": false
+  }
+ ]
+}
