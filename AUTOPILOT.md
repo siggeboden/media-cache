@@ -4,9 +4,9 @@ Goal: keep the Instagram account up to date on Hammarby (Bajen) transfer news, f
 No human approval. Be EARLY on rumours: post a credible rumour rather than miss it.
 
 ## Schedule and quick-check
-The autopilot runs every hour at :30 from 07:30 to 19:30 (Stockholm). Most runs find nothing: be quick.
+The autopilot runs every hour at :27 from 07:27 to 19:27 (Stockholm). Most runs find nothing: be quick.
 After step 0 (queue) and §7 (approved comments), scan the sources once; if nothing new, not yet in state/posted.json,
-and no special-day task applies (Den här dagen not yet posted today, Sunday 16:30 carousel), skip straight to §6
+and no special-day task applies (Den här dagen not yet posted today, Sunday 16:27 carousel), skip straight to §6
 (comment replies) and finish. Do not rebuild squad.json or do photo research on an empty run.
 
 ## 0. Queue first
@@ -46,7 +46,7 @@ do nothing (never invent dates). Post it with the Historia template: tag "DEN H�
 and a short warm caption (pride + self-irony). Record it in state/posted.json with type "historia".
 New verified dates may be appended to history/calendar.json (include source URL).
 
-## 1c. Sunday: "Viskningar från Söder" (weekly carousel, the Sunday 16:30 run only)
+## 1c. Sunday: "Viskningar från Söder" (weekly carousel, the Sunday 16:27 run only)
 Every Sunday the 16:30 run posts a carousel summing up the week's rumours (Mon-Sun):
 - Slide 1: cover, tag "VECKANS RYKTEN", name "Viskningar<br>från Söder", label1 "VECKA", position = ISO week number,
   label2 "RYKTEN", age = count, age_suffix "" (text-only card, or a crowd/arena photo with no faces under text).
