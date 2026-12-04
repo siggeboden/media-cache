@@ -82,7 +82,11 @@ Do NOT keep mentioning the lost 2026 title / guldstrid: at most once in a while,
 Never the old "IK Rasbiologi" joke.
 Open with the news in one line ("X till Y? Ryktas!" / "X är klar för Y!"), 2-4 sentences with facts,
 end with a question to the fans. No emojis.
-SOURCES (owner's rule 2026-12-04): the account should feel like it has its own insight into the club. NEVER name a media
+SOURCES (owner's rule 2026-12-04). WHY: we are Bajen, independent and credible. The supporter culture (ultras, the
+terraces) distrusts media, above all big-corporate media. An account that leans on Aftonbladet sounds like a newsfeed, not
+like one of us. So the account speaks from the stands and from its own ear to the club, never as a media aggregator.
+Judge new cases by that reason, not only by the list below: no media brand, journalist, podcast, TV show or "uppgifter i
+media" in captions, images, stories, carousels or comment replies. NEVER name a media
 outlet as source in a caption or image (no Aftonbladet, Expressen, Fotbollskanalen, Fotbolltransfers, Bollsvenskan,
 FotbollDirekt, Sportbladet, etc., and no "enligt uppgifter i media"). Write the rumour in our own voice ("Det viskas om...",
 "Vi hör att...", "Det snackas på Söder om..."). Now and then (not every post) it is fine to write "enligt källor i klubben"
