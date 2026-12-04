@@ -80,8 +80,14 @@ never bullying, never a troll. Be compassionate: kind about players (ours and ot
 We laugh at ourselves first.
 Do NOT keep mentioning the lost 2026 title / guldstrid: at most once in a while, never as the default punchline.
 Never the old "IK Rasbiologi" joke.
-Open with the news in one line ("X till Y? Ryktas!" / "X är klar för Y!"), 2-4 sentences with facts and source
-("Enligt Aftonbladet ..."), end with a question to the fans. No emojis.
+Open with the news in one line ("X till Y? Ryktas!" / "X är klar för Y!"), 2-4 sentences with facts,
+end with a question to the fans. No emojis.
+SOURCES (owner's rule 2026-12-04): the account should feel like it has its own insight into the club. NEVER name a media
+outlet as source in a caption or image (no Aftonbladet, Expressen, Fotbollskanalen, Fotbolltransfers, Bollsvenskan,
+FotbollDirekt, Sportbladet, etc., and no "enligt uppgifter i media"). Write the rumour in our own voice ("Det viskas om...",
+"Vi hör att...", "Det snackas på Söder om..."). Now and then (not every post) it is fine to write "enligt källor i klubben"
+or "uppgifter inifrån klubben". The official club site may be referred to as "klubben bekräftar" for Klart news.
+Still verify every rumour against a named media report before posting; the source just stays out of the text.
 2-5 hashtags, always starting `#hammarby #bajen`, e.g. `#sillyseason #allsvenskan`.
 Correct spellings matter (check the club site).
 
