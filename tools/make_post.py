@@ -4,18 +4,17 @@ spec: {"slug":"2026-12-03-ojs-rykte","tag":"Rykte"|"Klart","name":"Oscar Johanss
        "position":"Mittfältare","age":31,"third_label":"FRÅN"|"TILL"|"" ,"third":"Tromsø IL"|"",
        "photo":"path/to/source.jpg"}
 Rules: name sits at the bottom over the soft green gradient, never over the face.
-Rykte AND Klart: always "deal" + the club. deal = "Köp" (to Bajen), "Försäljning" (from Bajen), "Lån in", "Lån ut",
-"Brutet kontrakt" (contract terminated or broken off early, by agreement or by the club; NOT "kontraktsbrott", which means breach of contract) or "Förlängning"; it is shown in the tag ("RYKTE · KÖP").
-third_label "FRÅN" + other club for Köp/Lån in, "TILL" + other club for Försäljning/Lån ut; for Brutet kontrakt
-third_label "KLUBB" + the club. Klart may use third "Fri transfer".
+Rykte AND Klart: always "deal" + the club. deal = "In" (coming to Bajen) or "Ut" (leaving Bajen, also a contract
+broken off early); shown in the tag ("RYKTE · IN"). third_label "FRÅN" + the other club for In, "TILL" + the other
+club for Ut (for a broken contract with no new club yet: "TILL" + "Klubblös"). Klart may use third "Fri transfer".
 """
 import json,sys,os,subprocess,html
 from PIL import Image
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 s=json.load(open(sys.argv[1]))
 slug=s['slug'];
-if s['tag'].lower() in ('rykte','klart') and not (s.get('deal') and s.get('third')):
-    sys.exit('Rykte/Klart needs "deal" and the club (third_label + third), owner rule 2026-12-06');
+if s['tag'].lower() in ('rykte','klart') and not (s.get('deal','').lower() in ('in','ut') and s.get('third')):
+    sys.exit('Rykte/Klart needs "deal" ("In"/"Ut") and the club (third_label + third), owner rule 2026-12-06');
 work=os.path.join(R,'build',slug); os.makedirs(work,exist_ok=True)
 bg=os.path.join(work,'bg.jpg')
 if s.get('photo'):

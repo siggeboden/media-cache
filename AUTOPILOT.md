@@ -52,9 +52,9 @@ Every Sunday the 17:27 run posts a carousel summing up the week's rumours (Mon-S
   label2 "RYKTEN", age = count, age_suffix "" (text-only card, or a crowd/arena photo with no faces under text).
 - Then one slide per rumour from this week's Rykte/Klart posts and other rumours seen in sources (max 9), each a
   make_post.py card: tag = current status "LEVER" (still alive), "KLART" (confirmed) or "DÖTT" (dead/denied),
-  name, label1 "POSITION", label2 "ÅLDER" as usual, plus "deal" and the club exactly as in §3 (tag "LEVER · KÖP",
+  name, label1 "POSITION", label2 "ÅLDER" as usual, plus "deal" and the club exactly as in §3 (tag "LEVER · IN",
   "TILL"/"FRÅN" + club). Re-check each rumour's status in the sources first.
-- Caption: short warm summary with self-irony, one line per rumour with its status, the deal type and the club, end with a question to the fans.
+- Caption: short warm summary with self-irony, one line per rumour with its status, in/ut and the club, end with a question to the fans.
 - Publish: `python3 tools/ig_publish.py --carousel caption.txt <url1> <url2> ...` (all images pushed first).
 - Record in state/posted.json with type "viskningar" and the ISO week. Skip if fewer than 2 rumours that week
   (then post nothing extra).
@@ -77,12 +77,12 @@ leave "photo" out of the spec and make_post.py renders a text-only card on bottl
 
 ## 3. Image
 Write a spec and run `python3 tools/make_post.py spec.json` -> posts/<slug>.jpg (1080x1350 JPEG).
-- DEAL + CLUB ALWAYS (owner's rule 2026-12-06): every Rykte and Klart must say clearly which club and what kind of
-  deal. Spec field "deal": "Köp" (in to Bajen), "Försäljning" (out of Bajen), "Lån in", "Lån ut", "Brutet kontrakt"
-  (contract broken/terminated) or "Förlängning". It shows in the tag ("RYKTE · KÖP").
-  third_label "FRÅN" + the other club for Köp/Lån in, "TILL" + the other club for Försäljning/Lån ut, "KLUBB" + club
-  for Brutet kontrakt. make_post.py refuses a Rykte/Klart without deal and club. If the other club is unknown, write
-  the country or league ("Italien", "Serie A"), never leave it out.
+- IN/UT + CLUB ALWAYS (owner's rule 2026-12-06): every Rykte and Klart must say clearly which club and whether the
+  player is coming in or going out. Spec field "deal": "In" (coming to Bajen) or "Ut" (leaving Bajen, also a contract
+  broken off early). It shows in the tag ("RYKTE · IN", "RYKTE · UT"). No other deal labels.
+  third_label "FRÅN" + the other club for In, "TILL" + the other club for Ut (broken contract, no new club yet:
+  "TILL" + "Klubblös"). make_post.py refuses a Rykte/Klart without deal and club. If the other club is unknown,
+  write the country or league ("Italien", "Serie A"), never leave it out.
 - Rykte: tag "Rykte", deal, name, position, age, club.
 - Klart: tag "Klart", deal, name, position, age, club, or third "Fri transfer".
 - Name at the bottom over the soft green gradient. Never text over a face. Never "Silly Bajen" in the image.
