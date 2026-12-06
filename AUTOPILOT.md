@@ -78,10 +78,10 @@ leave "photo" out of the spec and make_post.py renders a text-only card on bottl
 ## 3. Image
 Write a spec and run `python3 tools/make_post.py spec.json` -> posts/<slug>.jpg (1080x1350 JPEG).
 - DEAL + CLUB ALWAYS (owner's rule 2026-12-06): every Rykte and Klart must say clearly which club and what kind of
-  deal. Spec field "deal": "Köp" (in to Bajen), "Försäljning" (out of Bajen), "Lån in", "Lån ut", "Kontraktsbrott"
+  deal. Spec field "deal": "Köp" (in to Bajen), "Försäljning" (out of Bajen), "Lån in", "Lån ut", "Brutet kontrakt"
   (contract broken/terminated) or "Förlängning". It shows in the tag ("RYKTE · KÖP").
   third_label "FRÅN" + the other club for Köp/Lån in, "TILL" + the other club for Försäljning/Lån ut, "KLUBB" + club
-  for Kontraktsbrott. make_post.py refuses a Rykte/Klart without deal and club. If the other club is unknown, write
+  for Brutet kontrakt. make_post.py refuses a Rykte/Klart without deal and club. If the other club is unknown, write
   the country or league ("Italien", "Serie A"), never leave it out.
 - Rykte: tag "Rykte", deal, name, position, age, club.
 - Klart: tag "Klart", deal, name, position, age, club, or third "Fri transfer".
@@ -95,7 +95,7 @@ We laugh at ourselves first.
 Do NOT keep mentioning the lost 2026 title / guldstrid: at most once in a while, never as the default punchline.
 Never the old "IK Rasbiologi" joke.
 Open with the news in one line that names the club and the direction, so the deal is clear at a glance
-("X lämnar för Y?", "X från Y till Söder?", "Bud från Y på X", "X bryter med Y"; vary the wording), 2-4 sentences with facts,
+("X lämnar för Y?", "X från Y till Söder?", "Bud från Y på X", "X och Y bryter kontraktet"; vary the wording), 2-4 sentences with facts,
 end with a question to the fans. No emojis.
 SOURCES (owner's rule 2026-12-04). WHY: we are Bajen, independent and credible. The supporter culture (ultras, the
 terraces) distrusts media, above all big-corporate media. An account that leans on Aftonbladet sounds like a newsfeed, not

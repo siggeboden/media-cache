@@ -5,8 +5,8 @@ spec: {"slug":"2026-12-03-ojs-rykte","tag":"Rykte"|"Klart","name":"Oscar Johanss
        "photo":"path/to/source.jpg"}
 Rules: name sits at the bottom over the soft green gradient, never over the face.
 Rykte AND Klart: always "deal" + the club. deal = "Köp" (to Bajen), "Försäljning" (from Bajen), "Lån in", "Lån ut",
-"Kontraktsbrott" (contract broken/terminated) or "Förlängning"; it is shown in the tag ("RYKTE · KÖP").
-third_label "FRÅN" + other club for Köp/Lån in, "TILL" + other club for Försäljning/Lån ut; for Kontraktsbrott
+"Brutet kontrakt" (contract terminated or broken off early, by agreement or by the club; NOT "kontraktsbrott", which means breach of contract) or "Förlängning"; it is shown in the tag ("RYKTE · KÖP").
+third_label "FRÅN" + other club for Köp/Lån in, "TILL" + other club for Försäljning/Lån ut; for Brutet kontrakt
 third_label "KLUBB" + the club. Klart may use third "Fri transfer".
 """
 import json,sys,os,subprocess,html
