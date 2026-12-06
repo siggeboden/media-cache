@@ -4,13 +4,19 @@ spec: {"slug":"2026-12-03-ojs-rykte","tag":"Rykte"|"Klart","name":"Oscar Johanss
        "position":"Mittfältare","age":31,"third_label":"FRÅN"|"TILL"|"" ,"third":"Tromsø IL"|"",
        "photo":"path/to/source.jpg"}
 Rules: name sits at the bottom over the soft green gradient, never over the face.
-Rykte = tag, name, position, age only (leave third empty). Klart = also club (TILL/FRÅN) or "Fri transfer".
+Rykte AND Klart: always "deal" + the club. deal = "Köp" (to Bajen), "Försäljning" (from Bajen), "Lån in", "Lån ut",
+"Kontraktsbrott" (contract broken/terminated) or "Förlängning"; it is shown in the tag ("RYKTE · KÖP").
+third_label "FRÅN" + other club for Köp/Lån in, "TILL" + other club for Försäljning/Lån ut; for Kontraktsbrott
+third_label "KLUBB" + the club. Klart may use third "Fri transfer".
 """
 import json,sys,os,subprocess,html
 from PIL import Image
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 s=json.load(open(sys.argv[1]))
-slug=s['slug']; work=os.path.join(R,'build',slug); os.makedirs(work,exist_ok=True)
+slug=s['slug'];
+if s['tag'].lower() in ('rykte','klart') and not (s.get('deal') and s.get('third')):
+    sys.exit('Rykte/Klart needs "deal" and the club (third_label + third), owner rule 2026-12-06');
+work=os.path.join(R,'build',slug); os.makedirs(work,exist_ok=True)
 bg=os.path.join(work,'bg.jpg')
 if s.get('photo'):
     subprocess.run(['python3',os.path.join(R,'tools/fx.py'),s['photo'],bg],check=True)
@@ -28,7 +34,7 @@ if s.get('third'):
 longest=max(len(x) for x in s['name'].split('<br>'))
 size=124 if longest<=12 else 112 if longest<=15 else 96
 t=open(os.path.join(R,'templates/post.html')).read()
-for k,v in {'BG':'bg.jpg','TAG':s['tag'],'NAME':s['name'],'NAME_SIZE':str(size),'POSITION':s['position'],'AGE':str(s['age']),'THIRD':third,'L1':html.escape(s.get('label1','POSITION')),'L2':html.escape(s.get('label2','ÅLDER')),'AGE_SUFFIX':s.get('age_suffix',' år')}.items():
+for k,v in {'BG':'bg.jpg','TAG':html.escape(s['tag']+(' · '+s['deal'] if s.get('deal') else '')),'NAME':s['name'],'NAME_SIZE':str(size),'POSITION':s['position'],'AGE':str(s['age']),'THIRD':third,'L1':html.escape(s.get('label1','POSITION')),'L2':html.escape(s.get('label2','ÅLDER')),'AGE_SUFFIX':s.get('age_suffix',' år')}.items():
     t=t.replace('{{'+k+'}}',v)
 t=t.replace('../assets/',os.path.join(R,'assets')+'/')
 h=os.path.join(work,'post.html'); open(h,'w').write(t)

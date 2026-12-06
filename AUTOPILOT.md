@@ -47,13 +47,14 @@ and a short warm caption (pride + self-irony). Record it in state/posted.json wi
 New verified dates may be appended to history/calendar.json (include source URL).
 
 ## 1c. Sunday: "Viskningar från Söder" (weekly carousel, the Sunday 17:27 run only)
-Every Sunday the 16:30 run posts a carousel summing up the week's rumours (Mon-Sun):
+Every Sunday the 17:27 run posts a carousel summing up the week's rumours (Mon-Sun):
 - Slide 1: cover, tag "VECKANS RYKTEN", name "Viskningar<br>från Söder", label1 "VECKA", position = ISO week number,
   label2 "RYKTEN", age = count, age_suffix "" (text-only card, or a crowd/arena photo with no faces under text).
 - Then one slide per rumour from this week's Rykte/Klart posts and other rumours seen in sources (max 9), each a
   make_post.py card: tag = current status "LEVER" (still alive), "KLART" (confirmed) or "DÖTT" (dead/denied),
-  name, label1 "POSITION", label2 "ÅLDER" as usual. Re-check each rumour's status in the sources first.
-- Caption: short warm summary with self-irony, one line per rumour with its status, end with a question to the fans.
+  name, label1 "POSITION", label2 "ÅLDER" as usual, plus "deal" and the club exactly as in §3 (tag "LEVER · KÖP",
+  "TILL"/"FRÅN" + club). Re-check each rumour's status in the sources first.
+- Caption: short warm summary with self-irony, one line per rumour with its status, the deal type and the club, end with a question to the fans.
 - Publish: `python3 tools/ig_publish.py --carousel caption.txt <url1> <url2> ...` (all images pushed first).
 - Record in state/posted.json with type "viskningar" and the ISO week. Skip if fewer than 2 rumours that week
   (then post nothing extra).
@@ -76,8 +77,14 @@ leave "photo" out of the spec and make_post.py renders a text-only card on bottl
 
 ## 3. Image
 Write a spec and run `python3 tools/make_post.py spec.json` -> posts/<slug>.jpg (1080x1350 JPEG).
-- Rykte: tag "Rykte", name, position, age. Nothing else.
-- Klart: tag "Klart", name, position, age, third_label "TILL"/"FRÅN" + club, or third "Fri transfer".
+- DEAL + CLUB ALWAYS (owner's rule 2026-12-06): every Rykte and Klart must say clearly which club and what kind of
+  deal. Spec field "deal": "Köp" (in to Bajen), "Försäljning" (out of Bajen), "Lån in", "Lån ut", "Kontraktsbrott"
+  (contract broken/terminated) or "Förlängning". It shows in the tag ("RYKTE · KÖP").
+  third_label "FRÅN" + the other club for Köp/Lån in, "TILL" + the other club for Försäljning/Lån ut, "KLUBB" + club
+  for Kontraktsbrott. make_post.py refuses a Rykte/Klart without deal and club. If the other club is unknown, write
+  the country or league ("Italien", "Serie A"), never leave it out.
+- Rykte: tag "Rykte", deal, name, position, age, club.
+- Klart: tag "Klart", deal, name, position, age, club, or third "Fri transfer".
 - Name at the bottom over the soft green gradient. Never text over a face. Never "Silly Bajen" in the image.
 Look at the JPEG before publishing; if the name covers the face, choose another photo.
 
@@ -87,7 +94,8 @@ never bullying, never a troll. Be compassionate: kind about players (ours and ot
 We laugh at ourselves first.
 Do NOT keep mentioning the lost 2026 title / guldstrid: at most once in a while, never as the default punchline.
 Never the old "IK Rasbiologi" joke.
-Open with the news in one line ("X till Y? Ryktas!" / "X är klar för Y!"), 2-4 sentences with facts,
+Open with the news in one line that names the club and the direction, so the deal is clear at a glance
+("X lämnar för Y?", "X från Y till Söder?", "Bud från Y på X", "X bryter med Y"; vary the wording), 2-4 sentences with facts,
 end with a question to the fans. No emojis.
 SOURCES (owner's rule 2026-12-04). WHY: we are Bajen, independent and credible. The supporter culture (ultras, the
 terraces) distrusts media, above all big-corporate media. An account that leans on Aftonbladet sounds like a newsfeed, not
