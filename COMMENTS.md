@@ -6,9 +6,13 @@ Page: https://claude.ai/artifact/CVWD7c9f5WGzNcUDL2G1Ws (collections: `suggestio
 1. Find 2-3 fresh (last 24 h) Hammarby posts from big accounts (@sportbladet/@aftonbladet, @expressensport,
    @fotbollskanalen, @hammarbyfotboll, @allsvenskan; Instagram posts, or the matching news article if IG cannot be read).
    Skip posts already in `suggestions` (same post_url).
-2. For each, ONE suggested comment in Swedish: substantive and relevant (an opinion, a fact, a warm take), proud but
-   humble Söder voice with self-irony and compassion, never snarky, mocking or trolling, max 2 sentences, no links,
-   no hashtags, no "follow us", never rude to anyone. Rarely mention the lost 2026 title.
+2. For each, ONE suggested comment in Swedish: substantive and relevant (an opinion, a fact, a take), max 2 sentences,
+   no links, no hashtags, no "follow us". Rarely mention the lost 2026 title.
+   TONE (Jonathan 2026-12-09): patriotic and a bit cynical, with a twinkle in the eye. Bajen first, everyone else is
+   a supporting act. Dry understatement about opponents and away trips is good ("Trevligt att åka till Norrköping? Nja.",
+   "Slå ut BP är väl ingen bedrift..."). Avoid bland, polite, PR-style praise of other clubs.
+   Limits: teasing is about clubs and places, never personal attacks on players, never slurs, never anything about
+   injuries, grief or private life; warmth stays for our own players and farewells.
 3. Write each with ArtifactData set: collection `suggestions`, doc_id `<YYYY-MM-DD>-<n>`, data
    {date, created_at: ISO time, account: "@name", post_url (https), post_text: the caption or a 1-3 sentence summary,
    image: an https image URL of the post if you have one (optional), comment, status: "pending"}.
