@@ -180,6 +180,22 @@
    "date": "2026-12-08",
    "permalink": "https://www.instagram.com/p/DgrXRySDDk0/",
    "story": false
+  },
+  {
+   "slug": "2026-12-12-emil-radahl-klart",
+   "player": "Emil Rådahl",
+   "type": "Klart",
+   "date": "2026-12-12",
+   "permalink": "https://www.instagram.com/p/Dg2Tu_jj0r4/",
+   "story": true
+  },
+  {
+   "slug": "2026-12-12-mads-sondergaard-rykte",
+   "player": "Mads Søndergaard",
+   "type": "Rykte",
+   "date": "2026-12-12",
+   "permalink": "https://www.instagram.com/p/Dg2TwTrDwdl/",
+   "story": false
   }
  ]
 }
