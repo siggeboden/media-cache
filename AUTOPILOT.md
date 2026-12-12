@@ -108,6 +108,9 @@ FotbollDirekt, Sportbladet, etc., and no "enligt uppgifter i media"). Write the 
 or "uppgifter inifrån klubben". The official club site may be referred to as "klubben bekräftar" for Klart news.
 Still verify every rumour against a named media report before posting; the source just stays out of the text.
 2-5 hashtags, always starting `#hammarby #bajen`, e.g. `#sillyseason #allsvenskan`.
+ARENA NAMES (owner's rule 2026-12-12): never write the sponsor arena names "Tele2", "Tele2 Arena", "3Arena" or "3 Arena"
+in captions, images, stories, carousels, comments or replies. Write the home ground neutrally ("hemma på Söder", "på hemmaplan",
+"Söderstadion" only for history).
 Correct spellings matter (check the club site).
 
 ## 5. Publish
@@ -126,6 +129,7 @@ On any API error: stop, do not retry more than once, and report the error.
 ## 6. Answer comments on our own posts (every run)
 `python3 tools/ig_comments.py list` -> unanswered comments on our latest posts.
 Reply to each worthwhile one with `python3 tools/ig_comments.py reply <comment_id> reply.txt`:
+- Never the sponsor arena names Tele2 / 3Arena (see §4).
 - Swedish, warm and proud Söder voice with self-irony, short (1-2 sentences), witty, no emojis overload (max one), answer the actual point.
 - Friendly banter is fine; be generous and kind, never mock or pile on; never insult a person, never anything about looks, ethnicity, religion, sexuality, health or violence.
 - Skip trolls, spam, bots, hate, and anything sensitive (injuries, deaths, legal matters): don't reply, just leave them (they get re-listed; that's fine).
