@@ -15,6 +15,8 @@ s=json.load(open(sys.argv[1]))
 slug=s['slug'];
 if s['tag'].lower() in ('rykte','klart') and not (s.get('deal','').lower() in ('in','ut') and s.get('third')):
     sys.exit('Rykte/Klart needs "deal" ("In"/"Ut") and the club (third_label + third), owner rule 2026-12-06');
+if not s.get('photo') and '--allow-text-only' not in sys.argv:
+    sys.exit('No photo: owner rule 2026-12-12 says never publish without a real photo. Hold the post and ask for one.')
 work=os.path.join(R,'build',slug); os.makedirs(work,exist_ok=True)
 bg=os.path.join(work,'bg.jpg')
 if s.get('photo'):

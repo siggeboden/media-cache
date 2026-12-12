@@ -49,7 +49,7 @@ New verified dates may be appended to history/calendar.json (include source URL)
 ## 1c. Sunday: "Viskningar från Söder" (weekly carousel, the Sunday 17:27 run only)
 Every Sunday the 17:27 run posts a carousel summing up the week's rumours (Mon-Sun):
 - Slide 1: cover, tag "VECKANS RYKTEN", name "Viskningar<br>från Söder", label1 "VECKA", position = ISO week number,
-  label2 "RYKTEN", age = count, age_suffix "" (text-only card, or a crowd/arena photo with no faces under text).
+  label2 "RYKTEN", age = count, age_suffix "" (a crowd/arena photo with no faces under text; never a text-only card).
 - Then one slide per rumour from this week's Rykte/Klart posts and other rumours seen in sources (max 9), each a
   make_post.py card: tag = current status "LEVER" (still alive), "KLART" (confirmed) or "DÖTT" (dead/denied),
   name, label1 "POSITION", label2 "ÅLDER" as usual, plus "deal" and the club exactly as in §3 (tag "LEVER · IN",
@@ -64,7 +64,8 @@ Older notes call this carousel "Hört på Söder"; the name is now "Viskningar f
 PHOTO FIRST (owner's rule): Google/search the player and use a real photo, preferably in Hammarby kit and in action.
 Good sources: the player's page on hammarbyfotboll.se (images on cdn.sanity.io / media.hammarbyfotboll.se), club news
 articles, news sites (og:image), Bing/Google image results. Verify it is the right player. Crop to 4:5 with the face in
-the upper part (never under text). Text-only green cards are a LAST resort, only when no photo of the player exists at all.
+the upper part (never under text).
+NO PHOTO, NO POST (owner's rule 2026-12-12): never publish a post without a real photo. No text-only cards anymore.
 For carousels, every player slide gets a photo.
 FRAMING CHECK (owner's rule): the player must be clearly in frame. Pick the crop centre on the player's face/body (not the
 photo centre), render, then LOOK at the finished image (Read it) before publishing: whole head visible, face not cut by the
@@ -72,8 +73,12 @@ edge, not hidden under text, the player is the obvious subject. If not, re-crop 
 
 Player photo from hammarbyfotboll.se / cdn.sanity.io (squad page or news article), or Wikimedia Commons.
 Prefer an action shot with the face in the upper half. No photo credit anywhere (owner holds the rights).
-If no usable photo can be fetched (other clubs' players often aren't reachable), DO NOT skip the news:
-leave "photo" out of the spec and make_post.py renders a text-only card on bottle green. Being early beats having a photo.
+If no usable photo can be found after a real search (club site, news og:image, other club's site/gallery, Bing Images
+via Chrome if available), HOLD the post: write the caption to posts/<slug>.txt and the spec to pending/<slug>.json
+(with "photo" empty), commit, do NOT publish, and in the run's summary ask the owner for a photo of that player
+(name, club, what it is for). When he supplies one, render with make_post.py and publish. A held item is not in
+state/posted.json, so later runs see it again; re-try the photo search then, but never fall back to a text-only card.
+make_post.py refuses to render without a photo (--allow-text-only exists only for the owner's explicit request).
 
 ## 3. Image
 Write a spec and run `python3 tools/make_post.py spec.json` -> posts/<slug>.jpg (1080x1350 JPEG).
