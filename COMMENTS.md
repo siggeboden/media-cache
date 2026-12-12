@@ -13,7 +13,7 @@ Page: https://claude.ai/artifact/CVWD7c9f5WGzNcUDL2G1Ws (collections: `suggestio
    "Slå ut BP är väl ingen bedrift..."). Avoid bland, polite, PR-style praise of other clubs.
    Limits: teasing is about clubs and places, never personal attacks on players, never slurs, never anything about
    injuries, grief or private life; warmth stays for our own players and farewells.
-   Never the sponsor arena names "Tele2" or "3Arena"/"3 Arena" (owner's rule 2026-12-12); say "hemma på Söder".
+   Never the sponsor arena names "Tele2" or "3Arena"/"3 Arena" (owner's rule 2026-12-12); say "Nya SöS", "Nya Söderstadion" or "Södermalm".
 3. Write each with ArtifactData set: collection `suggestions`, doc_id `<YYYY-MM-DD>-<n>`, data
    {date, created_at: ISO time, account: "@name", post_url (https), post_text: the caption or a 1-3 sentence summary,
    image: an https image URL of the post if you have one (optional), comment, status: "pending"}.
