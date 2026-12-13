@@ -2,6 +2,7 @@ import sys
 import numpy as np
 from PIL import Image, ImageFilter
 W,H=1080,1350
+SOFT=len(sys.argv)>3 and sys.argv[3]=='soft'  # group photos: keep faces at the edges sharp
 im=Image.open(sys.argv[1]).convert('RGB').resize((W,H),Image.LANCZOS)
 a=np.asarray(im).astype(np.float32)/255
 # film grade: desaturate partly, lift blacks, green shadows, warm highlights
@@ -15,12 +16,12 @@ img=Image.fromarray((a*255).astype(np.uint8))
 # zoom blur toward edges: blend scaled copies, mask by radial distance
 cx,cy=W*0.48,H*0.38
 acc=np.zeros((H,W,3),np.float32);n=0
-for s in np.linspace(1.0,1.06,9):
+for s in np.linspace(1.0,1.015 if SOFT else 1.06,9):
     w2,h2=int(W*s),int(H*s); t=img.resize((w2,h2),Image.BILINEAR)
     l=int(cx*s-cx); u=int(cy*s-cy); acc+=np.asarray(t.crop((l,u,l+W,u+H))).astype(np.float32); n+=1
 zb=acc/n
 yy,xx=np.mgrid[0:H,0:W]; d=np.sqrt(((xx-cx)/W)**2+((yy-cy)/H)**2)
-m=np.clip((d-0.22)/0.35,0,1)[...,None]
+m=np.clip((d-(0.45 if SOFT else 0.22))/0.35,0,1)[...,None]
 base=np.asarray(img).astype(np.float32)
 out=base*(1-m)+zb*m
 # chroma split ~1% radial: R scaled out, B scaled in, also only toward edges
@@ -28,7 +29,7 @@ def sc(ch,s):
     c=Image.fromarray(ch.astype(np.uint8)); w2,h2=int(W*s),int(H*s); c=c.resize((w2,h2),Image.BILINEAR)
     l=int(cx*s-cx);u=int(cy*s-cy); return np.asarray(c.crop((l,u,l+W,u+H))).astype(np.float32)
 r=sc(out[...,0],1.008); b=sc(out[...,2],1.003)  # both >=1: never sample outside the frame (that caused a gold edge)
-mm=np.clip(d/0.4,0,1)
+mm=np.clip(d/0.4,0,1)*(0.3 if SOFT else 1)
 out[...,0]=out[...,0]*(1-mm)+r*mm; out[...,2]=out[...,2]*(1-mm)+b*mm
 # vignette + darken top for name legibility
 v=1-0.45*np.clip((d-0.3)/0.5,0,1)

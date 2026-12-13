@@ -54,25 +54,46 @@
   "md": "04-10",
   "year": 1889,
   "title": "Hammarby fyller år",
-  "text": "Hammarby Roddförening bildas 10 april 1889 på Södermalm, med ingenjören Axel Robert Schönthal som förste ordförande. Därför är roddflaggan vår: vit med tre gröna ränder, och ur den kommer grönvitt. 1897 blir roddklubben Hammarby IF. Bilden visar klubbens roddare 1899, tio år efter starten, med åror, randiga flaggor och vimpel. Påstå inte att bilden är från grundandet. Ålder = årtalet minus 1889 (138 år 2027). Ton: stolt födelsedagshyllning med glimten i ögat, gärna en blinkning om att vi är äldst i stan (två år före AIK och Djurgården) utan att håna någon. Avsluta med en fråga till fansen, t.ex. vad de önskar Bajen i födelsedagspresent.",
+  "text": "Hammarby Roddförening bildas 10 april 1889 på Södermalm, med ingenjören Axel Robert Schönthal som förste ordförande. Därför är roddflaggan vår: vit med tre gröna ränder, och ur den kommer grönvitt. 1897 blir roddklubben Hammarby IF. Bilderna visar klubbens roddare 1899, tio år efter starten: först med åror, randiga flaggor och vimpel framför ett hus, sedan i vita tröjor med HIF på bröstet. Påstå inte att bilden är från grundandet. Ålder = årtalet minus 1889 (138 år 2027). Ton: stolt födelsedagshyllning med glimten i ögat, gärna en blinkning om att vi är äldst i stan (två år före AIK och Djurgården) utan att håna någon. Avsluta med en fråga till fansen, t.ex. vad de önskar Bajen i födelsedagspresent.",
   "source": "https://en.wikipedia.org/wiki/Hammarby_IF",
   "sure": true,
   "source2": "https://en.wikipedia.org/wiki/Axel_Robert_Sch%C3%B6nthal",
   "always": true,
-  "photo": "history/photos/1899-roddare.jpg",
-  "photo_original": "history/photos/1899-roddare-original.jpg",
-  "card": {
-   "tag": "Den här dagen",
-   "name": "Grattis<br>Hammarby",
-   "label1": "FÖDD",
-   "position": "10 apr 1889",
-   "label2": "ÅLDER",
-   "age": "<år - 1889>",
-   "age_suffix": " år",
-   "third_label": "BILDEN",
-   "third": "Roddarna 1899"
-  },
-  "note": "Foto från Jonathan 2026-12-13 ('Bild till 10 april, årsdagen.'). photo är redan förberedd i 1080x1350 (hela gruppen syns, inga ansikten under texten); använd den direkt i make_post.py med card-fälten. Postas i första körningen 10/4 även om det finns nyheter."
+  "note": "Foton från Jonathan 2026-12-13 ('Bild till 10 april, årsdagen.'). Postas som karusell med två bilder (slides, i ordning) via make_post.py med varje card + photo, sedan ig_publish.py --carousel. Fotona är redan förberedda i 1080x1350 (hela gruppen syns, inga ansikten under texten). Postas i första körningen 10/4 även om det finns nyheter.",
+  "slides": [
+   {
+    "photo": "history/photos/1899-roddare.jpg",
+    "photo_original": "history/photos/1899-roddare-original.jpg",
+    "card": {
+     "tag": "Den här dagen",
+     "name": "Grattis<br>Hammarby",
+     "label1": "FÖDD",
+     "position": "10 apr 1889",
+     "label2": "ÅLDER",
+     "age": "<år - 1889>",
+     "age_suffix": " år",
+     "third_label": "BILDEN",
+     "third": "Roddarna 1899",
+     "fx": "soft"
+    }
+   },
+   {
+    "photo": "history/photos/1899-roddare-hif.jpg",
+    "photo_original": "history/photos/1899-roddare-hif-original.jpg",
+    "card": {
+     "tag": "Den här dagen",
+     "name": "HIF på<br>bröstet",
+     "label1": "ÅR",
+     "position": "1899",
+     "label2": "",
+     "age": "",
+     "age_suffix": "",
+     "third_label": "KLUBBEN",
+     "third": "Hammarby IF",
+     "fx": "soft"
+    }
+   }
+  ]
  },
  {
   "md": "04-13",
