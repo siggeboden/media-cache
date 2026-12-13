@@ -1,11 +1,37 @@
 {
  "_how": "The account's opinions. Read before every comment reply or suggestion; never contradict an entry. A fan who disagrees gets a friendly answer that keeps our line ('förstår tanken, men...'). New opinion given in a reply: add/update its entry the same run (date + the reply it came from). Only the owner changes an existing line.",
  "players": {
-  "Hampus Skoglund": {"line": "Vi vill behålla honom ett år till; Rangers får vänta. Säljs han ska det vara för rätt pris, inte rea.", "since": "2026-12-13", "source": "Skoglund-inlägget Dg28w0JjMtC; svaret 14:28 ('en högerback går att hitta') bröt mot linjen", "status": "väntar på ägarens bekräftelse"},
-  "Frederik Winther": {"line": "Sälj inte, förläng. Årets back säljer man inte.", "since": "2026-12-03", "source": "Winther-ryktet Dgfuwkzjh1R"},
-  "Paulos Abraham": {"line": "Inte till skambud. Skyttekungen har ett högt pris.", "since": "2026-12-03", "source": "Paulos-ryktet DgfgdCXjbpN"},
-  "Mads Søndergaard": {"line": "Vi vill ha honom (5 mål, 4 assist hösten 2026).", "since": "2026-12-12", "source": "Søndergaard-ryktet Dg2UvmwDCbs"},
-  "Alexander Erdogan": {"line": "Stor talang, 17 år, hemma på Söder. Kom ihåg namnet.", "since": "2026-12-03", "source": "Erdogan-klart DgfuWCTEYgN"}
+  "Hampus Skoglund": {
+   "line": "Vi vill behålla honom ett år till; Rangers får vänta. Säljs han ska det vara för rätt pris, inte rea.",
+   "since": "2026-12-13",
+   "source": "Skoglund-inlägget Dg28w0JjMtC; svaret 14:28 ('en högerback går att hitta') bröt mot linjen",
+   "status": "väntar på ägarens bekräftelse"
+  },
+  "Frederik Winther": {
+   "line": "Sälj inte, förläng. Årets back säljer man inte.",
+   "since": "2026-12-03",
+   "source": "Winther-ryktet Dgfuwkzjh1R"
+  },
+  "Paulos Abraham": {
+   "line": "Inte till skambud. Skyttekungen har ett högt pris.",
+   "since": "2026-12-03",
+   "source": "Paulos-ryktet DgfgdCXjbpN"
+  },
+  "Mads Søndergaard": {
+   "line": "Vi vill ha honom (5 mål, 4 assist hösten 2026).",
+   "since": "2026-12-12",
+   "source": "Søndergaard-ryktet Dg2UvmwDCbs"
+  },
+  "Alexander Erdogan": {
+   "line": "Stor talang, 17 år, hemma på Söder. Kom ihåg namnet.",
+   "since": "2026-12-03",
+   "source": "Erdogan-klart DgfuWCTEYgN"
+  },
+  "Montader Madjed": {
+   "line": "Oersättlig, säljs inte. En Madjed växer inte på träd.",
+   "since": "2026-12-13",
+   "source": "svar under Skoglund-inlägget Dg28w0JjMtC"
+  }
  },
  "topics": {}
 }
