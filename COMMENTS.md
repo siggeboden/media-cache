@@ -7,8 +7,8 @@ Page: https://claude.ai/artifact/CVWD7c9f5WGzNcUDL2G1Ws (collections: `suggestio
    @fotbollskanalen, @hammarbyfotboll, @allsvenskan; Instagram posts, or the matching news article if IG cannot be read).
    Skip posts already in `suggestions` (same post_url).
 2. For each, ONE suggested comment in Swedish: substantive and relevant (an opinion, a fact, a take), max 2 sentences,
-   Read state/stances.json first: a suggestion must never contradict the account's line on a player or topic (owner's rule 2026-12-13).
    no links, no hashtags, no "follow us". Rarely mention the lost 2026 title.
+   Read state/stances.json first: a suggestion must never contradict the account's line on a player or topic (owner's rule 2026-12-13).
    TONE (Jonathan 2026-12-09): patriotic and a bit cynical, with a twinkle in the eye. Bajen first, everyone else is
    a supporting act. Dry understatement about opponents and away trips is good ("Trevligt att åka till Norrköping? Nja.",
    "Slå ut BP är väl ingen bedrift..."). Avoid bland, polite, PR-style praise of other clubs.
