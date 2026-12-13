@@ -115,6 +115,8 @@ Still verify every rumour against a named media report before posting; the sourc
 2-5 hashtags, always starting `#hammarby #bajen`, e.g. `#sillyseason #allsvenskan`.
 ARENA NAMES (owner's rule 2026-12-12): never write the sponsor arena names "Tele2", "Tele2 Arena", "3Arena" or "3 Arena"
 in captions, images, stories, carousels, comments or replies. Call the home ground "Nya SöS", "Nya Söderstadion" or "Södermalm" (owner's choice), or just "hemma på Söder".
+VARY "SÖDER" (owner's rule 2026-12-13): don't write "Söder" over and over. Alternate with "Södermalm", "hos oss",
+"i grönvitt" or "Bajen"; at most one "Söder" per caption, and not in every post.
 Correct spellings matter (check the club site).
 
 ## 5. Publish
