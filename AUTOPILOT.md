@@ -49,6 +49,7 @@ entries with "sure": true (verify a "sure": false one with a second source first
 If none matches today,
 do nothing (never invent dates). Post it with the Historia template: tag "DEN HÄR DAGEN", the year big, the title,
 and a short warm caption (pride + self-irony). Record it in state/posted.json with type "historia".
+An entry with "slides" is a carousel: render each slide with make_post.py (its "card" fields + "photo"), push, then `ig_publish.py --carousel`.
 New verified dates may be appended to history/calendar.json (include source URL).
 
 ## 1c. Sunday: "Viskningar från Söder" (weekly carousel, the Sunday 17:27 run only)

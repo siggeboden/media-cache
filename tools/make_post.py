@@ -2,7 +2,7 @@
 usage: python3 tools/make_post.py spec.json
 spec: {"slug":"2026-12-03-ojs-rykte","tag":"Rykte"|"Klart","name":"Oscar Johansson<br>Schellhas",
        "position":"Mittfältare","age":31,"third_label":"FRÅN"|"TILL"|"" ,"third":"Tromsø IL"|"",
-       "photo":"path/to/source.jpg"}
+       "photo":"path/to/source.jpg", "fx":"soft" (optional: light edge blur, for wide group photos)}
 Rules: name sits at the bottom over the soft green gradient, never over the face.
 Rykte AND Klart: always "deal" + the club. deal = "In" (coming to Bajen) or "Ut" (leaving Bajen, also a contract
 broken off early); shown in the tag ("RYKTE · IN"). third_label "FRÅN" + the other club for In, "TILL" + the other
@@ -20,7 +20,7 @@ if not s.get('photo') and '--allow-text-only' not in sys.argv:
 work=os.path.join(R,'build',slug); os.makedirs(work,exist_ok=True)
 bg=os.path.join(work,'bg.jpg')
 if s.get('photo'):
-    subprocess.run(['python3',os.path.join(R,'tools/fx.py'),s['photo'],bg],check=True)
+    subprocess.run(['python3',os.path.join(R,'tools/fx.py'),s['photo'],bg]+(['soft'] if s.get('fx')=='soft' else []),check=True)
 else:
     # No photo available: plain bottle-green card with grain and a soft vignette (text-only Rykte/Klart).
     import numpy as np
