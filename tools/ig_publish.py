@@ -1,6 +1,6 @@
 """Publish one image to @sillybajen via the Instagram Graph API (Facebook Login flavour).
 usage: python3 tools/ig_publish.py <public_jpeg_url> <caption_file>
-       python3 tools/ig_publish.py --carousel <caption_file> <url1> <url2> ... (2-10 images)
+       python3 tools/ig_publish.py --carousel <caption_file> <url1> <url2> ... (2-10 items; .mp4/.mov urls become video slides)
        python3 tools/ig_publish.py --story <public_url>   (1080x1920 story: .mp4 video or .jpg image, no caption)
 Auth: NO token in code. The cloud environment's Network secret adds
 "Authorization: Bearer <system-user token>" to every request to graph.facebook.com.
@@ -31,7 +31,8 @@ elif sys.argv[1]=='--carousel':
     if not 2<=len(urls)<=10: sys.exit('carousel needs 2-10 images')
     kids=[]
     for u in urls:
-        k=call('POST',f'/{IG}/media',{'image_url':u,'is_carousel_item':'true'})['id']; wait(k); kids.append(k)
+        v=u.lower().endswith(('.mp4','.mov'))
+        k=call('POST',f'/{IG}/media',({'video_url':u,'media_type':'VIDEO'} if v else {'image_url':u})|{'is_carousel_item':'true'})['id']; wait(k); kids.append(k)
     c=call('POST',f'/{IG}/media',{'media_type':'CAROUSEL','children':','.join(kids),'caption':caption})['id']
 else:
     url=sys.argv[1]; caption=open(sys.argv[2],encoding='utf-8').read().strip()

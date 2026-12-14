@@ -28,13 +28,13 @@
   "photo": "history/photos/0108-ostlund-nackas-minne.jpg",
   "carousel": [
    "history/posts/0108-nackas-minne-1.jpg",
-   "history/posts/0108-nackas-minne-2.jpg",
+   "history/posts/0108-nackas-minne-2.mp4",
    "history/posts/0108-nackas-minne-3.jpg",
    "history/posts/0108-nackas-minne-4.jpg"
   ],
   "caption": "history/posts/0108-nackas-minne.txt",
-  "story": "DEN HÄR DAGEN",
-  "note": "Färdig karusell (bilder från Jonathan 2026-12-14). Slide 1-2 är stillbilder ur TV-klippet från matchen 2003 (Coop på tröjan). Slide 3-4 är från Nackas minne i Globen men troligen ett senare år (AXA på tröjan), så skriv aldrig att de är från 2003. Specs i history/specs/0108-*.json, rendera om med tools/make_post.py (1) och tools/make_slide.py (2-4)."
+  "story": "JUST DENNA DAG",
+  "note": "Färdig karusell (material från Jonathan 2026-12-14). Slide 1 = stillbild ur TV-klippet, slide 2 = hela TV-klippet som video (med ljud). Slide 3-4 är från Nackas minne i Globen men troligen ett senare år (AXA på tröjan, 2003 var det Coop), så skriv aldrig att de är från 2003. Specs i history/specs/0108-*.json, rendera om med tools/make_history.py."
  },
  {
   "md": "01-27",

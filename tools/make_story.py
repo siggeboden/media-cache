@@ -1,7 +1,7 @@
 """Make a 9:16 teaser Story VIDEO for a new feed post. It reveals only the post type, never who/what.
 usage: python3 tools/make_story.py <TYPE> <out.mp4> [post_image.jpg]
 With a post image: it becomes a heavily blurred, green-toned background (mood only, nobody recognisable).
-TYPE e.g. RYKTE, KLART, "DEN HÄR DAGEN", "VECKANS RYKTEN".
+TYPE e.g. RYKTE, KLART, "JUST DENNA DAG", "VECKANS RYKTEN".
 Output: 1080x1920 H.264 MP4, 6 s, with the animated "EXTRA, EXTRA!" megaphone (assets/extra-vit.gif).
 """
 import sys,os,subprocess,tempfile
