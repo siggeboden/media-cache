@@ -6,7 +6,7 @@ No human approval. Be EARLY on rumours: post a credible rumour rather than miss 
 ## Schedule and quick-check
 The autopilot runs every two hours at :27 from 07:27 to 19:27 (07:27, 09:27 ... 19:27) (Stockholm). Most runs find nothing: be quick.
 After step 0 (queue) and §7 (approved comments), scan the sources once; if nothing new, not yet in state/posted.json,
-and no special-day task applies (Den här dagen not yet posted today, Sunday 17:27 carousel), skip straight to §6
+and no special-day task applies (Just denna dag not yet posted today, Sunday 17:27 carousel), skip straight to §6
 (comment replies) and finish. Do not rebuild squad.json or do photo research on an empty run.
 
 ## Learnings
@@ -41,15 +41,15 @@ foreign Bajen players, plus Fotbollskanalen/Aftonbladet/Expressen. Only post whe
 One post can bundle several Bajen players from the same squad announcement. Never post about non-Hammarby players.
 Caption: proud and warm. Record with type "landslag" in state/posted.json. Counts toward the 3-post limit.
 
-## 1b. Quiet day: "Den här dagen" (max one per day)
-If a run finds NO new Klart/Rykte to post, and no "Den här dagen" post has been made today (check state/posted.json,
+## 1b. Quiet day: "Just denna dag" (max one per day)
+If a run finds NO new Klart/Rykte to post, and no "Just denna dag" post has been made today (check state/posted.json,
 type "historia"), look in history/calendar.json for an entry whose md equals today's MM-DD (Stockholm). Only use
 entries with "sure": true (verify a "sure": false one with a second source first, or skip it). Entries with "always": true (e.g. Glad Nacka 24/12) are posted in the first run of that day even if there is news.
 If none matches today,
-do nothing (never invent dates). Post it with the Historia template: tag "DEN HÄR DAGEN", the year big, the title,
+do nothing (never invent dates). Post it with its own history look (owner 2026-12-14: name "Just denna dag", own graphics, never the Klart/Rykte card): `python3 tools/make_history.py spec.json` (photo in a chalk frame, date column, title),
 and a short warm caption (pride + self-irony). Record it in state/posted.json with type "historia".
 New verified dates may be appended to history/calendar.json (include source URL).
-Ready-made history carousels: if the entry has "carousel" (list of JPEGs under history/posts/) and "caption", post exactly those slides with that caption: `python3 tools/ig_publish.py --carousel <caption> <raw urls...>` (check each raw URL returns 200 first). Use "photo" for the story teaser if "story" is set. Single photo slides without a name card: tools/make_slide.py.
+Ready-made history carousels: if the entry has "carousel" (list of JPEG/MP4 slides under history/posts/) and "caption", post exactly those slides with that caption: `python3 tools/ig_publish.py --carousel <caption> <raw urls...>` (.mp4 slides go up as video; check each raw URL returns 200 first). Use "photo" for the story teaser if "story" is set. Slides are built with tools/make_history.py (photo or "video" spec).
 
 ## 1c. Sunday: "Viskningar från Söder" (weekly carousel, the Sunday 17:27 run only)
 Every Sunday the 17:27 run posts a carousel summing up the week's rumours (Mon-Sun):
