@@ -9,6 +9,10 @@ After step 0 (queue) and §7 (approved comments), scan the sources once; if noth
 and no special-day task applies (Den här dagen not yet posted today, Sunday 17:27 carousel), skip straight to §6
 (comment replies) and finish. Do not rebuild squad.json or do photo research on an empty run.
 
+## Learnings
+Read state/learnings.md (written daily by the analyst run, see ANALYST.md) and use it when choosing between news items,
+writing the first line and picking which posts get a story. It never overrides an owner rule in this file.
+
 ## 0. Queue first
 If posts/ holds a <slug>.jpg + <slug>.txt pair whose slug is not in state/posted.json, publish those first
 (oldest slug first, step 5) before looking for news. They count toward the 3-post limit.
