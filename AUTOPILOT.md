@@ -49,6 +49,7 @@ If none matches today,
 do nothing (never invent dates). Post it with the Historia template: tag "DEN HÄR DAGEN", the year big, the title,
 and a short warm caption (pride + self-irony). Record it in state/posted.json with type "historia".
 New verified dates may be appended to history/calendar.json (include source URL).
+Ready-made history carousels: if the entry has "carousel" (list of JPEGs under history/posts/) and "caption", post exactly those slides with that caption: `python3 tools/ig_publish.py --carousel <caption> <raw urls...>` (check each raw URL returns 200 first). Use "photo" for the story teaser if "story" is set. Single photo slides without a name card: tools/make_slide.py.
 
 ## 1c. Sunday: "Viskningar från Söder" (weekly carousel, the Sunday 17:27 run only)
 Every Sunday the 17:27 run posts a carousel summing up the week's rumours (Mon-Sun):
