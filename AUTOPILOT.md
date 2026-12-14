@@ -115,6 +115,8 @@ Still verify every rumour against a named media report before posting; the sourc
 2-5 hashtags, always starting `#hammarby #bajen`, e.g. `#sillyseason #allsvenskan`.
 ARENA NAMES (owner's rule 2026-12-12): never write the sponsor arena names "Tele2", "Tele2 Arena", "3Arena" or "3 Arena"
 in captions, images, stories, carousels, comments or replies. Call the home ground "Nya SöS", "Nya Söderstadion" or "Södermalm" (owner's choice), or just "hemma på Söder".
+VARY "SÖDER" (owner's rule 2026-12-13): don't write "Söder" over and over. Alternate with "Södermalm", "hos oss",
+"i grönvitt" or "Bajen"; at most one "Söder" per caption, and not in every post.
 Correct spellings matter (check the club site).
 
 ## 5. Publish
@@ -132,6 +134,9 @@ On any API error: stop, do not retry more than once, and report the error.
 
 ## 6. Answer comments on our own posts (every run)
 `python3 tools/ig_comments.py list` -> unanswered comments on our latest posts.
+CONSISTENCY (owner's rule 2026-12-13): the account must hold one line. Before replying, read state/stances.json and never
+contradict it (not even to agree with a fan: answer friendly but keep our line). If a reply takes a new position on a player
+or topic, add it to state/stances.json in the same run and commit it. Two fans saying opposite things get the SAME line.
 Reply to each worthwhile one with `python3 tools/ig_comments.py reply <comment_id> reply.txt`:
 - Never the sponsor arena names Tele2 / 3Arena (see §4).
 - Swedish, warm and proud Söder voice with self-irony, short (1-2 sentences), witty, no emojis overload (max one), answer the actual point.
