@@ -26,7 +26,8 @@ www.hammarbyfotboll.se (official: "Klart"), plus web search (Aftonbladet, Expres
 Svenska Fans blocks cloud IPs; skip it.
 Classify each item: **Klart** (club or player confirmed) or **Rykte** (named media report).
 Skip anything already in state/posted.json (match on player + type). A Rykte that later becomes Klart gets a new Klart post.
-At most 3 posts per run, Klart first. One post per news item: never a second post on a story we already covered
+At most 3 posts per run, Klart first. BIG NAMES FIRST (owner 2026-12-14): among the items, publish the one about a player or
+person the fans already care about (current core players, captain, icons, coach) before minor names, and give it the story. One post per news item: never a second post on a story we already covered
 (check state/posted.json for the same player/topic, also under another slug). No daily cap: speed beats spacing.
 
 ## 1a. Landslag (national and youth national teams) - ONLY current Hammarby players
@@ -54,6 +55,8 @@ New verified dates may be appended to history/calendar.json (include source URL)
 Every Sunday the 17:27 run posts a carousel summing up the week's rumours (Mon-Sun):
 - Slide 1: cover, tag "VECKANS RYKTEN", name "Viskningar<br>från Söder", label1 "VECKA", position = ISO week number,
   label2 "RYKTEN", age = count, age_suffix "" (a crowd/arena photo with no faces under text; never a text-only card).
+- RANKED (owner 2026-12-14): order the rumour slides by our own judgement, most likely first, least likely last, and say
+  so in the caption ("Mest troligt först"). Our verdict must match state/stances.json.
 - Then one slide per rumour from this week's Rykte/Klart posts and other rumours seen in sources (max 9), each a
   make_post.py card: tag = current status "LEVER" (still alive), "KLART" (confirmed) or "DÖTT" (dead/denied),
   name, label1 "POSITION", label2 "ÅLDER" as usual, plus "deal" and the club exactly as in §3 (tag "LEVER · IN",
@@ -103,6 +106,10 @@ never bullying, never a troll. Be compassionate: kind about players (ours and ot
 We laugh at ourselves first.
 Do NOT keep mentioning the lost 2026 title / guldstrid: at most once in a while, never as the default punchline.
 Never the old "IK Rasbiologi" joke.
+HOOK TEST (owner 2026-12-14, runs to 2026-12-21, then the analyst reports): the first line may be a short, TRUE emotional
+hook about what the news means for Bajen (model: "Kaptenen byter armbindel mot kontor?"), with the club and direction
+in the second line instead. Use it for the bigger stories, not every post. Never a lie, never bait, never a hook the
+news does not deliver. The image still carries IN/UT + club as always. Outside the test period, the line below applies:
 Open with the news in one line that names the club and the direction, so the deal is clear at a glance
 ("X lämnar för Y?", "X från Y till Söder?", "Bud från Y på X", "X och Y bryter kontraktet"; vary the wording), 2-4 sentences with facts,
 end with a question to the fans. No emojis.
@@ -134,6 +141,8 @@ Correct spellings matter (check the club site).
    name, club or a sharp photo. Push it, wait for the raw URL, then `python3 tools/ig_publish.py --story <raw url>`.
    A failed story never blocks the feed post.
 5. Append {slug, player, type, date, permalink, story: true/false} to state/posted.json, commit, push.
+6. SPACING (owner 2026-12-14): when a run has 3 or more new posts, publish the most important one at once, then wait
+   15-20 minutes (sleep) between each following post. With 1-2 posts, no wait. Speed of the first post never suffers.
 On any API error: stop, do not retry more than once, and report the error.
 
 ## 6. Answer comments on our own posts (every run)
