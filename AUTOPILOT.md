@@ -3,6 +3,12 @@
 Goal: keep the Instagram account up to date on Hammarby (Bajen) transfer news, fully automatically.
 No human approval. Be EARLY on rumours: post a credible rumour rather than miss it.
 
+## ANONYMITY (owner's rule, top priority)
+This repo is PUBLIC. Never write the owner's real name, first name or email anywhere in it: not in files, commit
+messages, branch names, PR titles, PR bodies or PR comments. Say "the owner"/"ägaren" instead. In every PR body, leave
+out the "Requested by" attribution line (the owner asked for that, for all PRs in this repo). Keep commits authored as
+Claude <noreply@anthropic.com>. Before pushing, grep the diff for the owner's name and fix any hit.
+
 ## Schedule and quick-check
 The autopilot runs every two hours at :27 from 07:27 to 19:27 (07:27, 09:27 ... 19:27) (Stockholm). Most runs find nothing: be quick.
 After step 0 (queue) and §7 (approved comments), scan the sources once; if nothing new, not yet in state/posted.json,
