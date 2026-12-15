@@ -2,7 +2,15 @@ import sys
 import numpy as np
 from PIL import Image, ImageFilter
 W,H=1080,1350
-im=Image.open(sys.argv[1]).convert('RGB').resize((W,H),Image.LANCZOS)
+im=Image.open(sys.argv[1]).convert('RGB')
+# Cover-crop to 4:5 BEFORE resizing, so the photo is never stretched or squeezed (owner 2026-12-15: "skev").
+# Optional argv[3], argv[4]: focus point as fractions of the source (x, y), e.g. the player's face; default centre.
+fx=float(sys.argv[3]) if len(sys.argv)>3 else 0.5; fy=float(sys.argv[4]) if len(sys.argv)>4 else 0.5
+sw,sh0=im.size
+if sw/sh0>W/H: cw,ch=round(sh0*W/H),sh0
+else: cw,ch=sw,round(sw*H/W)
+l=min(max(round(fx*sw-cw/2),0),sw-cw); u=min(max(round(fy*sh0-ch/2),0),sh0-ch)
+im=im.crop((l,u,l+cw,u+ch)).resize((W,H),Image.LANCZOS)
 a=np.asarray(im).astype(np.float32)/255
 # film grade: desaturate partly, lift blacks, green shadows, warm highlights
 lum=a@np.array([.299,.587,.114])
