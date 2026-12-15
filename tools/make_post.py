@@ -20,7 +20,7 @@ if not s.get('photo') and '--allow-text-only' not in sys.argv:
 work=os.path.join(R,'build',slug); os.makedirs(work,exist_ok=True)
 bg=os.path.join(work,'bg.jpg')
 if s.get('photo'):
-    subprocess.run(['python3',os.path.join(R,'tools/fx.py'),s['photo'],bg],check=True)
+    subprocess.run(['python3',os.path.join(R,'tools/fx.py'),s['photo'],bg]+[str(v) for v in s.get('focus',[])],check=True)  # focus: [x,y] fractions
 else:
     # No photo available: plain bottle-green card with grain and a soft vignette (text-only Rykte/Klart).
     import numpy as np
