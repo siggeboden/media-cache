@@ -99,6 +99,15 @@ Write a spec and run `python3 tools/make_post.py spec.json` -> posts/<slug>.jpg 
 - Klart: tag "Klart", deal, name, position, age, club, or third "Fri transfer".
 - Name at the bottom over the soft green gradient. Never text over a face. Never "Silly Bajen" in the image.
 Look at the JPEG before publishing; if the name covers the face, choose another photo.
+- NEVER STRETCHED (owner 2026-12-15, after a landscape photo was published squeezed): a photo keeps its own
+  proportions, always. Every tool crops to the target ratio first and then scales (tools/aspect.py cover()); the
+  aspect guard stops the render with "ASPECT GUARD" if any photo would change ratio more than 1 %, and
+  tools/render.js refuses an <img> or background drawn stretched. Finished images get an ASPECT-OK stamp
+  (aspect.save_jpeg), and ig_publish.py downloads every image URL and refuses to upload one without the stamp or not
+  1080x1350 (stories 1080x1920). Any new render tool or one-off script must use aspect.cover()/scale() and
+  aspect.save_jpeg(). On an ASPECT GUARD error: do not publish, do not work around it (no --skip-aspect-guard, that
+  flag is only for the owner's explicit request); re-crop or pick another photo and render again.
+  `python3 -m pytest -q tests/` checks the guard.
 
 ## 4. Caption (Swedish, posts/<slug>.txt)
 Proud, confident Söder voice WITH self-irony and warmth. Light, friendly banter with rivals is fine, but never mocking,
