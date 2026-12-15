@@ -65,7 +65,10 @@ hp=os.path.join(work,'h.html'); open(hp,'w').write(t); png=os.path.join(work,'h.
 subprocess.run(['node',os.path.join(R,'tools/render.js'),hp,png],check=True)
 os.makedirs(os.path.dirname(out),exist_ok=True)
 if not vid:
-    Image.open(png).convert('RGB').save(out,quality=92,subsampling=0)
+    try:  # aspect guard (tools/aspect.py, PR #9): ASPECT-OK stamp, which ig_publish.py requires before uploading
+        sys.path.insert(0,os.path.join(R,'tools')); import aspect; aspect.save_jpeg(Image.open(png),out)
+    except ImportError:  # guard not merged yet: plain save as before
+        Image.open(png).convert('RGB').save(out,quality=92,subsampling=0)
 else:
     fc=(f'[1:v]scale={bw}:{bh}:force_original_aspect_ratio=increase,crop={bw}:{bh},fps=30,'
         f'eq=saturation=0.7:contrast=1.05[v];[0:v][v]overlay={bx}:{by},format=yuv420p[o]')
