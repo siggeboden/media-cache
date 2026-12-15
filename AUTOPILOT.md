@@ -5,6 +5,9 @@ No human approval. Be EARLY on rumours: post a credible rumour rather than miss 
 
 ## Schedule and quick-check
 The autopilot runs every two hours at :27 from 07:27 to 19:27 (07:27, 09:27 ... 19:27) (Stockholm). Most runs find nothing: be quick.
+The scheduled prompt runs `python3 tools/quick_check.py` BEFORE this file is read; if it says "work": false the run stops.
+When it says "work": true, handle exactly its "reasons"; for news, start from its "new_headlines" (open those links)
+instead of a wide news search, and commit state/seen_headlines.json with the run's other state.
 After step 0 (queue) and §7 (approved comments), scan the sources once; if nothing new, not yet in state/posted.json,
 and no special-day task applies (Den här dagen not yet posted today, Sunday 17:27 carousel), skip straight to §6
 (comment replies) and finish. Do not rebuild squad.json or do photo research on an empty run.
