@@ -10,6 +10,7 @@ club for Ut (for a broken contract with no new club yet: "TILL" + "Klubblös"). 
 """
 import json,sys,os,subprocess,html
 from PIL import Image
+import aspect
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 s=json.load(open(sys.argv[1]))
 slug=s['slug'];
@@ -40,7 +41,8 @@ for k,v in {'BG':'bg.jpg','TAG':html.escape(s['tag']+(' · '+s['deal'] if s.get(
 t=t.replace('../assets/',os.path.join(R,'assets')+'/')
 h=os.path.join(work,'post.html'); open(h,'w').write(t)
 png=os.path.join(work,'post.png')
-subprocess.run(['node',os.path.join(R,'tools/render.js'),h,png],check=True)
+if s.get('photo'): aspect.check(Image.open(bg).size,(1080,1350),'background bg.jpg')
+subprocess.run(['node',os.path.join(R,'tools/render.js'),h,png],check=True)  # render.js also refuses stretched <img>
 out=os.path.join(R,'posts',slug+'.jpg')
-Image.open(png).convert('RGB').save(out,quality=92,subsampling=0)
+aspect.save_jpeg(Image.open(png),out)  # stamped: ig_publish.py refuses unstamped images
 print(out)

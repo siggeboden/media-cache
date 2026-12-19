@@ -1,14 +1,14 @@
 """Quote card (CITAT): photo on top, quote on soft green fade below. Text never over the face.
 usage: python3 tools/make_quote.py spec.json  -> posts/<slug>.jpg
-spec: {"slug","photo","quote","who","role","photo_h":760, "focus_x":0.5}
+spec: {"slug","photo","quote","who","role","photo_h":760, "focus_x":0.5, "focus_y":0.5}
 """
 import sys,os,json,subprocess,tempfile
 import numpy as np
 from PIL import Image,ImageDraw,ImageFont
+import aspect
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 s=json.load(open(sys.argv[1])); W,H=1080,1350; PH=s.get('photo_h',760); G=(31,58,44); CH=(243,241,235)
-p=Image.open(s['photo']).convert('RGB'); sc=PH/p.height; p=p.resize((max(W,int(p.width*sc)),PH),Image.LANCZOS)
-x0=int((p.width-W)*s.get('focus_x',0.5)); p=p.crop((x0,0,x0+W,PH))
+p=aspect.cover(Image.open(s['photo']).convert('RGB'),W,PH,s.get('focus_x',0.5),s.get('focus_y',0.5),what=s['photo'])  # never stretched (old code stretched narrow photos)
 can=Image.new('RGB',(W,H),G); can.paste(p,(0,0))
 t=tempfile.mkdtemp(); a=os.path.join(t,'a.jpg'); b=os.path.join(t,'b.jpg'); can.save(a,quality=95)
 subprocess.run(['python3',os.path.join(R,'tools/fx.py'),a,b],check=True)
@@ -33,4 +33,4 @@ n=ImageFont.truetype(os.path.join(R,'assets/Archivo-Bold.ttf'),34); r=ImageFont.
 d.text((60,yl+28),s['who'],font=n,fill=CH); d.text((60,yl+72),s.get('role',''),font=r,fill=(200,206,200))
 fl=Image.open(os.path.join(R,'assets/flag.png')).convert('RGBA'); fl.thumbnail((100,135))
 img.paste(fl,(W-60-fl.width,H-60-fl.height),fl)
-out=os.path.join(R,'posts',s['slug']+'.jpg'); img.save(out,quality=92,subsampling=0); print(out)
+out=os.path.join(R,'posts',s['slug']+'.jpg'); aspect.save_jpeg(img,out); print(out)
