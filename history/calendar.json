@@ -24,7 +24,17 @@
   "text": "Inomhusturneringen Nackas minne i Globen, spelad i hockeyrinken med sarg. Nyvärvade Alexander Östlund gör sin första Bajenmatch och sätter en hockeytackling på AIK:s Krister Nordin, hans gamla lagkamrat, efter 43 sekunder. Själv sa han att han var lite för övertaggad. Bajen vann sedan hela turneringen, 4–1 mot Molde i finalen. Ton: nostalgiskt och med glimten i ögat, hylla inte tacklingen som sådan och håna ingen.",
   "source": "https://fotbollsthlm.se/hammarby/upplast-dokument-nackas-minne-skandalturneringen-som-forsvann/",
   "sure": true,
-  "photo_hint": "Alexander Östlund i Hammarbytröja 2003-2004, eller Globen"
+  "photo_hint": "Alexander Östlund i Hammarbytröja 2003-2004, eller Globen",
+  "photo": "history/photos/0108-ostlund-nackas-minne.jpg",
+  "carousel": [
+   "history/posts/0108-nackas-minne-1.jpg",
+   "history/posts/0108-nackas-minne-2.mp4",
+   "history/posts/0108-nackas-minne-3.jpg",
+   "history/posts/0108-nackas-minne-4.jpg"
+  ],
+  "caption": "history/posts/0108-nackas-minne.txt",
+  "story": "JUST DENNA DAG",
+  "note": "Färdig karusell (material från Jonathan 2026-12-14). Slide 1 = stillbild ur TV-klippet, slide 2 = hela TV-klippet som video (med ljud). Slide 3-4 är från Nackas minne i Globen men troligen ett senare år (AXA på tröjan, 2003 var det Coop), så skriv aldrig att de är från 2003. Specs i history/specs/0108-*.json, rendera om med tools/make_history.py."
  },
  {
   "md": "01-27",
