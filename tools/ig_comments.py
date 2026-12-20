@@ -7,7 +7,8 @@ Answered ids are tracked in state/replied.json.
 
 Guards (owner's rules 2026-12-20, after the Ludwigson thread got 31 near-identical replies):
 - list skips emoji-only / one-word comments ("Nej", "❤️"): they get no reply.
-- list shows, per comment, what we already said under that post (our_replies_on_post) so replies can vary.
+- list shows, per comment, what we already said under that post (our_replies_on_post) so replies can vary,
+  and `stances`: the state/stances.json entries the post or comment touches (our line to keep).
 - reply REFUSES (exit 3) when the text repeats a 4-word phrase from the caption or from one of our earlier
   replies under the same post, or when we already replied MAX_PER_POST times under that post in the last 6 hours.
   Rewrite the reply in new words, or skip the comment. --force overrides (only for a reply the owner wrote).
@@ -15,7 +16,7 @@ Guards (owner's rules 2026-12-20, after the Ludwigson thread got 31 near-identic
 import sys,json,os,re,urllib.request,urllib.parse
 from datetime import datetime,timedelta,timezone
 V='v26.0'; IG='17841457871898044'; G=f'https://graph.facebook.com/{V}'
-R=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); ST=os.path.join(R,'state','replied.json')
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); ST=os.path.join(R,'state','replied.json'); SP=os.path.join(R,'state','stances.json')
 def call(method,path,params=None):
     data=urllib.parse.urlencode(params or {}).encode() if method=='POST' else None
     url=G+path+('' if method=='POST' or not params else '?'+urllib.parse.urlencode(params))
@@ -25,6 +26,16 @@ def call(method,path,params=None):
 done=set(json.load(open(ST))) if os.path.exists(ST) else set()
 me=call('GET',f'/{IG}',{'fields':'username'})['username']
 MAX_PER_POST=6
+def stances_for(text):
+    """state/stances.json entries whose name (or surname/alias) appears in the text: our line to keep."""
+    if not os.path.exists(SP): return {}
+    d=json.load(open(SP,encoding='utf-8')); t=(text or '').lower(); hit={}
+    for grp in ('players','topics'):
+        for k,v in (d.get(grp) or {}).items():
+            if not isinstance(v,dict): continue
+            names=[k]+v.get('aliases',[])+[k.split()[-1]]
+            if any(n.lower() in t for n in names if len(n)>3): hit[k]=v
+    return hit
 def words(t): return re.findall(r"[a-zåäöéü0-9]+",(t or '').lower())
 def grams(t,n=4):
     w=words(t); return {' '.join(w[i:i+n]) for i in range(len(w)-n+1)}
@@ -41,7 +52,8 @@ if sys.argv[1]=='list':
             if c['id'] in done or c.get('username')==me: continue
             if any(r.get('username')==me for r in c.get('replies',{}).get('data',[])): continue
             if trivial(c.get('text')): continue
-            out.append({'comment_id':c['id'],'user':c.get('username'),'text':c.get('text'),'post':m.get('permalink'),'post_caption':(m.get('caption') or '')[:200],'media_id':m['id']})
+            out.append({'comment_id':c['id'],'user':c.get('username'),'text':c.get('text'),'post':m.get('permalink'),'post_caption':(m.get('caption') or '')[:200],'media_id':m['id'],
+                        'stances':stances_for((m.get('caption') or '')+' '+(c.get('text') or ''))})
     cache={}
     for o in out:
         mid=o.pop('media_id')
