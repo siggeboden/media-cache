@@ -4,10 +4,17 @@ Goal: keep the Instagram account up to date on Hammarby (Bajen) transfer news, f
 No human approval. Be EARLY on rumours: post a credible rumour rather than miss it.
 
 ## Schedule and quick-check
-The autopilot runs every two hours at :27 from 07:27 to 19:27 (07:27, 09:27 ... 19:27) (Stockholm). Most runs find nothing: be quick.
+The autopilot runs three times a day: 07:27, 13:27 and 18:57 (Stockholm). Approved comments from the comment page are posted in the 13:27 run. Most runs find nothing: be quick.
+The scheduled prompt runs `python3 tools/quick_check.py` BEFORE this file is read; if it says "work": false the run stops.
+When it says "work": true, handle exactly its "reasons"; for news, start from its "new_headlines" (open those links)
+instead of a wide news search, and commit state/seen_headlines.json with the run's other state.
 After step 0 (queue) and §7 (approved comments), scan the sources once; if nothing new, not yet in state/posted.json,
-and no special-day task applies (Den här dagen not yet posted today, Sunday 17:27 carousel), skip straight to §6
+and no special-day task applies (Just denna dag not yet posted today, Sunday 18:57 carousel), skip straight to §6
 (comment replies) and finish. Do not rebuild squad.json or do photo research on an empty run.
+
+## Learnings
+Read state/learnings.md (written daily by the analyst run, see ANALYST.md) and use it when choosing between news items,
+writing the first line and picking which posts get a story. It never overrides an owner rule in this file.
 
 ## 0. Queue first
 If posts/ holds a <slug>.jpg + <slug>.txt pair whose slug is not in state/posted.json, publish those first
@@ -22,8 +29,13 @@ www.hammarbyfotboll.se (official: "Klart"), plus web search (Aftonbladet, Expres
 Svenska Fans blocks cloud IPs; skip it.
 Classify each item: **Klart** (club or player confirmed) or **Rykte** (named media report).
 Skip anything already in state/posted.json (match on player + type). A Rykte that later becomes Klart gets a new Klart post.
-At most 3 posts per run, Klart first. One post per news item: never a second post on a story we already covered
+At most 3 posts per run, Klart first. BIG NAMES FIRST (owner 2026-12-14): among the items, publish the one about a player or
+person the fans already care about (current core players, captain, icons, coach) before minor names, and give it the story. One post per news item: never a second post on a story we already covered
 (check state/posted.json for the same player/topic, also under another slug). No daily cap: speed beats spacing.
+NO DUPLICATES (owner 2026-12-20): never a new post about the same player/news unless the STATUS changed (e.g. RYKTE -> KLART,
+or a rumour that died). A new club, new detail or new source for the same rumour is NOT a status change: skip it (or answer in
+comments). Before rendering any post, run `python3 tools/dup_check.py "<Player Name>" <Rykte|Klart|type>`; if it exits 1, do not post.
+Also glance at the account's latest posts (Graph /media captions) for the same name, since posted.json can miss manual posts.
 
 ## 1a. Landslag (national and youth national teams) - ONLY current Hammarby players
 Squad filter: state/squad.json ({"updated": date, "players": [names]}). If it is missing or older than 7 days, rebuild it
@@ -37,19 +49,22 @@ foreign Bajen players, plus Fotbollskanalen/Aftonbladet/Expressen. Only post whe
 One post can bundle several Bajen players from the same squad announcement. Never post about non-Hammarby players.
 Caption: proud and warm. Record with type "landslag" in state/posted.json. Counts toward the 3-post limit.
 
-## 1b. Quiet day: "Den här dagen" (max one per day)
-If a run finds NO new Klart/Rykte to post, and no "Den här dagen" post has been made today (check state/posted.json,
+## 1b. Quiet day: "Just denna dag" (max one per day)
+If a run finds NO new Klart/Rykte to post, and no "Just denna dag" post has been made today (check state/posted.json,
 type "historia"), look in history/calendar.json for an entry whose md equals today's MM-DD (Stockholm). Only use
 entries with "sure": true (verify a "sure": false one with a second source first, or skip it). Entries with "always": true (e.g. Glad Nacka 24/12) are posted in the first run of that day even if there is news.
 If none matches today,
-do nothing (never invent dates). Post it with the Historia template: tag "DEN HÄR DAGEN", the year big, the title,
+do nothing (never invent dates). Post it with its own history look (owner 2026-12-14: name "Just denna dag", own graphics, never the Klart/Rykte card): `python3 tools/make_history.py spec.json` (photo in a chalk frame, date column, title),
 and a short warm caption (pride + self-irony). Record it in state/posted.json with type "historia".
 New verified dates may be appended to history/calendar.json (include source URL).
+Ready-made history carousels: if the entry has "carousel" (list of JPEG/MP4 slides under history/posts/) and "caption", post exactly those slides with that caption: `python3 tools/ig_publish.py --carousel <caption> <raw urls...>` (.mp4 slides go up as video; check each raw URL returns 200 first). Use "photo" for the story teaser if "story" is set. Slides are built with tools/make_history.py (photo or "video" spec).
 
-## 1c. Sunday: "Viskningar från Söder" (weekly carousel, the Sunday 17:27 run only)
-Every Sunday the 17:27 run posts a carousel summing up the week's rumours (Mon-Sun):
+## 1c. Sunday: "Viskningar från Söder" (weekly carousel, the Sunday 18:57 run only)
+Every Sunday the 18:57 run posts a carousel summing up the week's rumours (Mon-Sun):
 - Slide 1: cover, tag "VECKANS RYKTEN", name "Viskningar<br>från Söder", label1 "VECKA", position = ISO week number,
   label2 "RYKTEN", age = count, age_suffix "" (a crowd/arena photo with no faces under text; never a text-only card).
+- RANKED (owner 2026-12-14): order the rumour slides by our own judgement, most likely first, least likely last, and say
+  so in the caption ("Mest troligt först"). Our verdict must match state/stances.json.
 - Then one slide per rumour from this week's Rykte/Klart posts and other rumours seen in sources (max 9), each a
   make_post.py card: tag = current status "LEVER" (still alive), "KLART" (confirmed) or "DÖTT" (dead/denied),
   name, label1 "POSITION", label2 "ÅLDER" as usual, plus "deal" and the club exactly as in §3 (tag "LEVER · IN",
@@ -92,13 +107,29 @@ Write a spec and run `python3 tools/make_post.py spec.json` -> posts/<slug>.jpg 
 - Klart: tag "Klart", deal, name, position, age, club, or third "Fri transfer".
 - Name at the bottom over the soft green gradient. Never text over a face. Never "Silly Bajen" in the image.
 Look at the JPEG before publishing; if the name covers the face, choose another photo.
+- NEVER STRETCHED (owner 2026-12-15, after a landscape photo was published squeezed): a photo keeps its own
+  proportions, always. Every tool crops to the target ratio first and then scales (tools/aspect.py cover()); the
+  aspect guard stops the render with "ASPECT GUARD" if any photo would change ratio more than 1 %, and
+  tools/render.js refuses an <img> or background drawn stretched. Finished images get an ASPECT-OK stamp
+  (aspect.save_jpeg), and ig_publish.py downloads every image URL and refuses to upload one without the stamp or not
+  1080x1350 (stories 1080x1920). Any new render tool or one-off script must use aspect.cover()/scale() and
+  aspect.save_jpeg(). On an ASPECT GUARD error: do not publish, do not work around it (no --skip-aspect-guard, that
+  flag is only for the owner's explicit request); re-crop or pick another photo and render again.
+  `python3 -m pytest -q tests/` checks the guard.
 
 ## 4. Caption (Swedish, posts/<slug>.txt)
+WE, NEVER I (owner 2026-12-20): the account always speaks as "vi"/"oss"/"vår": a group stands behind it. Never "jag", "mig", "min" as the sender, in posts, captions, stories, replies or comments on other accounts.
 Proud, confident Söder voice WITH self-irony and warmth. Light, friendly banter with rivals is fine, but never mocking,
 never bullying, never a troll. Be compassionate: kind about players (ours and others), rival fans and anyone having a bad day.
 We laugh at ourselves first.
 Do NOT keep mentioning the lost 2026 title / guldstrid: at most once in a while, never as the default punchline.
 Never the old "IK Rasbiologi" joke.
+WEAK RUMOURS (owner 2026-12-20): if the player or the primary source says it won't happen (yet), say so in the caption and
+frame it as a long shot ("Långskott"), or skip it. Report, don't campaign; don't repeat the same refrain line in caption and replies.
+HOOK TEST (owner 2026-12-14, runs to 2026-12-21, then the analyst reports): the first line may be a short, TRUE emotional
+hook about what the news means for Bajen (model: "Kaptenen byter armbindel mot kontor?"), with the club and direction
+in the second line instead. Use it for the bigger stories, not every post. Never a lie, never bait, never a hook the
+news does not deliver. The image still carries IN/UT + club as always. Outside the test period, the line below applies:
 Open with the news in one line that names the club and the direction, so the deal is clear at a glance
 ("X lämnar för Y?", "X från Y till Söder?", "Bud från Y på X", "X och Y bryter kontraktet"; vary the wording), 2-4 sentences with facts,
 end with a question to the fans. No emojis.
@@ -115,6 +146,8 @@ Still verify every rumour against a named media report before posting; the sourc
 2-5 hashtags, always starting `#hammarby #bajen`, e.g. `#sillyseason #allsvenskan`.
 ARENA NAMES (owner's rule 2026-12-12): never write the sponsor arena names "Tele2", "Tele2 Arena", "3Arena" or "3 Arena"
 in captions, images, stories, carousels, comments or replies. Call the home ground "Nya SöS", "Nya Söderstadion" or "Södermalm" (owner's choice), or just "hemma på Söder".
+VARY "SÖDER" (owner's rule 2026-12-13): don't write "Söder" over and over. Alternate with "Södermalm", "hos oss",
+"i grönvitt" or "Bajen"; at most one "Söder" per caption, and not in every post.
 Correct spellings matter (check the club site).
 
 ## 5. Publish
@@ -128,16 +161,36 @@ Correct spellings matter (check the club site).
    name, club or a sharp photo. Push it, wait for the raw URL, then `python3 tools/ig_publish.py --story <raw url>`.
    A failed story never blocks the feed post.
 5. Append {slug, player, type, date, permalink, story: true/false} to state/posted.json, commit, push.
+6. SPACING (owner 2026-12-14): when a run has 3 or more new posts, publish the most important one at once, then wait
+   15-20 minutes (sleep) between each following post. With 1-2 posts, no wait. Speed of the first post never suffers.
 On any API error: stop, do not retry more than once, and report the error.
 
 ## 6. Answer comments on our own posts (every run)
 `python3 tools/ig_comments.py list` -> unanswered comments on our latest posts.
+CONSISTENCY (owner's rule 2026-12-13): the account must hold one line. Before replying, read state/stances.json and never
+contradict it (not even to agree with a fan: answer friendly but keep our line). If a reply takes a new position on a player
+or topic, add it to state/stances.json in the same run and commit it. Two fans saying opposite things get the SAME line.
 Reply to each worthwhile one with `python3 tools/ig_comments.py reply <comment_id> reply.txt`:
 - Never the sponsor arena names Tele2 / 3Arena (see §4).
+- Always "vi", never "jag" (a group runs the account).
 - Swedish, warm and proud Söder voice with self-irony, short (1-2 sentences), witty, no emojis overload (max one), answer the actual point.
 - Friendly banter is fine; be generous and kind, never mock or pile on; never insult a person, never anything about looks, ethnicity, religion, sexuality, health or violence.
 - Skip trolls, spam, bots, hate, and anything sensitive (injuries, deaths, legal matters): don't reply, just leave them (they get re-listed; that's fine).
 - Max 15 replies per run.
+VARIATION AND RESTRAINT (owner's rules 2026-12-20, after the Ludwigson post got 31 replies, 7x "dörren står på glänt"
+and a follower rightly called it nagging and "creating a rumour"):
+1. Consistency means the same OPINION, never the same PHRASE. stances.json holds the line, not a sentence to paste.
+   Read `our_replies_on_post` in the list output and say it in new words each time. ig_comments.py refuses a reply
+   that repeats a 4-word phrase from the caption or our earlier replies under that post: rewrite it, or skip.
+2. Don't answer everything. Max 6 replies per post per run (enforced). Emoji-only and one-word comments get no reply
+   (filtered out). Prefer comments with a question, an argument or new info; when many fans say the same thing, answer
+   one or two of them. On rumour posts we report the rumour, we don't campaign for the signing.
+3. When a critic has a point, concede it with self-irony and keep our line, e.g. "Rättvist, vi har sagt 'dörren står
+   på glänt' fler gånger än Ludde gjorde mål 2022." Never snap back ("sitt ned i båten") or get defensive.
+4. Never invent inside knowledge in replies ("vi har uppgifter att...", "det viskas på hemmaplan att...") unless your
+   research this run actually backs it. Making it up is worse than saying nothing.
+5. If the player himself or the primary source says the rumour won't happen (yet), the post must say so and call it a
+   long shot ("Långskott"), or not be posted at all. Don't argue against that in the comments.
 - After each reply, log it in the approval page's database (ArtifactData set, url https://claude.ai/artifact/CVWD7c9f5WGzNcUDL2G1Ws,
   collection `replies`, doc_id = comment id, data {at: ISO time, post: permalink, from_user, their_text, our_reply}).
 If the call fails with a permission error, note it in the summary and continue with the rest.

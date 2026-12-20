@@ -1,0 +1,684 @@
+{
+ "date": "2026-12-15",
+ "account": {
+  "id": "17841457871898044",
+  "followers_count": 496,
+  "follows_count": 17,
+  "media_count": 32,
+  "username": "sillybajen"
+ },
+ "account_insights": {
+  "last_1d": {
+   "reach": 11514,
+   "views": 37823,
+   "accounts_engaged": 737,
+   "total_interactions": 1336,
+   "profile_views": 531,
+   "follows_and_unfollows": null
+  },
+  "last_7d": {
+   "reach": 18514,
+   "views": 73896,
+   "accounts_engaged": 1145,
+   "total_interactions": 2650,
+   "profile_views": 1120,
+   "follows_and_unfollows": null
+  },
+  "follower_count_daily": [
+   [
+    "2026-11-16",
+    0
+   ],
+   [
+    "2026-11-17",
+    0
+   ],
+   [
+    "2026-11-18",
+    0
+   ],
+   [
+    "2026-11-19",
+    0
+   ],
+   [
+    "2026-11-20",
+    0
+   ],
+   [
+    "2026-11-21",
+    0
+   ],
+   [
+    "2026-11-22",
+    0
+   ],
+   [
+    "2026-11-23",
+    0
+   ],
+   [
+    "2026-11-24",
+    0
+   ],
+   [
+    "2026-11-25",
+    0
+   ],
+   [
+    "2026-11-26",
+    0
+   ],
+   [
+    "2026-11-27",
+    0
+   ],
+   [
+    "2026-11-28",
+    0
+   ],
+   [
+    "2026-11-29",
+    0
+   ],
+   [
+    "2026-11-30",
+    0
+   ],
+   [
+    "2026-12-01",
+    0
+   ],
+   [
+    "2026-12-02",
+    0
+   ],
+   [
+    "2026-12-03",
+    2
+   ],
+   [
+    "2026-12-04",
+    9
+   ],
+   [
+    "2026-12-05",
+    1
+   ],
+   [
+    "2026-12-06",
+    2
+   ],
+   [
+    "2026-12-07",
+    2
+   ],
+   [
+    "2026-12-08",
+    5
+   ],
+   [
+    "2026-12-09",
+    4
+   ],
+   [
+    "2026-12-10",
+    1
+   ],
+   [
+    "2026-12-11",
+    0
+   ],
+   [
+    "2026-12-12",
+    15
+   ],
+   [
+    "2026-12-13",
+    203
+   ],
+   [
+    "2026-12-14",
+    0
+   ]
+  ]
+ },
+ "posts": [
+  {
+   "id": "18122369063078197",
+   "ts": "2026-12-14T12:28:40+0000",
+   "type": "IMAGE",
+   "likes": 34,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/Dg7dFCOG0GW/",
+   "caption": "Daniel Erlandsson lämnar HTFF för Brommapojkarna. Nu är det klart.\n\nKlubben bekräftar att vår 38-årige huvudtränare i Hammarby TFF tar över BP i allsvenskan. Fyra år i grönvitt, från U17 och P19 till HTFF, och nu ett huv",
+   "reach": 550,
+   "views": 942,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 34,
+   "profile_visits": 8,
+   "follows": 3
+  },
+  {
+   "id": "18582570604075775",
+   "ts": "2026-12-14T10:46:02+0000",
+   "type": "IMAGE",
+   "likes": 110,
+   "comments": 11,
+   "permalink": "https://www.instagram.com/p/Dg7RVXKgMon/",
+   "caption": "Ersättaren till Paulos?\nLeander Alvheim från Kristiansund till Bajen?\n\nDet viskas om att klubben räknar med att Paulos lämnar i vinter, och att 22-årige Alvheim står på listan över dem som ska fylla hans skor. Norrmannen",
+   "reach": 1840,
+   "views": 3267,
+   "saved": 1,
+   "shares": 4,
+   "total_interactions": 126,
+   "profile_visits": 44,
+   "follows": 25
+  },
+  {
+   "id": "18090851300546338",
+   "ts": "2026-12-14T09:25:57+0000",
+   "type": "CAROUSEL_ALBUM",
+   "likes": 96,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/Dg7IK-XkQOK/",
+   "caption": "Från Abidjan till Södermalm. ASEC Mimosas har blivit Bajens egen motorväg, och nu är två till klara därifrån: Yacouba Sanogo och Cédric Gobehi ansluter mot slutet av 2027. Dags för första Kantlöpning: vart tog de som gic",
+   "reach": 1039,
+   "views": 2301,
+   "saved": 2,
+   "shares": 1,
+   "total_interactions": 99,
+   "profile_visits": 13,
+   "follows": 7
+  },
+  {
+   "id": "17876047371648452",
+   "ts": "2026-12-13T16:32:15+0000",
+   "type": "CAROUSEL_ALBUM",
+   "likes": 175,
+   "comments": 1,
+   "permalink": "https://www.instagram.com/p/Dg5UKThl1Oc/",
+   "caption": "Viskningar från Söder, vecka 50.\n\nVeckan då Söder handlade mer än det viskade. Läget i allt som snackats sedan måndag:\n\nEmil Rådahl: KLART. In från Helsingborgs IF, fem år.\nSamuel Gustafson: KLART. In från Urawa Red Diam",
+   "reach": 3221,
+   "views": 5935,
+   "saved": 3,
+   "shares": 8,
+   "total_interactions": 189,
+   "profile_visits": 70,
+   "follows": 73
+  },
+  {
+   "id": "17922145167557467",
+   "ts": "2026-12-13T11:35:47+0000",
+   "type": "IMAGE",
+   "likes": 92,
+   "comments": 2,
+   "permalink": "https://www.instagram.com/p/Dg4yOMtDCRl/",
+   "caption": "Yacouba Sanogo från ASEC Mimosas till Söder. Klart.\n\nVänsterbacken från Abidjans mest kända fotbollsskola är den tredje ivorianen som säger ja till Bajen, efter Obli Kouamé och Cédric Gobehi. Han kommer till Söder när pa",
+   "reach": 2074,
+   "views": 3759,
+   "saved": 3,
+   "shares": 9,
+   "total_interactions": 108,
+   "profile_visits": 60,
+   "follows": 40
+  },
+  {
+   "id": "17971838229195153",
+   "ts": "2026-12-13T11:34:53+0000",
+   "type": "IMAGE",
+   "likes": 630,
+   "comments": 22,
+   "permalink": "https://www.instagram.com/p/Dg4yIPMj6OR/",
+   "caption": "Kaptenen byter armbindel mot kontor på Söder?\n\nDet viskas om att Nahir Besara, 35, lägger skorna på hyllan efter säsongen och att 2027 blir ett lärlingsår bredvid sportchef Mikael Hjelmberg. Exakt titel är inte spikad, m",
+   "reach": 15298,
+   "views": 24711,
+   "saved": 26,
+   "shares": 48,
+   "total_interactions": 731,
+   "profile_visits": 199,
+   "follows": 78
+  },
+  {
+   "id": "18122653169090471",
+   "ts": "2026-12-13T11:32:18+0000",
+   "type": "IMAGE",
+   "likes": 57,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/Dg4x0dxjMwd/",
+   "caption": "Cédric Gobehi från ASEC Mimosas till Söder. Klart.\n\n16 år, offensiv och redan bekant med träningsplanen hemma hos oss. Han blir spelklar först när han fyllt 18 i slutet av 2027, så det här är en investering med lång stub",
+   "reach": 1668,
+   "views": 2792,
+   "saved": 1,
+   "shares": 5,
+   "total_interactions": 64,
+   "profile_visits": 28,
+   "follows": 11
+  },
+  {
+   "id": "18130393090922367",
+   "ts": "2026-12-13T11:31:29+0000",
+   "type": "IMAGE",
+   "likes": 152,
+   "comments": 3,
+   "permalink": "https://www.instagram.com/p/Dg4xu2WDBxb/",
+   "caption": "Obli Kouamé från FC Mouna till Söder. Klart.\n\nMittbacken från Elfenbenskusten fyller 18 den 20 december och ansluter i januari. Barça, Liverpool, Benfica och Atalanta snokade runt honom efter U17-AFCON, men han valde Baj",
+   "reach": 2892,
+   "views": 5056,
+   "saved": 1,
+   "shares": 17,
+   "total_interactions": 175,
+   "profile_visits": 103,
+   "follows": 42
+  },
+  {
+   "id": "17985586398152853",
+   "ts": "2026-12-12T18:29:20+0000",
+   "type": "IMAGE",
+   "likes": 287,
+   "comments": 15,
+   "permalink": "https://www.instagram.com/p/Dg28w0JjMtC/",
+   "caption": "Hampus Skoglund från Söder till Rangers?\n\nDet viskas om att Rangers letar högerback i januari, och att 22-årige Skoglund finns med på deras lista. Inget bud än, bara intresse. Men Glasgow har fått upp ögonen för vad vi r",
+   "reach": 3847,
+   "views": 6835,
+   "saved": 5,
+   "shares": 12,
+   "total_interactions": 319,
+   "profile_visits": 143,
+   "follows": 74
+  },
+  {
+   "id": "18476075578186884",
+   "ts": "2026-12-12T16:55:56+0000",
+   "type": "IMAGE",
+   "likes": 61,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/Dg2yEJdjDn5/",
+   "caption": "William Glindtvad från Hillerød till Söder?\n\nDet viskas om att Hammarby har ögonen på den 20-årige danske mittbacken. Fostrad i FC Köpenhamns akademi, 55 seniormatcher i Hillerød och ett kontrakt som går ut i sommar. Ros",
+   "reach": 904,
+   "views": 1613,
+   "saved": 1,
+   "shares": 4,
+   "total_interactions": 67,
+   "profile_visits": 27,
+   "follows": 14
+  },
+  {
+   "id": "18161685907517519",
+   "ts": "2026-12-12T16:30:56+0000",
+   "type": "IMAGE",
+   "likes": 24,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/Dg2vNRQDBV9/",
+   "caption": "Suwaibou Kebbeh till Mjällby?\n\nDet snackas om att Mjällby vill plocka 19-åringen från Söder. Men vi hör att klubben står fast vid ett rakt nej, och från spelarens sida har det inte varit någon formell kontakt. En säsong ",
+   "reach": 423,
+   "views": 736,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 24,
+   "profile_visits": 7,
+   "follows": 3
+  },
+  {
+   "id": "17983987815137122",
+   "ts": "2026-12-12T12:39:41+0000",
+   "type": "IMAGE",
+   "likes": 82,
+   "comments": 2,
+   "permalink": "https://www.instagram.com/p/Dg2UvmwDCbs/",
+   "caption": "Mads Søndergaard från Viborg till Söder?\n\nDet viskas om att Hammarby har inlett jakten på den 23-årige danske mittfältaren. Fem mål och fyra assist på 16 matcher i höstas, och kontraktet i Viborg går ut i sommar. Bröndby",
+   "reach": 696,
+   "views": 1170,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 84,
+   "profile_visits": 20,
+   "follows": 13
+  },
+  {
+   "id": "18253064449314408",
+   "ts": "2026-12-12T12:30:50+0000",
+   "type": "IMAGE",
+   "likes": 21,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/Dg2Tu_jj0r4/",
+   "caption": "Emil Rådahl från Helsingborgs IF till Söder. Nu är det klart.\n\nKlubben bekräftar: 21-åringen köps loss och skriver på för fem år. 192 centimeter målvakt som tog över buren i HIF efter halva säsongen och sedan aldrig släp",
+   "reach": 312,
+   "views": 539,
+   "saved": 0,
+   "shares": 2,
+   "total_interactions": 23,
+   "profile_visits": 0,
+   "follows": 0
+  },
+  {
+   "id": "18084888644386225",
+   "ts": "2026-12-08T06:30:13+0000",
+   "type": "IMAGE",
+   "likes": 12,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/DgrXRySDDk0/",
+   "caption": "Adrian Båge von Heijne lämnar Hammarby för IK Sirius. Nu är det officiellt.\n\nHan kom från Odense i oktober 2023 och blev teknisk chef på Söder, sa upp sig i oktober och blir nu fotbollschef i Uppsala. Han var med och byg",
+   "reach": 393,
+   "views": 617,
+   "saved": 0,
+   "shares": 1,
+   "total_interactions": 14,
+   "profile_visits": 1,
+   "follows": 0
+  },
+  {
+   "id": "18125270165066925",
+   "ts": "2026-12-08T06:29:59+0000",
+   "type": "IMAGE",
+   "likes": 12,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/DgrXQEtDDh0/",
+   "caption": "Oscar Johansson Schellhas lämnar Söder för GAIS. Nu är det spikat.\n\nOJS skriver på ett treårsavtal i Göteborg, till och med säsongen 2029. Tre år i grönvitt, 25 allsvenska matcher i år och aldrig en dag utan att ge allt.",
+   "reach": 294,
+   "views": 492,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 12,
+   "profile_visits": 1,
+   "follows": 0
+  },
+  {
+   "id": "17941880409399587",
+   "ts": "2026-12-07T17:00:19+0000",
+   "type": "IMAGE",
+   "likes": 10,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/Dgp6mbvjgup/",
+   "caption": "Daniel Erlandsson från HTFF till Brommapojkarna?\n\nDet viskas om att BP förhandlar med vår 38-årige huvudtränare i Hammarby TFF, och att han är en av deras slutkandidater efter att Ulf Kristiansson lämnat. Inget är klart,",
+   "reach": 336,
+   "views": 557,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 10,
+   "profile_visits": 7,
+   "follows": 0
+  },
+  {
+   "id": "18105094049643475",
+   "ts": "2026-12-07T16:29:34+0000",
+   "type": "CAROUSEL_ALBUM",
+   "likes": 80,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/Dgp3FgGjTCB/",
+   "caption": "Bajengalan har delat ut sina priser, och klubben har nu bekräftat alla pristagare.\n\nMarkus Karlsson är Årets spelare på herrsidan. Fanny Peterson tar Årets spelare på damsidan och dessutom Årets mål, mot Sparta Prag. Nah",
+   "reach": 455,
+   "views": 872,
+   "saved": 0,
+   "shares": 10,
+   "total_interactions": 91,
+   "profile_visits": 8,
+   "follows": 3
+  },
+  {
+   "id": "18096040127205088",
+   "ts": "2026-12-07T09:02:44+0000",
+   "type": "IMAGE",
+   "likes": 104,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/DgpD8pkgHR2/",
+   "caption": "Kaptenen har hittat orden.\n\nNahir Besara tog några dagar på sig efter Västerås, och det han skriver nu är till er på läktaren, till lagkamraterna och till dem som lämnar. Ingen ska tro att det inte svider hos honom också",
+   "reach": 751,
+   "views": 1459,
+   "saved": 2,
+   "shares": 0,
+   "total_interactions": 107,
+   "profile_visits": 10,
+   "follows": 1
+  },
+  {
+   "id": "18000618465020374",
+   "ts": "2026-12-07T08:30:27+0000",
+   "type": "IMAGE",
+   "likes": 28,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/DgpAPUMF3RD/",
+   "caption": "Samuel Gustafson från Urawa Red Diamonds till Söder. Nu är det klart.\n\nKlubben bekräftar: treårskontrakt, och den 31-årige mittfältaren är grönvit när försäsongen drar igång i januari. Vi har jagat honom förr, och den hä",
+   "reach": 344,
+   "views": 625,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 28,
+   "profile_visits": 5,
+   "follows": 1
+  },
+  {
+   "id": "18107628206644264",
+   "ts": "2026-12-06T16:33:03+0000",
+   "type": "CAROUSEL_ALBUM",
+   "likes": 37,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/DgnSsFAEc0b/",
+   "caption": "Viskningar från Söder, vecka 49.\n\nVeckan när halva Söder satt med örat mot väggen. Här är läget i allt som viskats sedan måndag:\n\nEmil Rådahl: LEVER. Förhandlingarna med HIF pågår.\nEmmanuel Godwin: LEVER. Fler klubbar i ",
+   "reach": 379,
+   "views": 896,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 37,
+   "profile_visits": 10,
+   "follows": 2
+  },
+  {
+   "id": "18121932227020234",
+   "ts": "2026-12-04T16:26:11+0000",
+   "type": "IMAGE",
+   "likes": 10,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/DgiIT5HjLlh/",
+   "caption": "Samuelsson till Mjällby? Ryktas!\n\nEnligt Aftonbladet och Fotbolltransfers finns Bajens assisterande tränare Fredrik Samuelsson, 46, på Mjällbys lista när de letar efter en ersättare till Andreas Brännström. Han ska också",
+   "reach": 281,
+   "views": 545,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 10,
+   "profile_visits": 2,
+   "follows": 0
+  },
+  {
+   "id": "18110881568204942",
+   "ts": "2026-12-04T10:15:58+0000",
+   "type": "IMAGE",
+   "likes": 15,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/Dghd7vwGj7y/",
+   "caption": "Rådahl till Söder? Ryktas!\n\nEnligt Expressen har Hammarby inlett förhandlingar med Helsingborgs IF om målvakten Emil Rådahl, 21. Han spelade elva matcher i Superettan i år och har kontrakt med HIF över 2028. Felix Jakobs",
+   "reach": 231,
+   "views": 422,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 15,
+   "profile_visits": 4,
+   "follows": 0
+  },
+  {
+   "id": "18647085949026102",
+   "ts": "2026-12-03T22:14:32+0000",
+   "type": "CAROUSEL_ALBUM",
+   "likes": 41,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/DggLYZ_mIaR/",
+   "caption": "Nu är det klart: Tesfaldet Tekie och Oscar Johansson Schellhas lämnar Hammarby. Klubben bekräftade på Bajengalan ikväll att kontrakten inte förlängs.\n\nTess, mittfältsmotorn som alltid sprang en meter till. Oscar, slitvar",
+   "reach": 567,
+   "views": 1177,
+   "saved": 0,
+   "shares": 1,
+   "total_interactions": 42,
+   "profile_visits": 26,
+   "follows": 8
+  },
+  {
+   "id": "18001876131021058",
+   "ts": "2026-12-03T19:46:23+0000",
+   "type": "IMAGE",
+   "likes": 15,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/Dgf6bQ8pd-u/",
+   "caption": "Samuel Gustafson till Bajen? Ryktas!\n\nHammarby har enligt Sportbladet och Fotbolltransfers tagit kontakt med 31-årige mittfältaren i Urawa Red Diamonds, och nu håller Mikael Hjelmberg dörren på glänt i Fotbollskanalens B",
+   "reach": 249,
+   "views": 414,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 15,
+   "profile_visits": 2,
+   "follows": 0
+  },
+  {
+   "id": "18655000105007583",
+   "ts": "2026-12-03T19:46:13+0000",
+   "type": "IMAGE",
+   "likes": 31,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/Dgf6aDQiRsL/",
+   "caption": "Keyano Marrah är klar för Öster!\n\nÖsters IF köper loss 20-åringen från Hammarby TFF och han skriver på ett fyraårskontrakt. Han kom till Växjö på lån i augusti och svarade med tre mål och tre assist på tio matcher i höst",
+   "reach": 387,
+   "views": 693,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 31,
+   "profile_visits": 4,
+   "follows": 1
+  },
+  {
+   "id": "17967997437213939",
+   "ts": "2026-12-03T18:04:25+0000",
+   "type": "IMAGE",
+   "likes": 59,
+   "comments": 4,
+   "permalink": "https://www.instagram.com/p/Dgfuwkzjh1R/",
+   "caption": "Winther bort i vinter? Ryktas!\n\nFrederik Winther har ett år kvar på kontraktet och enligt Fotbolltransfers och Expressen finns det intresse från utlandet. I går blev han årets back i Allsvenskan, efter 29 starter och en ",
+   "reach": 461,
+   "views": 892,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 64,
+   "profile_visits": 5,
+   "follows": 1
+  },
+  {
+   "id": "18480349489186379",
+   "ts": "2026-12-03T18:00:48+0000",
+   "type": "IMAGE",
+   "likes": 87,
+   "comments": 7,
+   "permalink": "https://www.instagram.com/p/DgfuWCTEYgN/",
+   "caption": "Alexander Erdogan är klar för Hammarby!\n\nDen 17-årige offensive mittfältaren kommer från Brommapojkarnas U17-lag och har spelat ungdomslandskamper för både Sverige och Turkiet. Enligt Fotbolltransfers ska även Fenerbahce",
+   "reach": 925,
+   "views": 1799,
+   "saved": 2,
+   "shares": 5,
+   "total_interactions": 104,
+   "profile_visits": 54,
+   "follows": 4
+  },
+  {
+   "id": "18095616815233088",
+   "ts": "2026-12-03T17:57:57+0000",
+   "type": "CAROUSEL_ALBUM",
+   "likes": 59,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/DgfuBOADxYV/",
+   "caption": "Ikväll är det Bajengalan, och då kan det bli besked.\n\n\"Sedan har vi Bajen-galan på torsdag och där har vi sagt att vi offentliggör eventuella förändringar i truppen.\" Det sa Mikael Hjelmberg till Fotbollskanalen i tisdag",
+   "reach": 690,
+   "views": 1464,
+   "saved": 0,
+   "shares": 1,
+   "total_interactions": 60,
+   "profile_visits": 13,
+   "follows": 2
+  },
+  {
+   "id": "18651767893014602",
+   "ts": "2026-12-03T15:59:27+0000",
+   "type": "IMAGE",
+   "likes": 38,
+   "comments": 2,
+   "permalink": "https://www.instagram.com/p/DgfgdCXjbpN/",
+   "caption": "Paulos till Serie A? Ryktas!\n\nPaulos Abraham bekräftar själv i Fotbollskanalens Bollklubben att Frosinone har lagt ett bud på runt 44 miljoner kronor. Inget är bestämt, säger han. Skyttekung med 18 mål och Årets forward ",
+   "reach": 517,
+   "views": 916,
+   "saved": 0,
+   "shares": 1,
+   "total_interactions": 41,
+   "profile_visits": 4,
+   "follows": 0
+  },
+  {
+   "id": "18458158768122340",
+   "ts": "2026-12-03T15:57:18+0000",
+   "type": "IMAGE",
+   "likes": 23,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/DgfgNitkZgX/",
+   "caption": "Godwin till Söder? Ryktas!\n\nEnligt Aftonbladet har Hammarby varit i kontakt med Emmanuel Godwin, 21-årig högerwingback i tjeckiska Pardubice. Werder Bremen och Real Betis lär också ha hört av sig. Men Bremen har ingen Sö",
+   "reach": 375,
+   "views": 710,
+   "saved": 0,
+   "shares": 2,
+   "total_interactions": 25,
+   "profile_visits": 4,
+   "follows": 0
+  },
+  {
+   "id": "18038416655900234",
+   "ts": "2026-12-03T15:47:52+0000",
+   "type": "IMAGE",
+   "likes": 9,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/DgffH7dFLwj/",
+   "caption": "OJS till GAIS? Ryktas!\n\nEnligt Aftonbladet är Oscar Johansson Schellhas överens med GAIS, och läkarundersökningen ska vara inbokad nästa vecka. Kontraktet på Söder förlängs inte. 84 matcher, 7 mål och 6 assist sedan han ",
+   "reach": 170,
+   "views": 322,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 9,
+   "profile_visits": 6,
+   "follows": 0
+  },
+  {
+   "id": "18135220552687710",
+   "ts": "2026-12-03T15:47:40+0000",
+   "type": "IMAGE",
+   "likes": 15,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/p/DgffG0zDhEm/",
+   "caption": "Felix Jakobsson är klar för Tromsø!\n\nMålvakten som kom från Sandviken inför 2025 drar norrut efter fyra tävlingsmatcher i Bajentröjan, två i cupen och två i allsvenskan. Nu väntar speltid, norrsken och två månader polarn",
+   "reach": 276,
+   "views": 410,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 15,
+   "profile_visits": 11,
+   "follows": 1
+  }
+ ],
+ "stories": [
+  {
+   "id": "17996026862862874",
+   "ts": "2026-12-14T14:25:38+0000",
+   "type": "IMAGE",
+   "reach": 361,
+   "views": 487,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "navigation": 387
+  },
+  {
+   "id": "18105049712381805",
+   "ts": "2026-12-14T09:27:05+0000",
+   "type": "VIDEO",
+   "reach": 413,
+   "views": 529,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "navigation": 463
+  }
+ ]
+}
