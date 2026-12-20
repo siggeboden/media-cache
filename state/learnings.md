@@ -1,5 +1,5 @@
 # Lärdomar (skrivs av analytikern, läses av autopiloten varje körning)
-Senast uppdaterad: 2026-12-19 (27 inlägg senaste 14 d, 1 107 följare, +341 sedan 16/12, 294 för en vecka sedan)
+Senast uppdaterad: 2026-12-20 (27 inlägg senaste 14 d, 1 141 följare, +34 på ett dygn, 294 för en vecka sedan)
 
 ## Det funkar (tidiga signaler, små urval)
 - Krokrubrik + egen spelare/ikon slår allt. Rekord: Imamura "En blinkning till framtiden?" 21 800 nådda, 95 delningar.
@@ -9,21 +9,28 @@ Senast uppdaterad: 2026-12-19 (27 inlägg senaste 14 d, 1 107 följare, +341 sed
 - Rykten > Klart: Rykte n=9 median 7 000 nådda; Klart n=9 median 1 700. Frågan/ovissheten delas, bekräftelsen inte.
 - Ett stort inlägg lyfter grannarna i samma körning (ASEC-värvningarna fick 2-4 000 bredvid Besara). Räkna med halo.
 - Delningar och profilbesök driver tillväxt: ~40-50 % av profilbesöken från toppinläggen blev följare.
-- Fråga som fansen har åsikt om ger kommentarer: karusellen "Vem ska Bajen förlänga med först?" 17 kommentarer och
-  17 delningar på 27 h (rekord i kommentarer för karusell). En avslutande fråga i sig ger däremot ~0.
+- Fråga som fansen har åsikt om ger kommentarer: karusellen "Vem ska Bajen förlänga med först?" 4 400 nådda,
+  27 kommentarer, 17 delningar, 11 följare på 45 h (rekord i kommentarer för karusell). Djup men liten tillväxt. En avslutande fråga i sig ger däremot ~0.
 - "Nu ringer vi Manchester" (Kategori, den övre hyllan) 4 600 nådda, 20 delningar, 37 följare: stolthet/kaxighet funkar
   även utan transfer. n=1.
-- Veckokarusellen v50 4 600 nådda, 113 följare mot v49 800. Rangordningen verkar hjälpa; avvakta v51 (i morgon).
+- Veckokarusellen v50 4 600 nådda, 114 följare mot v49 800. Rangordningen verkar hjälpa; v51 publiceras i kväll
+  (17:27): led med veckans största viskning (Ludwigson, Obi, Hagen) på omslaget.
 
 ## Funkar inte
 - Klart som börjar som ett nyhetsflöde ("X från Y till Z. Klart."): 0,6-3,6 x följarna, få delningar.
-  Även Besaras pensionsbesked (Klart, 23 h): 1 600 nådda, 428 likes men 3 delningar, 4 följare, mot 16 800 för
-  ryktet om samma person. Tidigt (<48 h), men en varningssignal: stora Klart behöver också en krok.
+  Besaras pensionsbesked (Klart, 40 h, nära moget): 1 850 nådda, 484 likes men 3 delningar, 5 följare, mot 16 800
+  för ryktet om samma person. Bekräftat: stora Klart behöver också en krok, annars gillas de men delas inte.
 - Statistik-/listkarusell utan nyhet ("Sveriges bästa målvakt, back och mittfältare"): 2 000 nådda, 2 delningar.
 - Okända spelare och perifera övergångar (OJS, Båge, Rådahl, Kebbeh, Erlandsson): 500-1 700 nådda, ~0 delningar.
   Posta, men utan story och längre ner i körningen.
 - Damlaget: Andersson Widén 1 800 nådda, 0 delningar. n=1, fortsätt posta.
-- Story-teasers: ≈ 80 % av följarna, 0 nya följare. Ger lite, kostar lite.
+- Story-teasers: ≈ 60-80 % av följarna, 0-1 nya följare (Besara-storyn 19/12: 657 nådda, 1 följare).
+- Tysta dygn stoppar tillväxten: inget nytt inlägg mellan fre 18/12 14:00 och sön 20/12 morgon (lördagens två
+  inlägg var dubbletter och togs bort). Följare +34 på ett dygn mot ~110/dygn 16-19/12. Konto-räckvidden lever på
+  gamla toppinlägg (+24h-kolumnen är <700 per inlägg). En dag utan nyheter ska fyllas med ett eget inlägg som har
+  krok (Just denna dag, Kantlöpning, en åsiktsfråga), inte lämnas tom. n=1 dygn, men billigt att åtgärda.
+- Dubbletter: efter pausen publicerade autopiloten Besara-Klart och Obi-Rykte en gång till eftersom posted.json
+  saknade inlägg gjorda utanför autopiloten (rättat i main 19/12). Allt som publiceras ska in i posted.json direkt.
 
 ## Pågående test
 - Krokrubrik 2026-12-14 till 2026-12-21 (AUTOPILOT.md §4). Läge 19/12: krokinlägg 3,2-19,7 x följarna (median ~14),
