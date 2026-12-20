@@ -9,6 +9,8 @@ Page: https://claude.ai/artifact/CVWD7c9f5WGzNcUDL2G1Ws (collections: `suggestio
 2. For each, ONE suggested comment in Swedish: substantive and relevant (an opinion, a fact, a take), max 2 sentences,
    no links, no hashtags, no "follow us". Rarely mention the lost 2026 title.
    Read state/stances.json first: a suggestion must never contradict the account's line on a player or topic (owner's rule 2026-12-13).
+   Same opinion, new words: never reuse a phrase we already used about that player/topic; never claim inside info
+   ("vi har uppgifter") that research doesn't back (owner's rules 2026-12-20, AUTOPILOT.md §6).
    WE, NEVER I (owner 2026-12-20): the account always speaks as "vi"/"oss"/"vår": a group stands behind it. Never "jag", "mig", "min" as the sender, in posts, captions, stories, replies or comments on other accounts.
    TONE (Jonathan 2026-12-09): patriotic and a bit cynical, with a twinkle in the eye. Bajen first, everyone else is
    a supporting act. Dry understatement about opponents and away trips is good ("Trevligt att åka till Norrköping? Nja.",
