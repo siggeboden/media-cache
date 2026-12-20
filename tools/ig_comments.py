@@ -2,6 +2,8 @@
 usage:
   python3 tools/ig_comments.py list            -> JSON of unanswered comments on the 15 latest posts
   python3 tools/ig_comments.py reply <comment_id> <text_file>
+  python3 tools/ig_comments.py skip <comment_id> [...]   -> mark comments we deliberately leave unanswered (trolls,
+                                                          spam, sensitive) so they don't wake the next run again
 Auth comes from the environment's Network secret (never put a token here).
 Answered ids are tracked in state/replied.json.
 
@@ -60,6 +62,8 @@ if sys.argv[1]=='list':
         if mid not in cache: cache[mid]=[t for _,t in ours(mid)]
         o['our_replies_on_post']=cache[mid]
     print(json.dumps(out,ensure_ascii=False,indent=1))
+elif sys.argv[1]=='skip':
+    done.update(sys.argv[2:]); json.dump(sorted(done),open(ST,'w'),indent=1); print(f'skipped {len(sys.argv)-2}')
 elif sys.argv[1]=='reply':
     cid=sys.argv[2]; msg=open(sys.argv[3],encoding='utf-8').read().strip()
     if '--force' not in sys.argv:
