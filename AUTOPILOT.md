@@ -4,12 +4,12 @@ Goal: keep the Instagram account up to date on Hammarby (Bajen) transfer news, f
 No human approval. Be EARLY on rumours: post a credible rumour rather than miss it.
 
 ## Schedule and quick-check
-The autopilot runs every two hours at :27 from 07:27 to 19:27 (07:27, 09:27 ... 19:27) (Stockholm). Most runs find nothing: be quick.
+The autopilot runs three times a day: 07:27, 13:27 and 18:57 (Stockholm). Approved comments from the comment page are posted in the 13:27 run. Most runs find nothing: be quick.
 The scheduled prompt runs `python3 tools/quick_check.py` BEFORE this file is read; if it says "work": false the run stops.
 When it says "work": true, handle exactly its "reasons"; for news, start from its "new_headlines" (open those links)
 instead of a wide news search, and commit state/seen_headlines.json with the run's other state.
 After step 0 (queue) and §7 (approved comments), scan the sources once; if nothing new, not yet in state/posted.json,
-and no special-day task applies (Just denna dag not yet posted today, Sunday 17:27 carousel), skip straight to §6
+and no special-day task applies (Just denna dag not yet posted today, Sunday 18:57 carousel), skip straight to §6
 (comment replies) and finish. Do not rebuild squad.json or do photo research on an empty run.
 
 ## Learnings
@@ -55,8 +55,8 @@ and a short warm caption (pride + self-irony). Record it in state/posted.json wi
 New verified dates may be appended to history/calendar.json (include source URL).
 Ready-made history carousels: if the entry has "carousel" (list of JPEG/MP4 slides under history/posts/) and "caption", post exactly those slides with that caption: `python3 tools/ig_publish.py --carousel <caption> <raw urls...>` (.mp4 slides go up as video; check each raw URL returns 200 first). Use "photo" for the story teaser if "story" is set. Slides are built with tools/make_history.py (photo or "video" spec).
 
-## 1c. Sunday: "Viskningar från Söder" (weekly carousel, the Sunday 17:27 run only)
-Every Sunday the 17:27 run posts a carousel summing up the week's rumours (Mon-Sun):
+## 1c. Sunday: "Viskningar från Söder" (weekly carousel, the Sunday 18:57 run only)
+Every Sunday the 18:57 run posts a carousel summing up the week's rumours (Mon-Sun):
 - Slide 1: cover, tag "VECKANS RYKTEN", name "Viskningar<br>från Söder", label1 "VECKA", position = ISO week number,
   label2 "RYKTEN", age = count, age_suffix "" (a crowd/arena photo with no faces under text; never a text-only card).
 - RANKED (owner 2026-12-14): order the rumour slides by our own judgement, most likely first, least likely last, and say
