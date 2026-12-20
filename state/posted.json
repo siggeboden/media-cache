@@ -284,6 +284,112 @@
    "date": "2026-12-13",
    "permalink": "https://www.instagram.com/p/Dg5UKThl1Oc/",
    "story": true
+  },
+  {
+   "slug": "2026-12-14-leander-alvheim-rykte",
+   "player": "Leander Alvheim",
+   "type": "Rykte",
+   "date": "2026-12-14",
+   "permalink": "https://www.instagram.com/p/Dg7RVXKgMon/",
+   "story": false,
+   "note": "hook test; Abraham replacement"
+  },
+  {
+   "slug": "2026-12-14-daniel-erlandsson-klart",
+   "player": "Daniel Erlandsson",
+   "type": "Klart",
+   "date": "2026-12-14",
+   "permalink": "https://www.instagram.com/p/Dg7dFCOG0GW/",
+   "story": false
+  },
+  {
+   "slug": "2026-12-15-oliver-hagen-rykte",
+   "player": "Oliver Jordan Hagen",
+   "type": "Rykte",
+   "date": "2026-12-15",
+   "permalink": "https://www.instagram.com/p/Dg9mjQvF1fG/",
+   "story": false
+  },
+  {
+   "slug": "2026-12-15-filippa-andersson-widen-klart",
+   "player": "Filippa Andersson Widén",
+   "type": "Klart",
+   "date": "2026-12-15",
+   "permalink": "https://www.instagram.com/p/Dg-SVI7lYCR/",
+   "story": false,
+   "replaced": "https://www.instagram.com/p/Dg-PqjFjgFg/ (skev bild, ska raderas)"
+  },
+  {
+   "slug": "2026-12-19-nahir-besara-klart",
+   "player": "Nahir Besara",
+   "type": "Klart",
+   "date": "2026-12-19",
+   "permalink": "https://www.instagram.com/p/DhIVMK_DOvT/",
+   "story": true,
+   "duplicate_of": "DhF3OYlhFux"
+  },
+  {
+   "slug": "2026-12-19-chido-obi-rykte",
+   "player": "Chido Obi",
+   "type": "Rykte",
+   "date": "2026-12-19",
+   "permalink": "https://www.instagram.com/p/DhIVNUalrrz/",
+   "story": false,
+   "duplicate_of": "DhCt1NCt6fp"
+  },
+  {
+   "slug": "2026-12-15-akira-imamura",
+   "player": "Akira Imamura",
+   "type": "Klart",
+   "date": "2026-12-15",
+   "permalink": "https://www.instagram.com/p/Dg-pwkpFwBE/",
+   "story": false,
+   "note": "published outside the autopilot (not in posted.json until 2026-12-19)"
+  },
+  {
+   "slug": "2026-12-16-gustav-ludwigson-rykte",
+   "player": "Gustav Ludwigson",
+   "type": "Rykte",
+   "date": "2026-12-16",
+   "permalink": "https://www.instagram.com/p/DhAb1IytQEH/",
+   "story": false,
+   "note": "published outside the autopilot (not in posted.json until 2026-12-19)"
+  },
+  {
+   "slug": "2026-12-16-bast-i-sverige",
+   "player": "Målvakt/back/mittfältare (ex-Bajen)",
+   "type": "ovrigt",
+   "date": "2026-12-16",
+   "permalink": "https://www.instagram.com/p/DhA0fdfjfzZ/",
+   "story": false,
+   "note": "published outside the autopilot (not in posted.json until 2026-12-19)"
+  },
+  {
+   "slug": "2026-12-17-chido-obi-rykte-1",
+   "player": "Chido Obi",
+   "type": "Rykte",
+   "date": "2026-12-17",
+   "permalink": "https://www.instagram.com/p/DhCt1NCt6fp/",
+   "story": false,
+   "note": "published outside the autopilot (not in posted.json until 2026-12-19)"
+  },
+  {
+   "slug": "2026-12-18-kontrakt-2027",
+   "player": "Djukanovic, Winther m.fl. (kontrakt 2027)",
+   "type": "ovrigt",
+   "date": "2026-12-18",
+   "permalink": "https://www.instagram.com/p/DhFXbAfDcjE/",
+   "story": false,
+   "note": "published outside the autopilot (not in posted.json until 2026-12-19)"
+  },
+  {
+   "slug": "2026-12-18-nahir-besara-klart-1",
+   "player": "Nahir Besara",
+   "type": "Klart",
+   "date": "2026-12-18",
+   "permalink": "https://www.instagram.com/p/DhF3OYlhFux/",
+   "story": false,
+   "note": "published outside the autopilot (not in posted.json until 2026-12-19)"
   }
  ]
 }
