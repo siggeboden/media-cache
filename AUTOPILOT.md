@@ -32,6 +32,10 @@ Skip anything already in state/posted.json (match on player + type). A Rykte tha
 At most 3 posts per run, Klart first. BIG NAMES FIRST (owner 2026-12-14): among the items, publish the one about a player or
 person the fans already care about (current core players, captain, icons, coach) before minor names, and give it the story. One post per news item: never a second post on a story we already covered
 (check state/posted.json for the same player/topic, also under another slug). No daily cap: speed beats spacing.
+NO DUPLICATES (owner 2026-12-20): never a new post about the same player/news unless the STATUS changed (e.g. RYKTE -> KLART,
+or a rumour that died). A new club, new detail or new source for the same rumour is NOT a status change: skip it (or answer in
+comments). Before rendering any post, run `python3 tools/dup_check.py "<Player Name>" <Rykte|Klart|type>`; if it exits 1, do not post.
+Also glance at the account's latest posts (Graph /media captions) for the same name, since posted.json can miss manual posts.
 
 ## 1a. Landslag (national and youth national teams) - ONLY current Hammarby players
 Squad filter: state/squad.json ({"updated": date, "players": [names]}). If it is missing or older than 7 days, rebuild it
