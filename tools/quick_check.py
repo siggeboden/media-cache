@@ -63,6 +63,6 @@ try:
 except Exception as e: print(f'warn: comment check: {e}',file=sys.stderr)
 now=datetime.datetime.now(ZoneInfo('Europe/Stockholm'))
 if now.hour<9: reasons.append('first run of the day: Den här dagen / birthdays / squad check')
-if 9<=now.hour<11: reasons.append('09:27 run: post approved (queued) comments from the comment page')
-if now.weekday()==6 and 17<=now.hour<19: reasons.append('Sunday 17:27: Viskningar från Söder carousel')
+if 13<=now.hour<14: reasons.append('13:27 run: post approved (queued) comments from the comment page')
+if now.weekday()==6 and 18<=now.hour<20: reasons.append('Sunday 18:57: Viskningar från Söder carousel')
 print(json.dumps({'work':bool(reasons),'reasons':reasons,'new_headlines':new},ensure_ascii=False,indent=1))
