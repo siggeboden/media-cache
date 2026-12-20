@@ -62,7 +62,20 @@ try:
     if n: reasons.append(f'{n} unanswered comment(s)')
 except Exception as e: print(f'warn: comment check: {e}',file=sys.stderr)
 now=datetime.datetime.now(ZoneInfo('Europe/Stockholm'))
-if now.hour<9: reasons.append('first run of the day: Den här dagen / birthdays / squad check')
-if 13<=now.hour<14: reasons.append('13:27 run: post approved (queued) comments from the comment page')
+# token budget (owner 2026-12-20): the first run of the day only counts as work when there is a dated history entry
+# for today or squad.json is stale; no more forced full runs every morning.
+if now.hour<9:
+    md=now.strftime('%m-%d')
+    try: cal=[e for e in json.load(open(os.path.join(R,'history','calendar.json'))) if e.get('md')==md and (e.get('sure') or e.get('always'))]
+    except Exception: cal=[]
+    if cal: reasons.append('first run of the day: Just denna dag / birthday entry for today: '+'; '.join(e.get('title','') for e in cal))
+    try: sq=json.load(open(os.path.join(R,'state','squad.json'))).get('updated','')
+    except Exception: sq=''
+    if sq<(now.date()-datetime.timedelta(days=7)).isoformat(): reasons.append('squad.json older than 7 days: rebuild it')
+# approved comments need Claude in Chrome; the prompt checks Chrome FIRST and stops cheaply if it is missing
+if 13<=now.hour<14: reasons.append('13:27 run: post approved (queued) comments from the comment page (CHROME_ONLY)')
 if now.weekday()==6 and 18<=now.hour<20: reasons.append('Sunday 18:57: Viskningar från Söder carousel')
-print(json.dumps({'work':bool(reasons),'reasons':reasons,'new_headlines':new},ensure_ascii=False,indent=1))
+# "mode" tells the run how much to read: comments_only -> only AUTOPILOT.md §6; chrome_only -> only the queued-comment step
+kinds={('comments' if 'unanswered comment' in r else 'chrome' if 'CHROME_ONLY' in r else 'full') for r in reasons}
+mode='none' if not reasons else 'full' if 'full' in kinds else 'comments_only' if kinds=={'comments'} else 'chrome_only' if kinds=={'chrome'} else 'comments_and_chrome'
+print(json.dumps({'work':bool(reasons),'mode':mode,'reasons':reasons,'new_headlines':new},ensure_ascii=False,indent=1))
