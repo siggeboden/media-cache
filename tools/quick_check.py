@@ -21,29 +21,37 @@ def get(u):
 def items(u,kind,t):
     out=[]
     if kind=='rss':
-        for m in re.finditer(r'<item>.*?<title>(.*?)</title>.*?<link>(.*?)</link>',t,re.S):
-            out.append((html.unescape(re.sub(r'<!\[CDATA\[|\]\]>','',m.group(1))).strip(),m.group(2).strip()))
+        for m in re.finditer(r'<item>.*?<title>(.*?)</title>.*?<link>(.*?)</link>(?:.*?<pubDate>(.*?)</pubDate>)?',t,re.S):
+            out.append((html.unescape(re.sub(r'<!\[CDATA\[|\]\]>','',m.group(1))).strip(),m.group(2).strip(),(m.group(3) or '').strip()))
     else:
         for m in re.finditer(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>',t,re.S):
             txt=html.unescape(re.sub(r'<[^>]+>',' ',m.group(2)))
             txt=re.sub(r'\s+',' ',txt).strip()
             if len(txt)>25 and (KEY.search(txt) or KEY.search(m.group(1))):
                 href=m.group(1); href=href if href.startswith('http') else u.rstrip('/')+'/'+href.lstrip('/')
-                out.append((txt[:200],href))
+                out.append((txt[:200],href,''))
     return out
 seen=json.load(open(SEEN)) if os.path.exists(SEEN) else {}
 first_time=not seen
-new=[]
+new=[]; newlog=[]
 for u,k in SOURCES:
-    for title,link in items(u,k,get(u)):
+    for title,link,pub in items(u,k,get(u)):
         h=hashlib.sha1(link.split('?')[0].encode()).hexdigest()[:16]
         if h in seen: continue
         seen[h]=datetime.date.today().isoformat()
-        if not first_time: new.append({'title':title,'link':link,'source':u})
+        if not first_time:
+            new.append({'title':title,'link':link,'source':u})
+            newlog.append({'first_seen':datetime.datetime.now(ZoneInfo('Europe/Stockholm')).isoformat(timespec='minutes'),'pub':pub,'source':u.split('/')[2],'title':title[:90]})
 # keep the file small: drop entries older than 21 days
 cut=(datetime.date.today()-datetime.timedelta(days=21)).isoformat()
 seen={k:v for k,v in seen.items() if v>=cut}
 json.dump(seen,open(SEEN,'w'),indent=0)
+# news-timing log (owner 2026-12-20: learn when big news appears, to tune the schedule); small, kept 60 days
+NT=os.path.join(R,'state','news_times.json')
+try: nt=json.load(open(NT))
+except Exception: nt=[]
+nt=[e for e in nt+newlog if e['first_seen'][:10]>=(datetime.date.today()-datetime.timedelta(days=60)).isoformat()]
+json.dump(nt,open(NT,'w'),ensure_ascii=False,indent=0)
 reasons=[]
 if first_time: reasons.append('seen_headlines.json was empty: first run builds it, do a normal full run')
 if new: reasons.append(f'{len(new)} new Hammarby headline(s)')
