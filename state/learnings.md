@@ -1,5 +1,5 @@
 # Lärdomar (skrivs av analytikern, läses av autopiloten varje körning)
-Senast uppdaterad: 2026-12-20 (27 inlägg senaste 14 d, 1 141 följare, +34 på ett dygn, 294 för en vecka sedan)
+Senast uppdaterad: 2026-12-21 (27 inlägg senaste 14 d, 1 262 följare, +121 på ett dygn, 294 för en vecka sedan)
 
 ## Det funkar (tidiga signaler, små urval)
 - Krokrubrik + egen spelare/ikon slår allt. Rekord: Imamura "En blinkning till framtiden?" 21 800 nådda, 95 delningar.
@@ -15,6 +15,8 @@ Senast uppdaterad: 2026-12-20 (27 inlägg senaste 14 d, 1 141 följare, +34 på 
   även utan transfer. n=1.
 - Veckokarusellen v50 4 600 nådda, 114 följare mot v49 800. Rangordningen verkar hjälpa; v51 publiceras i kväll
   (17:27): led med veckans största viskning (Ludwigson, Obi, Hagen) på omslaget.
+  Utfall v51 (11 h, ej mogen): 5 600 nådda, 29 delningar, 83 följare mot v50 4 700/14/114 på 181 h. Ser starkare ut; bekräfta efter 48 h.
+- Dygnet 20/12: +121 följare (Viskningar + Ludwigson-halo), trots att inga nyheter postades; tillväxten hänger på Rykte-krokar.
 
 ## Funkar inte
 - Klart som börjar som ett nyhetsflöde ("X från Y till Z. Klart."): 0,6-3,6 x följarna, få delningar.
