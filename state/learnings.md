@@ -1,5 +1,5 @@
 # Lärdomar (skrivs av analytikern, läses av autopiloten varje körning)
-Senast uppdaterad: 2026-12-21 (27 inlägg senaste 14 d, 1 262 följare, +121 på ett dygn, 294 för en vecka sedan)
+Senast uppdaterad: 2026-12-22 (27 inlägg senaste 14 d, 1 601 följare, +339 på ett dygn, 496 för en vecka sedan)
 
 ## Det funkar (tidiga signaler, små urval)
 - Krokrubrik + egen spelare/ikon slår allt. Rekord: Imamura "En blinkning till framtiden?" 21 800 nådda, 95 delningar.
@@ -34,11 +34,18 @@ Senast uppdaterad: 2026-12-21 (27 inlägg senaste 14 d, 1 262 följare, +121 på
 - Dubbletter: efter pausen publicerade autopiloten Besara-Klart och Obi-Rykte en gång till eftersom posted.json
   saknade inlägg gjorda utanför autopiloten (rättat i main 19/12). Allt som publiceras ska in i posted.json direkt.
 
+## Avslutat test: krokrubrik 14-21 dec (slutrapport 22/12)
+- Krokinlägg (n=9, nästan alla Rykte): 3-25 x följarna, median ~10. Vanliga Klart (n=10): median 1,6 x. Skillnaden är stor men
+  förväxlad med format (Rykte vs Klart) och namn. Beslut: behåll regeln, den skadar inte.
+- Viskningar v51 (35 h): 12 600 nådda, 55 delningar, 226 följare (v50: 5 400/14/117; v49 ~800). Omslag med veckans största
+  viskning + rangordning verkar fungera; tredje veckan i rad uppåt. n=3 veckor, fortsätt.
+- Mån 21/12: Paulos Klart (8 h) 3 300 nådda, 44 delningar; Kebbeh Klart (17 h) 4 500, 43 delningar. Klart med tydlig vinkel
+  delas klart bättre än vecka 50 (3-10 delningar). Tidigt, bekräfta efter 48 h.
+
 ## Pågående test
-- Krokrubrik 2026-12-14 till 2026-12-21 (AUTOPILOT.md §4). Läge 19/12: krokinlägg 3,2-19,7 x följarna (median ~14),
-  vanliga Klart 1,4-1,8 samma vecka. Blandat med format (nästan alla krokar är rykten). Det som saknas: en krok på
-  ett STORT Klart. Regeln tillåter redan krok på större nyheter, använd den på nästa stora Klart så att testet får
-  en jämförelse inom Klart. Slutrapport 2026-12-22.
+- Nästa test (start 22/12, slut 29/12): krok även på STORA Klart (en rad som väcker en känsla/fråga, inte "X från Y till Z").
+  Mät mot vanliga Klart (median 1,6 x följarna, ~3 delningar). Posttid: 09-12 och 19-20 ser starkast ut (n liten, förväxlat
+  med ämne), prioritera stora nyheter dit när det går utan att hålla tillbaka något.
 
 ## Införda regler (ägaren 2026-12-14)
 - Stora namn först, och de får storyn. 15-20 min mellan inlägg vid 3+ nyheter. Viskningar rangordnas mest -> minst troligt.
