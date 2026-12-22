@@ -25,6 +25,7 @@ then the story teaser with its "story" TYPE (step 5.4), and record <slug> in sta
 
 ## 1. Find news (last 48 h)
 Sources reachable from the cloud: bollsvenskan.se, fotbolltransfers.com, www.fotbollskanalen.se,
+www.transferfeed.com/clubs/hammarby/1329 (aggregated rumours, English, good for early ones; research only, never named),
 www.hammarbyfotboll.se (official: "Klart"), plus web search (Aftonbladet, Expressen, FotbollDirekt).
 Svenska Fans blocks cloud IPs; skip it.
 Classify each item: **Klart** (club or player confirmed) or **Rykte** (named media report).
