@@ -12,7 +12,7 @@ SEEN=os.path.join(R,'state','seen_headlines.json')
 UA={'User-Agent':'Mozilla/5.0'}
 KEY=re.compile(r'hammarby|bajen|htff|hjelmberg|rydström',re.I)
 SOURCES=[('https://www.hammarbyfotboll.se/feed/nyeterrss.xml','rss'),('https://www.hammarbyfotboll.se/feed/herrarrss.xml','rss'),
-         ('https://bollsvenskan.se/','html'),('https://fotbolltransfers.com/','html'),('https://www.fotbollskanalen.se/allsvenskan/','html')]
+         ('https://bollsvenskan.se/','html'),('https://fotbolltransfers.com/','html'),('https://www.fotbollskanalen.se/allsvenskan/','html'),('https://www.transferfeed.com/clubs/hammarby/1329','html')]
 def get(u):
     try:
         with urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=25) as r: return r.read().decode('utf-8','replace')
