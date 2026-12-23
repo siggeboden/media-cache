@@ -26,15 +26,24 @@ else:
     w,h=Image.open(src).size
 portrait=h>w
 full=(not vid) and portrait and s.get('layout')!='frame'
+cream=s.get('look')=='cream'
 if full:
     from PIL import ImageFilter
     im=Image.open(src).convert('RGB'); sc=1080/w if h/w*1080>=1350 else 1350/h
     im=im.resize((int(w*sc+.5),int(h*sc+.5)),Image.LANCZOS).filter(ImageFilter.UnsharpMask(2,60,2))
     l=(im.width-1080)//2; u=int((im.height-1350)*s.get('focus_y',0.0)); im=im.crop((l,u,l+1080,u+1350))
     a=np.asarray(im).astype(np.float32)/255; lum=a@np.array([.299,.587,.114])
-    a=a*0.35+lum[...,None]*0.65; a=0.05+a*0.92; a[...,0]*=.97; a[...,2]*=.97
+    if cream:  # light look: duotone from dark green-ink to cream
+        lo=np.array([.12,.17,.14],np.float32); hi=np.array([.957,.937,.886],np.float32)
+        a=lo+(hi-lo)*np.clip(lum[...,None]*1.08,0,1)
+    else:
+        a=a*0.35+lum[...,None]*0.65; a=0.05+a*0.92; a[...,0]*=.97; a[...,2]*=.97
     a=np.clip(a+np.random.default_rng(3).normal(0,0.035,(1350,1080,1)),0,1)
     Image.fromarray((a*255).astype('uint8')).save(os.path.join(work,'full.jpg'),quality=95)
+    FG,BG,BG2,DT=('#1F3A2C','244,239,226','#F4EFE2','#8A6F3A') if cream else ('#F3F1EB','31,58,44','#1F3A2C','#A8894B')
+    flag='flag-gron.png' if cream else 'flag.png'
+    if cream:
+        from PIL import Image as _I; _f=np.asarray(_I.open(os.path.join(R,'assets/flag.png')).convert('RGBA')).copy(); _f[...,:3]=(31,58,44); _I.fromarray(_f).save(os.path.join(R,'assets/flag-gron.png'))
     e=html.escape; title=s.get('title',''); line=s.get('line','')
     datel=e(s['day'])+(' '+e(s['year']) if s.get('year') else '')
     facts=' · '.join(f'{e(k)} {e(v)}' for k,v in s.get('facts',[]))
@@ -44,20 +53,20 @@ if full:
 @font-face{{font-family:"YS";src:url({R}/assets/YoungSerif-Regular.ttf)}}
 @font-face{{font-family:"AR";font-weight:700;src:url({R}/assets/Archivo-Bold.ttf)}}
 *{{margin:0;padding:0;box-sizing:border-box}}
-.p{{width:1080px;height:1350px;position:relative;overflow:hidden;background:#1F3A2C;color:#F3F1EB}}
-.k{{font:800 24px "AX";letter-spacing:.14em;position:absolute}} .br{{color:#A8894B}}
-.g1{{position:absolute;left:0;right:0;bottom:0;height:{s.get('grad',760)}px;background:linear-gradient(to top,#1F3A2C 8%,rgba(31,58,44,.85) 40%,rgba(31,58,44,0))}}
-.g2{{position:absolute;left:0;right:0;top:0;height:220px;background:linear-gradient(to bottom,rgba(31,58,44,.8),rgba(31,58,44,0))}}
+.p{{width:1080px;height:1350px;position:relative;overflow:hidden;background:{BG2};color:{FG}}}
+.k{{font:800 24px "AX";letter-spacing:.14em;position:absolute}} .br{{color:{DT}}}
+.g1{{position:absolute;left:0;right:0;bottom:0;height:{s.get('grad',760)}px;background:linear-gradient(to top,{BG2} 8%,rgba({BG},.85) 40%,rgba({BG},0))}}
+.g2{{position:absolute;left:0;right:0;top:0;height:220px;background:linear-gradient(to bottom,rgba({BG},.8),rgba({BG},0))}}
 .t{{position:absolute;left:60px;right:200px;bottom:75px;font:400 {s.get('size',104)}px/1 "YS"}}
 .t small{{display:block;font:700 30px/1.25 "AR";margin-top:16px;opacity:.92}}
-.d{{position:absolute;left:60px;text-transform:uppercase;font:800 30px "AX";letter-spacing:.14em;color:#A8894B}}
+.d{{position:absolute;left:60px;text-transform:uppercase;font:800 30px "AX";letter-spacing:.14em;color:{DT}}}
 .f{{position:absolute;left:60px;font:700 24px "AR";letter-spacing:.06em;opacity:.9}}
 .flag{{position:absolute;right:60px;bottom:70px;width:84px}}
 </style></head><body><section class="p"><img src="full.jpg" style="position:absolute;inset:0;width:1080px;height:1350px"><div class="g1"></div><div class="g2"></div>
 <div class="k" style="left:60px;top:60px">JUST DENNA DAG</div>{part}
 <div class="d" id="d">{datel}</div>{f'<div class="f" id="f">{facts}</div>' if facts else ''}
 <div class="t" id="t">{title}{f"<small>{e(line)}</small>" if line else ""}</div>
-<img class="flag" src="{R}/assets/flag.png">
+<img class="flag" src="{R}/assets/{flag}">
 <script>const t=document.getElementById('t'),b=t.getBoundingClientRect().top;let y=b-24;
 const f=document.getElementById('f');if(f){{f.style.top=(y-30)+'px';y-=44}}
 document.getElementById('d').style.top=(y-34)+'px'</script></section></body></html>'''
