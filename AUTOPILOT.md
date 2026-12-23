@@ -17,6 +17,7 @@ Read state/learnings.md (written daily by the analyst run, see ANALYST.md) and u
 writing the first line and picking which posts get a story. It never overrides an owner rule in this file.
 
 ## 0. Queue first
+DUPLICATE GUARDS (owner 2026-12-23): tools/ig_publish.py itself refuses any caption that matches one of the account's last 60 live posts and records the slug in state/posted.json after publishing, so queued posts, manual posts and retries all pass the same check. Before publishing a queue item also run tools/dup_check.py on its player/type; if the post is already live, just record it in state/posted.json and delete nothing. Always commit state/posted.json in the same run that publishes.
 If posts/ holds a <slug>.jpg + <slug>.txt pair whose slug is not in state/posted.json, publish those first
 (oldest slug first, step 5) before looking for news. They count toward the 3-post limit.
 Carousels: a posts/<slug>.carousel.json ({"slides":[paths...], "story":"TYPE"}) + posts/<slug>.txt is a queued carousel:
