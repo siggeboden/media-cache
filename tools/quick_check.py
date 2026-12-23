@@ -74,7 +74,7 @@ now=datetime.datetime.now(ZoneInfo('Europe/Stockholm'))
 # for today or squad.json is stale; no more forced full runs every morning.
 if now.hour<9:
     md=now.strftime('%m-%d')
-    try: cal=[e for e in json.load(open(os.path.join(R,'history','calendar.json'))) if e.get('md')==md and (e.get('sure') or e.get('always'))]
+    try: cal=[e for e in json.load(open(os.path.join(R,'history','calendar.json'))) if e.get('md')==md and (e.get('sure') or e.get('always')) and not e.get('queued')]
     except Exception: cal=[]
     if cal: reasons.append('first run of the day: Just denna dag / birthday entry for today: '+'; '.join(e.get('title','') for e in cal))
     try: sq=json.load(open(os.path.join(R,'state','squad.json'))).get('updated','')
