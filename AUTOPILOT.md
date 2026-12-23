@@ -54,7 +54,7 @@ Caption: proud and warm. Record with type "landslag" in state/posted.json. Count
 ## 1b. Quiet day: "Just denna dag" (max one per day)
 If a run finds NO new Klart/Rykte to post, and no "Just denna dag" post has been made today (check state/posted.json,
 type "historia"), look in history/calendar.json for an entry whose md equals today's MM-DD (Stockholm). Only use
-entries with "sure": true (verify a "sure": false one with a second source first, or skip it). Entries with "always": true (e.g. Glad Nacka 24/12) are posted in the first run of that day even if there is news.
+entries with "sure": true (verify a "sure": false one with a second source first, or skip it). Entries with a "queued" field are already queued as posts/<slug> (step 0): never post them again from the calendar. Entries with "always": true (e.g. Glad Nacka 24/12) are posted in the first run of that day even if there is news.
 If none matches today,
 do nothing (never invent dates). Post it with its own history look (owner 2026-12-14: name "Just denna dag", own graphics, never the Klart/Rykte card): `python3 tools/make_history.py spec.json` (photo in a chalk frame, date column, title),
 and a short warm caption (pride + self-irony). Record it in state/posted.json with type "historia".

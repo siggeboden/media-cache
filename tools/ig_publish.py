@@ -43,7 +43,7 @@ def record(capfile,permalink):
     slug=os.path.basename(capfile).rsplit('.',1)[0]; p=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','state','posted.json')
     d=json.load(open(p)); 
     if any(x.get('slug')==slug for x in d['posted']): return
-    typ='Klart' if 'klart' in slug else 'Rykte' if 'rykte' in slug else 'carousel' if '--carousel' in sys.argv else 'other'
+    typ='Klart' if 'klart' in slug else 'Rykte' if 'rykte' in slug else 'historia' if re.match(r'^\d{4}-[a-z]',slug) else 'carousel' if '--carousel' in sys.argv else 'other'
     d['posted'].append({'slug':slug,'player':re.sub(r'^\d{4}-\d\d-\d\d-|-(rykte|klart).*$','',slug).replace('-',' ').title(),'type':typ,'date':time.strftime('%Y-%m-%d'),'permalink':permalink,'story':False})
     json.dump(d,open(p,'w'),ensure_ascii=False,indent=1)
 if sys.argv[1]=='--check':
