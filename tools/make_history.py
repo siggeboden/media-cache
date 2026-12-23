@@ -46,7 +46,7 @@ if full:
 *{{margin:0;padding:0;box-sizing:border-box}}
 .p{{width:1080px;height:1350px;position:relative;overflow:hidden;background:#1F3A2C;color:#F3F1EB}}
 .k{{font:800 24px "AX";letter-spacing:.14em;position:absolute}} .br{{color:#A8894B}}
-.g1{{position:absolute;left:0;right:0;bottom:0;height:760px;background:linear-gradient(to top,#1F3A2C 8%,rgba(31,58,44,.85) 40%,rgba(31,58,44,0))}}
+.g1{{position:absolute;left:0;right:0;bottom:0;height:{s.get('grad',760)}px;background:linear-gradient(to top,#1F3A2C 8%,rgba(31,58,44,.85) 40%,rgba(31,58,44,0))}}
 .g2{{position:absolute;left:0;right:0;top:0;height:220px;background:linear-gradient(to bottom,rgba(31,58,44,.8),rgba(31,58,44,0))}}
 .t{{position:absolute;left:60px;right:200px;bottom:75px;font:400 {s.get('size',104)}px/1 "YS"}}
 .t small{{display:block;font:700 30px/1.25 "AR";margin-top:16px;opacity:.92}}
