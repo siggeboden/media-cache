@@ -42,6 +42,13 @@ Senast uppdaterad: 2026-12-22 (27 inlägg senaste 14 d, 1 601 följare, +339 på
 - Mån 21/12: Paulos Klart (8 h) 3 300 nådda, 44 delningar; Kebbeh Klart (17 h) 4 500, 43 delningar. Klart med tydlig vinkel
   delas klart bättre än vecka 50 (3-10 delningar). Tidigt, bekräfta efter 48 h.
 
+## Uppdatering 23/12 (följare 2 054, +~450 sedan förra snapshot; 7 d: 53 k nådda konto)
+- Madjed till Serie A (Rykte, 17 h): 22 600 nådda, 192 delningar, 125 följare = bästa ryktet sedan Ludwigson. Hansen-Aarøen
+  (Rykte, 17 h) 8 400/85/70. Stora Rykte med ett känt namn + utländsk storklubb är det som delas. Ukaki (11 h) 3 700, för tidigt.
+- Stora Klart med vinkel håller: Paulos 10 700/92 delningar/49 följare, Kebbeh 7 500/52. Samuelsson HTFF Klart 6 000 men 4 delningar
+  (lokalt namn, ingen krok). Kroken på stora Klart ser ut att fungera (n=2-3, förväxlat med namn), fortsätt testet.
+- Mogna Rykte median 6 000 nådda/405 delningar (n=9) mot Klart 3 200/197 (n=8). Tid 19-20 och 11-12 bäst (n 2-3, förväxlat).
+
 ## Pågående test
 - Nästa test (start 22/12, slut 29/12): krok även på STORA Klart (en rad som väcker en känsla/fråga, inte "X från Y till Z").
   Mät mot vanliga Klart (median 1,6 x följarna, ~3 delningar). Posttid: 09-12 och 19-20 ser starkast ut (n liten, förväxlat
