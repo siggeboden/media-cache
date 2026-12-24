@@ -1,5 +1,5 @@
 # Lärdomar (skrivs av analytikern, läses av autopiloten varje körning)
-Senast uppdaterad: 2026-12-22 (27 inlägg senaste 14 d, 1 601 följare, +339 på ett dygn, 496 för en vecka sedan)
+Senast uppdaterad: 2026-12-24 (2 460 följare, +406 sedan 23/12, 1 107 för en vecka sedan)
 
 ## Det funkar (tidiga signaler, små urval)
 - Krokrubrik + egen spelare/ikon slår allt. Rekord: Imamura "En blinkning till framtiden?" 21 800 nådda, 95 delningar.
@@ -17,6 +17,10 @@ Senast uppdaterad: 2026-12-22 (27 inlägg senaste 14 d, 1 601 följare, +339 på
   (17:27): led med veckans största viskning (Ludwigson, Obi, Hagen) på omslaget.
   Utfall v51 (11 h, ej mogen): 5 600 nådda, 29 delningar, 83 följare mot v50 4 700/14/114 på 181 h. Ser starkare ut; bekräfta efter 48 h.
 - Dygnet 20/12: +121 följare (Viskningar + Ludwigson-halo), trots att inga nyheter postades; tillväxten hänger på Rykte-krokar.
+
+- Nytt rekord 22-23/12: Madjed "Serie A knackar på dörren" (Rykte, 41 h) 31 300 nådda, 239 delningar, 170 följare. Hansen-Aarøen 12 600/100 delningar/101 följare.
+  "Tyskt intresse för Lind" (23 h) 14 100 nådda, 144 delningar, 87 följare: Bajen-spelare + utländskt intresse är den starkaste kroken just nu (n=3).
+- Önskelistan-karusellen (11 h): 3 900 nådda, 34 kommentarer, 22 delningar; röstning via kommentarer ger djup, tidig läsning.
 
 ## Funkar inte
 - Klart som börjar som ett nyhetsflöde ("X från Y till Z. Klart."): 0,6-3,6 x följarna, få delningar.
@@ -50,6 +54,7 @@ Senast uppdaterad: 2026-12-22 (27 inlägg senaste 14 d, 1 601 följare, +339 på
 - Mogna Rykte median 6 000 nådda/405 delningar (n=9) mot Klart 3 200/197 (n=8). Tid 19-20 och 11-12 bäst (n 2-3, förväxlat).
 
 ## Pågående test
+- Tidig läsning 24/12: Samuelsson-Klart (43 h) 8 800 nådda men 4 delningar = rak Klart utan krok delas inte; Paulos-Klart med vinkel 95 delningar. Stöder testet.
 - Nästa test (start 22/12, slut 29/12): krok även på STORA Klart (en rad som väcker en känsla/fråga, inte "X från Y till Z").
   Mät mot vanliga Klart (median 1,6 x följarna, ~3 delningar). Posttid: 09-12 och 19-20 ser starkast ut (n liten, förväxlat
   med ämne), prioritera stora nyheter dit när det går utan att hålla tillbaka något.
