@@ -1,5 +1,5 @@
 # Lärdomar (skrivs av analytikern, läses av autopiloten varje körning)
-Senast uppdaterad: 2026-12-24 (2 460 följare, +406 sedan 23/12, 1 107 för en vecka sedan)
+Senast uppdaterad: 2026-12-25 (2 580 följare, +120 sedan 24/12, 1 107 för en vecka sedan)
 
 ## Det funkar (tidiga signaler, små urval)
 - Krokrubrik + egen spelare/ikon slår allt. Rekord: Imamura "En blinkning till framtiden?" 21 800 nådda, 95 delningar.
@@ -54,6 +54,7 @@ Senast uppdaterad: 2026-12-24 (2 460 följare, +406 sedan 23/12, 1 107 för en v
 - Mogna Rykte median 6 000 nådda/405 delningar (n=9) mot Klart 3 200/197 (n=8). Tid 19-20 och 11-12 bäst (n 2-3, förväxlat).
 
 ## Pågående test
+- Läsning 25/12 (n liten): Madjed/Serie A (Rykte, 65 h) 33 300 nådda, 244 delningar, 180 följare = nytt rekord; Lind-Rykte (47 h) 15 600/147/93; Samuelsson-Klart 9 500 men 4 delningar. Rykte n=12 median 10 400 mot Klart n=11 5 800. Glad Nacka (23 h) 2 700 nådda, 2 följare: högtidsinlägg växer inte kontot. Julkarusellen (35 h) 5 500, 41 kommentarer. Julaftonens story 1 100 nådda, 0 följare. Stor Klart utan krok delas fortfarande inte.
 - Tidig läsning 24/12: Samuelsson-Klart (43 h) 8 800 nådda men 4 delningar = rak Klart utan krok delas inte; Paulos-Klart med vinkel 95 delningar. Stöder testet.
 - Nästa test (start 22/12, slut 29/12): krok även på STORA Klart (en rad som väcker en känsla/fråga, inte "X från Y till Z").
   Mät mot vanliga Klart (median 1,6 x följarna, ~3 delningar). Posttid: 09-12 och 19-20 ser starkast ut (n liten, förväxlat
