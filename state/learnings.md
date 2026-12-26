@@ -38,6 +38,11 @@ Senast uppdaterad: 2026-12-25 (2 580 följare, +120 sedan 24/12, 1 107 för en v
 - Dubbletter: efter pausen publicerade autopiloten Besara-Klart och Obi-Rykte en gång till eftersom posted.json
   saknade inlägg gjorda utanför autopiloten (rättat i main 19/12). Allt som publiceras ska in i posted.json direkt.
 
+## Läge 26/12
+- Madjed/Serie A (Rykte, 89 h): 34 100 nådda, 246 delningar, 185 följare = nytt rekord; Adjei "Flera klubbar jagar" (14 h) 11 900 nådda, 69 delningar, 41 följare. Utländskt intresse för egen spelare + tydligt namn funkar bäst. Lind "Tyskt intresse" 16 200/94 följare.
+- Önskelistan-karusellen (59 h): 5 800 nådda, 43 kommentarer, 29 delningar: åsiktsformat ger kommentarer. Resultatkarusellen (20 h) 3 900, svagare. Julafton "Glad Nacka" 3 000 nådda (n=1, historia/helg).
+- Julklapp från Örgryte? (Rykte, 6 h) 1 800 nådda: tidigt, men lågt; perifert namn + juldagen.
+
 ## Avslutat test: krokrubrik 14-21 dec (slutrapport 22/12)
 - Krokinlägg (n=9, nästan alla Rykte): 3-25 x följarna, median ~10. Vanliga Klart (n=10): median 1,6 x. Skillnaden är stor men
   förväxlad med format (Rykte vs Klart) och namn. Beslut: behåll regeln, den skadar inte.
