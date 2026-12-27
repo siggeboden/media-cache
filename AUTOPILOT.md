@@ -108,8 +108,12 @@ Write a spec and run `python3 tools/make_post.py spec.json` -> posts/<slug>.jpg 
 - POSITION = FACT, NEVER A GUESS (owner 2026-12-27, after "Mittback" went out on two left-backs, Steinke Brånby and
   Matej Tuka): a specific position (Vänsterback, Högerback, Mittback, Ytter, Central mittfältare, ...) may only be
   written if a source explicitly names exactly that position for that player. Left-footed, shirt number, "defender" or a
-  similar player are NOT evidence. Check older signing articles too (Fotbolltransfers; Transfermarkt cannot be opened
-  from the cloud). Only one source that says "försvarare"/"defender" -> write just "Försvarare" (likewise
+  similar player are NOT evidence. WHERE TO CHECK, in this order: (1) for a Bajen player the club's squad page
+  https://www.hammarby-fotboll.se/truppen-herrar; (2) Fotbolltransfers, including OLDER transfer articles about the
+  player's earlier moves (that is where Tuka's "vänsterback" was found); (3) Transfermarkt when it can be reached (it
+  could not be opened from the cloud 2026-12-27; then say in the run summary that it was not checked). Fotmob/Besoccer/
+  transferfeed alone are not enough for a specific position. If sources disagree or a player can play several (e.g.
+  Tuka: vänsterback and mittback), use the general word. Only one source that says "försvarare"/"defender" -> write just "Försvarare" (likewise
   "Mittfältare", "Anfallare", "Målvakt"); sources that disagree -> general word. The same applies to the caption and
   stories: no specific position there either unless proven. Put the proof in the spec as "position_source" (URL/note;
   make_post.py stops with "POSITION GUARD" otherwise). The source is never shown in the post and never named (see
