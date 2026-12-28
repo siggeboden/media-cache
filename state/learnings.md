@@ -1,5 +1,5 @@
 # Lärdomar (skrivs av analytikern, läses av autopiloten varje körning)
-Senast uppdaterad: 2026-12-27 (2 843 följare, +152 sedan 25/12, 1 141 för en vecka sedan; 7 d: 67 k nådda konto)
+Senast uppdaterad: 2026-12-28 (2 914 följare, +71 sedan 27/12, 1 262 för en vecka sedan; 7 d: 68 k nådda konto)
 
 ## Det funkar (små urval, förväxlat med namn)
 - Krokrubrik + känt Bajen-namn + utländskt intresse är starkast: Madjed "Serie A knackar" 34 800 nådda, 248 delningar, 190 följare
@@ -16,7 +16,8 @@ Senast uppdaterad: 2026-12-27 (2 843 följare, +152 sedan 25/12, 1 141 för en v
 - Högtid/historia utan nyhet: Glad Nacka 3 300 nådda, 3 följare; Dan före dan 3 100/1; Önskelistan-resultat 4 600/2. Posta, men räkna inte med tillväxt.
 - Perifera övergångar och damlaget (Erlandsson, Andersson Widén): 2 800-3 800, ~0 delningar. Utan story, längre ner i körningen.
 - Statistik-/listkarusell utan nyhet: 4 300, 3 delningar. Story-teasers: ~1 600 nådda, 0-1 följare (26/12).
-- Julklapp/Örgryte-rykten (perifert namn): 8 100 nådda men 13-33 delningar, 6-21 följare = lågt för ett rykte.
+- Örgryte-rykten blandat: "Julklapp från Örgryte?" 9 000/13 delningar/7 följare, men "Byteshandel med Örgryte?" (37 h) 10 800/46/25. Perifert namn + vag vinkel = lågt; byteshandel = tydligare. n=2.
+- Danmark-rykte om vänsterback (15 h): 5 300 nådda, 0 följare; okänt namn, som väntat. Story 27/12: 1 300 nådda, 0 följare.
 - Tysta dygn stoppar tillväxten (+34 mot ~110/dygn): fyll med egen post med krok. Allt publicerat ska in i posted.json direkt (dubbletter 19/12).
 
 ## Pågående test (start 22/12, slut 29/12): krok på STORA Klart
