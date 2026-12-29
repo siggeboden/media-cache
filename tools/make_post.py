@@ -2,7 +2,10 @@
 usage: python3 tools/make_post.py spec.json
 spec: {"slug":"2026-12-03-ojs-rykte","tag":"Rykte"|"Klart","name":"Oscar Johansson<br>Schellhas",
        "position":"Mittfältare","age":31,"third_label":"FRÅN"|"TILL"|"" ,"third":"Tromsø IL"|"",
-       "photo":"path/to/source.jpg"}
+       "photo":"path/to/source.jpg","position_source":"URL/note, only needed for a specific position"}
+Position: only the general words Målvakt/Försvarare/Mittfältare/Anfallare may be written without proof. A specific position
+(Vänsterback, Mittback, Ytter, ...) needs "position_source": a source that explicitly names that exact position (never
+shown in the post). Never infer it from foot, shirt number or a source that says only "försvarare".
 Rules: name sits at the bottom over the soft green gradient, never over the face.
 Rykte AND Klart: always "deal" + the club. deal = "In" (coming to Bajen) or "Ut" (leaving Bajen, also a contract
 broken off early); shown in the tag ("RYKTE · IN"). third_label "FRÅN" + the other club for In, "TILL" + the other
@@ -16,6 +19,11 @@ s=json.load(open(sys.argv[1]))
 slug=s['slug'];
 if s['tag'].lower() in ('rykte','klart') and not (s.get('deal','').lower() in ('in','ut') and s.get('third')):
     sys.exit('Rykte/Klart needs "deal" ("In"/"Ut") and the club (third_label + third), owner rule 2026-12-06');
+GENERIC_POS={'målvakt','försvarare','mittfältare','anfallare','forward','back'}
+pos=s.get('position','').strip()
+if s.get('label1','POSITION').upper()=='POSITION' and pos.lower() not in GENERIC_POS and not str(s.get('position_source','')).strip():
+    sys.exit('POSITION GUARD: "%s" is a specific position and needs "position_source" (a note or URL of a source that explicitly '
+             'names exactly that position; never shown in the post). No such source: use Målvakt/Försvarare/Mittfältare/Anfallare.'%pos)
 if not s.get('photo') and '--allow-text-only' not in sys.argv:
     sys.exit('No photo: owner rule 2026-12-12 says never publish without a real photo. Hold the post and ask for one.')
 work=os.path.join(R,'build',slug); os.makedirs(work,exist_ok=True)
