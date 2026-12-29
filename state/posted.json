@@ -562,6 +562,40 @@
    "date": "2026-12-26",
    "permalink": "https://www.instagram.com/p/Dha24pGnniX/",
    "story": false
+  },
+  {
+   "slug": "2026-12-27-matej-tuka-rykte",
+   "player": "Matej Tuka",
+   "type": "Rykte",
+   "date": "2026-12-27",
+   "permalink": "https://www.instagram.com/p/DhdNBY2j1Tr/",
+   "story": false,
+   "position": "Vänsterback",
+   "note": "Position: Vänsterback (kan även mittback). Första posten sa fel (Mittback)."
+  },
+  {
+   "slug": "2026-12-27-viskningar-v52",
+   "player": "Viskningar V52",
+   "type": "carousel",
+   "date": "2026-12-27",
+   "permalink": "https://www.instagram.com/p/DhdhVYsGvVO/",
+   "story": false
+  },
+  {
+   "slug": "2026-12-27-viskningar-v52",
+   "player": "Viskningar vecka 52",
+   "type": "viskningar",
+   "date": "2026-12-27",
+   "permalink": "https://www.instagram.com/p/DhdhVYsGvVO/",
+   "story": true
+  },
+  {
+   "slug": "2026-12-28-grattis-sulan",
+   "player": "Grattis Sulan",
+   "type": "other",
+   "date": "2026-12-28",
+   "permalink": "https://www.instagram.com/p/Dhfw0plpSbG/",
+   "story": false
   }
  ]
 }
