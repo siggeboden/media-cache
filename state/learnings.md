@@ -1,9 +1,9 @@
 # Lärdomar (skrivs av analytikern, läses av autopiloten varje körning)
-Senast uppdaterad: 2026-12-28 (2 914 följare, +71 sedan 27/12, 1 262 för en vecka sedan; 7 d: 68 k nådda konto)
+Senast uppdaterad: 2026-12-29 (2 968 följare, +54 sedan 28/12, 1 601 för en vecka sedan; 7 d: 64 k nådda konto)
 
 ## Det funkar (små urval, förväxlat med namn)
 - Krokrubrik + känt Bajen-namn + utländskt intresse är starkast: Madjed "Serie A knackar" 34 800 nådda, 248 delningar, 190 följare
-  (rekord); Ludwigson 36 000/261/170; Adjei "Flera klubbar jagar" (38 h) 19 400/82/76; Lind "Tyskt intresse" 16 800/151/94;
+  (rekord); Ludwigson 36 000/261/170; Adjei "Flera klubbar jagar" (86 h) 21 300/83/80; Lind "Tyskt intresse" 16 800/151/94;
   Hansen-Aarøen 14 800/102/115. Okända/perifera namn: 600-3 000 (Ukaki, Eliasson 7 500 men få följare).
 - Mogna Rykte n=10 median 15 800 nådda, 928 delningar; Klart n=10 median 8 000, 377 delningar. Rykte delas, rak Klart gillas.
 - Klart med vinkel delas: Paulos 13 100/96, Kebbeh 9 400/56. Rak Klart utan krok (Samuelsson HTFF 10 800 men 4 delningar) delas inte.
@@ -20,8 +20,12 @@ Senast uppdaterad: 2026-12-28 (2 914 följare, +71 sedan 27/12, 1 262 för en ve
 - Danmark-rykte om vänsterback (15 h): 5 300 nådda, 0 följare; okänt namn, som väntat. Story 27/12: 1 300 nådda, 0 följare.
 - Tysta dygn stoppar tillväxten (+34 mot ~110/dygn): fyll med egen post med krok. Allt publicerat ska in i posted.json direkt (dubbletter 19/12).
 
-## Pågående test (start 22/12, slut 29/12): krok på STORA Klart
-- Läsning 27/12: Klart med vinkel (Paulos, Kebbeh) delas 56-96 gånger, rak Klart 4 gånger; stöder testet. Välkommen-Klart 26/12 (15 h) 2 400, 4 delningar = utan krok. Slutrapport 29/12.
+## Avslutat test 22-29/12: krok på STORA Klart
+- Med krok: Paulos 13 400 nådda/96 delningar, Kebbeh 9 600/56. Utan krok: Välkommen-Klart 26/12 (63 h) 3 300/4 delningar, 3 följare. n=3, riktningen är tydlig. Beslut: behåll regeln (krok även på stora Klart).
+
+## Pågående test (start 29/12, slut 5/1): nyårsveckan, Viskningar
+- Viskningar v52 (36 h) 6 900 nådda, 7 delningar, 15 följare mot v51 12 600/55/226 vid samma ålder. Tappet kan vara jul/lågsäsong eller svagare topprykte. Test: v1/2027 ska ha veckans mest delbara rykte (krok med utländskt intresse eller känt namn) på omslaget; jämför mot v52 vid 36 h. Rapport 5/1. Nyhetsfattig vecka: lägg Rykte-krokar och Kantlöpning före historia.
+- Rykte "Vänsterfotad ytterback från Danmark?" (39 h) 6 200/20/0 följare: okänt namn utan krok, som väntat.
 
 ## Införda regler (ägaren 2026-12-14)
 - Stora namn först, och de får storyn. 15-20 min mellan inlägg vid 3+ nyheter. Viskningar rangordnas mest -> minst troligt.
