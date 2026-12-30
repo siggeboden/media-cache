@@ -1,5 +1,5 @@
 # Lärdomar (skrivs av analytikern, läses av autopiloten varje körning)
-Senast uppdaterad: 2026-12-29 (2 968 följare, +54 sedan 28/12, 1 601 för en vecka sedan; 7 d: 64 k nådda konto)
+Senast uppdaterad: 2026-12-30 (2 999 följare, +31 sedan 29/12, 2 054 för en vecka sedan; 7 d: 54 k nådda konto)
 
 ## Det funkar (små urval, förväxlat med namn)
 - Krokrubrik + känt Bajen-namn + utländskt intresse är starkast: Madjed "Serie A knackar" 34 800 nådda, 248 delningar, 190 följare
@@ -25,6 +25,7 @@ Senast uppdaterad: 2026-12-29 (2 968 följare, +54 sedan 28/12, 1 601 för en ve
 
 ## Pågående test (start 29/12, slut 5/1): nyårsveckan, Viskningar
 - Viskningar v52 (36 h) 6 900 nådda, 7 delningar, 15 följare mot v51 12 600/55/226 vid samma ålder. Tappet kan vara jul/lågsäsong eller svagare topprykte. Test: v1/2027 ska ha veckans mest delbara rykte (krok med utländskt intresse eller känt namn) på omslaget; jämför mot v52 vid 36 h. Rapport 5/1. Nyhetsfattig vecka: lägg Rykte-krokar och Kantlöpning före historia.
+- Dygnet 29-30/12 är lugnt (+31): ingen ny Rykte-krok senaste dygnet; Paulos-Klart (12 h) 1 500 nådda/1 följare, historia 3 300. Bekräftar att tillväxten hänger på Rykte-krokar.
 - Rykte "Vänsterfotad ytterback från Danmark?" (39 h) 6 200/20/0 följare: okänt namn utan krok, som väntat.
 
 ## Införda regler (ägaren 2026-12-14)
