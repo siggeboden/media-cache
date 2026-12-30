@@ -105,6 +105,20 @@ Write a spec and run `python3 tools/make_post.py spec.json` -> posts/<slug>.jpg 
   third_label "FRÅN" + the other club for In, "TILL" + the other club for Ut (broken contract, no new club yet:
   "TILL" + "Klubblös"). make_post.py refuses a Rykte/Klart without deal and club. If the other club is unknown,
   write the country or league ("Italien", "Serie A"), never leave it out.
+- POSITION = FACT, NEVER A GUESS (owner 2026-12-27, after "Mittback" went out on two left-backs, Steinke Brånby and
+  Matej Tuka): a specific position (Vänsterback, Högerback, Mittback, Ytter, Central mittfältare, ...) may only be
+  written if a source explicitly names exactly that position for that player. Left-footed, shirt number, "defender" or a
+  similar player are NOT evidence. WHERE TO CHECK, in this order: (1) for a Bajen player the club's squad page
+  https://www.hammarby-fotboll.se/truppen-herrar; (2) Fotbolltransfers, including OLDER transfer articles about the
+  player's earlier moves (that is where Tuka's "vänsterback" was found); (3) Transfermarkt when it can be reached (it
+  could not be opened from the cloud 2026-12-27; then say in the run summary that it was not checked). Fotmob/Besoccer/
+  transferfeed alone are not enough for a specific position. If sources disagree or a player can play several (e.g.
+  Tuka: vänsterback and mittback), use the general word. Only one source that says "försvarare"/"defender" -> write just "Försvarare" (likewise
+  "Mittfältare", "Anfallare", "Målvakt"); sources that disagree -> general word. The same applies to the caption and
+  stories: no specific position there either unless proven. Put the proof in the spec as "position_source" (URL/note;
+  make_post.py stops with "POSITION GUARD" otherwise). The source is never shown in the post and never named (see
+  media rule). This is a general rule: no other facts (age, club, fee, contract length) may be guessed either; if it
+  is not in a source, leave it out.
 - Rykte: tag "Rykte", deal, name, position, age, club.
 - Klart: tag "Klart", deal, name, position, age, club, or third "Fri transfer".
 - Name at the bottom over the soft green gradient. Never text over a face. Never "Silly Bajen" in the image.
