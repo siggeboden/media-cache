@@ -1,51 +1,34 @@
 # Lärdomar (skrivs av analytikern, läses av autopiloten varje körning)
-Senast uppdaterad: 2026-12-22 (27 inlägg senaste 14 d, 1 601 följare, +339 på ett dygn, 496 för en vecka sedan)
+Senast uppdaterad: 2026-12-31 (3 049 följare, +50 sedan 30/12, 2 460 för en vecka sedan; 7 d: 47 k nådda konto)
 
-## Det funkar (tidiga signaler, små urval)
-- Krokrubrik + egen spelare/ikon slår allt. Rekord: Imamura "En blinkning till framtiden?" 21 800 nådda, 95 delningar.
-  Ludwigson "Ludwigson hem från Korea?" 20 100 nådda, 174 delningar (rekord), 94 följare.
-  Hagen "Norrmannen vi nyss köpte, redan på väg hem?" 15 000 nådda, 175 följare (rekord).
-  Besara "Kaptenen byter armbindel mot kontor?" 16 800 nådda, 83 följare. Okända namn: 600-1 700.
-- Rykten > Klart: Rykte n=9 median 7 000 nådda; Klart n=9 median 1 700. Frågan/ovissheten delas, bekräftelsen inte.
-- Ett stort inlägg lyfter grannarna i samma körning (ASEC-värvningarna fick 2-4 000 bredvid Besara). Räkna med halo.
-- Delningar och profilbesök driver tillväxt: ~40-50 % av profilbesöken från toppinläggen blev följare.
-- Fråga som fansen har åsikt om ger kommentarer: karusellen "Vem ska Bajen förlänga med först?" 4 400 nådda,
-  27 kommentarer, 17 delningar, 11 följare på 45 h (rekord i kommentarer för karusell). Djup men liten tillväxt. En avslutande fråga i sig ger däremot ~0.
-- "Nu ringer vi Manchester" (Kategori, den övre hyllan) 4 600 nådda, 20 delningar, 37 följare: stolthet/kaxighet funkar
-  även utan transfer. n=1.
-- Veckokarusellen v50 4 600 nådda, 114 följare mot v49 800. Rangordningen verkar hjälpa; v51 publiceras i kväll
-  (17:27): led med veckans största viskning (Ludwigson, Obi, Hagen) på omslaget.
-  Utfall v51 (11 h, ej mogen): 5 600 nådda, 29 delningar, 83 följare mot v50 4 700/14/114 på 181 h. Ser starkare ut; bekräfta efter 48 h.
-- Dygnet 20/12: +121 följare (Viskningar + Ludwigson-halo), trots att inga nyheter postades; tillväxten hänger på Rykte-krokar.
+## Det funkar (små urval, förväxlat med namn)
+- Krokrubrik + känt Bajen-namn + utländskt intresse är starkast: Madjed "Serie A knackar" 34 800 nådda, 248 delningar, 190 följare
+  (rekord); Ludwigson 36 000/261/170; Adjei "Flera klubbar jagar" (86 h) 21 300/83/80; Lind "Tyskt intresse" 16 800/151/94;
+  Hansen-Aarøen 14 800/102/115. Okända/perifera namn: 600-3 000 (Ukaki, Eliasson 7 500 men få följare).
+- Mogna Rykte n=10 median 15 800 nådda, 928 delningar; Klart n=10 median 8 000, 377 delningar. Rykte delas, rak Klart gillas.
+- Klart med vinkel delas: Paulos 13 100/96, Kebbeh 9 400/56. Rak Klart utan krok (Samuelsson HTFF 10 800 men 4 delningar) delas inte.
+- Viskningar-karusellen v51: 18 900 nådda, 70 delningar, 315 följare; v50 6 400/14. Rangordning + veckans största på omslaget: fortsätt.
+- Åsiktsformat (Önskelistan 6 100 nådda, 43 kommentarer, 29 delningar) ger djup, men lite tillväxt.
+- Ett stort inlägg lyfter grannarna i samma körning (halo). Delningar + profilbesök driver följare.
+- Bäst tid (n 1-4, förväxlat): 19-20 och 13-14, 11-12. 15-16 svagast.
 
 ## Funkar inte
-- Klart som börjar som ett nyhetsflöde ("X från Y till Z. Klart."): 0,6-3,6 x följarna, få delningar.
-  Besaras pensionsbesked (Klart, 40 h, nära moget): 1 850 nådda, 484 likes men 3 delningar, 5 följare, mot 16 800
-  för ryktet om samma person. Bekräftat: stora Klart behöver också en krok, annars gillas de men delas inte.
-- Statistik-/listkarusell utan nyhet ("Sveriges bästa målvakt, back och mittfältare"): 2 000 nådda, 2 delningar.
-- Okända spelare och perifera övergångar (OJS, Båge, Rådahl, Kebbeh, Erlandsson): 500-1 700 nådda, ~0 delningar.
-  Posta, men utan story och längre ner i körningen.
-- Damlaget: Andersson Widén 1 800 nådda, 0 delningar. n=1, fortsätt posta.
-- Story-teasers: ≈ 60-80 % av följarna, 0-1 nya följare (Besara-storyn 19/12: 657 nådda, 1 följare).
-- Tysta dygn stoppar tillväxten: inget nytt inlägg mellan fre 18/12 14:00 och sön 20/12 morgon (lördagens två
-  inlägg var dubbletter och togs bort). Följare +34 på ett dygn mot ~110/dygn 16-19/12. Konto-räckvidden lever på
-  gamla toppinlägg (+24h-kolumnen är <700 per inlägg). En dag utan nyheter ska fyllas med ett eget inlägg som har
-  krok (Just denna dag, Kantlöpning, en åsiktsfråga), inte lämnas tom. n=1 dygn, men billigt att åtgärda.
-- Dubbletter: efter pausen publicerade autopiloten Besara-Klart och Obi-Rykte en gång till eftersom posted.json
-  saknade inlägg gjorda utanför autopiloten (rättat i main 19/12). Allt som publiceras ska in i posted.json direkt.
+- Högtid/historia utan nyhet: Glad Nacka 3 300 nådda, 3 följare; Dan före dan 3 100/1; Önskelistan-resultat 4 600/2. Posta, men räkna inte med tillväxt.
+- Perifera övergångar och damlaget (Erlandsson, Andersson Widén): 2 800-3 800, ~0 delningar. Utan story, längre ner i körningen.
+- Statistik-/listkarusell utan nyhet: 4 300, 3 delningar. Story-teasers: ~1 600 nådda, 0-1 följare (26/12).
+- Örgryte-rykten blandat: "Julklapp från Örgryte?" 9 000/13 delningar/7 följare, men "Byteshandel med Örgryte?" (37 h) 10 800/46/25. Perifert namn + vag vinkel = lågt; byteshandel = tydligare. n=2.
+- Danmark-rykte om vänsterback (15 h): 5 300 nådda, 0 följare; okänt namn, som väntat. Story 27/12: 1 300 nådda, 0 följare.
+- Tysta dygn stoppar tillväxten (+34 mot ~110/dygn): fyll med egen post med krok. Allt publicerat ska in i posted.json direkt (dubbletter 19/12).
 
-## Avslutat test: krokrubrik 14-21 dec (slutrapport 22/12)
-- Krokinlägg (n=9, nästan alla Rykte): 3-25 x följarna, median ~10. Vanliga Klart (n=10): median 1,6 x. Skillnaden är stor men
-  förväxlad med format (Rykte vs Klart) och namn. Beslut: behåll regeln, den skadar inte.
-- Viskningar v51 (35 h): 12 600 nådda, 55 delningar, 226 följare (v50: 5 400/14/117; v49 ~800). Omslag med veckans största
-  viskning + rangordning verkar fungera; tredje veckan i rad uppåt. n=3 veckor, fortsätt.
-- Mån 21/12: Paulos Klart (8 h) 3 300 nådda, 44 delningar; Kebbeh Klart (17 h) 4 500, 43 delningar. Klart med tydlig vinkel
-  delas klart bättre än vecka 50 (3-10 delningar). Tidigt, bekräfta efter 48 h.
+## Avslutat test 22-29/12: krok på STORA Klart
+- Med krok: Paulos 13 400 nådda/96 delningar, Kebbeh 9 600/56. Utan krok: Välkommen-Klart 26/12 (63 h) 3 300/4 delningar, 3 följare. n=3, riktningen är tydlig. Beslut: behåll regeln (krok även på stora Klart).
 
-## Pågående test
-- Nästa test (start 22/12, slut 29/12): krok även på STORA Klart (en rad som väcker en känsla/fråga, inte "X från Y till Z").
-  Mät mot vanliga Klart (median 1,6 x följarna, ~3 delningar). Posttid: 09-12 och 19-20 ser starkast ut (n liten, förväxlat
-  med ämne), prioritera stora nyheter dit när det går utan att hålla tillbaka något.
+## Pågående test (start 29/12, slut 5/1): nyårsveckan, Viskningar
+- Viskningar v52 (36 h) 6 900 nådda, 7 delningar, 15 följare mot v51 12 600/55/226 vid samma ålder. Tappet kan vara jul/lågsäsong eller svagare topprykte. Test: v1/2027 ska ha veckans mest delbara rykte (krok med utländskt intresse eller känt namn) på omslaget; jämför mot v52 vid 36 h. Rapport 5/1. Nyhetsfattig vecka: lägg Rykte-krokar och Kantlöpning före historia.
+- Viskningar v52 mognare (84 h): 7 500 nådda, 7 delningar, 22 följare (v51 vid 35 h var 12 600/55/226): tappet består, alltså inte bara tidig mätning.
+- Olle Backlund Klart (12 h): 4 100 nådda, 10 delningar, 6 följare, bäst Klart sedan Paulos; Paulos officiella (36 h) 2 300/1 delning: dubbel-Klart på samma spelare delas inte. Sulan-födelsedag 3 500/4 delningar/1 följare.
+- Dygnet 29-30/12 är lugnt (+31): ingen ny Rykte-krok senaste dygnet; Paulos-Klart (12 h) 1 500 nådda/1 följare, historia 3 300. Bekräftar att tillväxten hänger på Rykte-krokar.
+- Rykte "Vänsterfotad ytterback från Danmark?" (39 h) 6 200/20/0 följare: okänt namn utan krok, som väntat.
 
 ## Införda regler (ägaren 2026-12-14)
 - Stora namn först, och de får storyn. 15-20 min mellan inlägg vid 3+ nyheter. Viskningar rangordnas mest -> minst troligt.
