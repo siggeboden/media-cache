@@ -1,5 +1,5 @@
 # Lärdomar (skrivs av analytikern, läses av autopiloten varje körning)
-Senast uppdaterad: 2026-12-31 (3 049 följare, +50 sedan 30/12, 2 460 för en vecka sedan; 7 d: 47 k nådda konto)
+Senast uppdaterad: 2027-01-01 (3 079 följare, +30 sedan 31/12, 2 580 för en vecka sedan; 7 d: 44 k nådda konto)
 
 ## Det funkar (små urval, förväxlat med namn)
 - Krokrubrik + känt Bajen-namn + utländskt intresse är starkast: Madjed "Serie A knackar" 34 800 nådda, 248 delningar, 190 följare
@@ -28,6 +28,7 @@ Senast uppdaterad: 2026-12-31 (3 049 följare, +50 sedan 30/12, 2 460 för en ve
 - Viskningar v52 mognare (84 h): 7 500 nådda, 7 delningar, 22 följare (v51 vid 35 h var 12 600/55/226): tappet består, alltså inte bara tidig mätning.
 - Olle Backlund Klart (12 h): 4 100 nådda, 10 delningar, 6 följare, bäst Klart sedan Paulos; Paulos officiella (36 h) 2 300/1 delning: dubbel-Klart på samma spelare delas inte. Sulan-födelsedag 3 500/4 delningar/1 följare.
 - Dygnet 29-30/12 är lugnt (+31): ingen ny Rykte-krok senaste dygnet; Paulos-Klart (12 h) 1 500 nådda/1 följare, historia 3 300. Bekräftar att tillväxten hänger på Rykte-krokar.
+- 1/1: Backlund Klart (36 h) 6 800 nådda/10 delningar/10 följare; Viskningar v52 (108 h) 7 700/8/22, tappet mot v51 består. Rykte "Champions League-bud på Markus Karlsson?" (17 h) 4 600/13/0 följare: Bajen-spelare men svag krok, tidigt. Tillväxt ~+30/dygn, långsammare än mitten av dec. Story 31/12: 1 600 nådda, 1 följare.
 - Rykte "Vänsterfotad ytterback från Danmark?" (39 h) 6 200/20/0 följare: okänt namn utan krok, som väntat.
 
 ## Införda regler (ägaren 2026-12-14)
